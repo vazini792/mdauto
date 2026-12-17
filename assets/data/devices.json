@@ -1,0 +1,3328 @@
+{
+ "kind": "devices",
+ "source": "Original MDAuto compilation of generic public manufacturer/model-series naming patterns (not a retail catalogue; years/variants omitted deliberately)",
+ "manufacturers": [
+  "Asus",
+  "Fairphone",
+  "Google",
+  "HTC",
+  "Honor",
+  "Huawei",
+  "Infinix",
+  "LG",
+  "Motorola",
+  "Nokia",
+  "Nothing",
+  "OnePlus",
+  "Oppo",
+  "Realme",
+  "Samsung",
+  "Sony",
+  "Tecno",
+  "Vivo",
+  "Xiaomi"
+ ],
+ "count": 275,
+ "devices": [
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 8",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 8",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 9",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 9",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 10",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 10",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 11",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 11",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 12",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 12",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 13",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 13",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 14",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 14",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 15",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 15",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 16",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 16",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 17",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 17",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 18",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 18",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 19",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 19",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 20",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 20",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 21",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 21",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 22",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 22",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 23",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 23",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 24",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 24",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy S",
+   "model": "Galaxy S 25",
+   "modelPattern": "SM-S9xx / SM-G9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy s 25",
+    "galaxy s"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 8",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 8",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 9",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 9",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 10",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 10",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 11",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 11",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 12",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 12",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 13",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 13",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 14",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 14",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 15",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 15",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 16",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 16",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 17",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 17",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 18",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 18",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 19",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 19",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Note",
+   "model": "Galaxy Note 20",
+   "modelPattern": "SM-N9xx",
+   "tier": "flagship",
+   "matchContains": [
+    "galaxy note 20",
+    "galaxy note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 5",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 5",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 10",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 10",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 15",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 15",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 20",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 20",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 25",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 25",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 30",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 30",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 35",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 35",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 40",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 40",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 45",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 45",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 50",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 50",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 55",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 55",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 60",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 60",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 65",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 65",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 70",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 70",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy A",
+   "model": "Galaxy A 75",
+   "modelPattern": "SM-Axxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy a 75",
+    "galaxy a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 10",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 10",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 15",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 15",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 20",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 20",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 25",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 25",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 30",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 30",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 35",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 35",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 40",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 40",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 45",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 45",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 50",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 50",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy M",
+   "model": "Galaxy M 55",
+   "modelPattern": "SM-Mxxx",
+   "tier": "midrange",
+   "matchContains": [
+    "galaxy m 55",
+    "galaxy m"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Fold",
+   "model": "Galaxy Z Fold 2",
+   "modelPattern": "SM-F9xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z fold 2",
+    "galaxy z fold"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Fold",
+   "model": "Galaxy Z Fold 3",
+   "modelPattern": "SM-F9xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z fold 3",
+    "galaxy z fold"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Fold",
+   "model": "Galaxy Z Fold 4",
+   "modelPattern": "SM-F9xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z fold 4",
+    "galaxy z fold"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Fold",
+   "model": "Galaxy Z Fold 5",
+   "modelPattern": "SM-F9xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z fold 5",
+    "galaxy z fold"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Fold",
+   "model": "Galaxy Z Fold 6",
+   "modelPattern": "SM-F9xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z fold 6",
+    "galaxy z fold"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Fold",
+   "model": "Galaxy Z Fold 7",
+   "modelPattern": "SM-F9xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z fold 7",
+    "galaxy z fold"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Flip",
+   "model": "Galaxy Z Flip 3",
+   "modelPattern": "SM-F7xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z flip 3",
+    "galaxy z flip"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Flip",
+   "model": "Galaxy Z Flip 4",
+   "modelPattern": "SM-F7xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z flip 4",
+    "galaxy z flip"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Flip",
+   "model": "Galaxy Z Flip 5",
+   "modelPattern": "SM-F7xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z flip 5",
+    "galaxy z flip"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Flip",
+   "model": "Galaxy Z Flip 6",
+   "modelPattern": "SM-F7xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z flip 6",
+    "galaxy z flip"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Samsung",
+   "series": "Galaxy Z Flip",
+   "model": "Galaxy Z Flip 7",
+   "modelPattern": "SM-F7xx",
+   "tier": "foldable",
+   "matchContains": [
+    "galaxy z flip 7",
+    "galaxy z flip"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel",
+   "model": "Pixel 4",
+   "modelPattern": "Pixel",
+   "tier": "flagship",
+   "matchContains": [
+    "pixel 4",
+    "pixel"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel",
+   "model": "Pixel 5",
+   "modelPattern": "Pixel",
+   "tier": "flagship",
+   "matchContains": [
+    "pixel 5",
+    "pixel"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel",
+   "model": "Pixel 6",
+   "modelPattern": "Pixel",
+   "tier": "flagship",
+   "matchContains": [
+    "pixel 6",
+    "pixel"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel",
+   "model": "Pixel 7",
+   "modelPattern": "Pixel",
+   "tier": "flagship",
+   "matchContains": [
+    "pixel 7",
+    "pixel"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel",
+   "model": "Pixel 8",
+   "modelPattern": "Pixel",
+   "tier": "flagship",
+   "matchContains": [
+    "pixel 8",
+    "pixel"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel",
+   "model": "Pixel 9",
+   "modelPattern": "Pixel",
+   "tier": "flagship",
+   "matchContains": [
+    "pixel 9",
+    "pixel"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel",
+   "model": "Pixel 10",
+   "modelPattern": "Pixel",
+   "tier": "flagship",
+   "matchContains": [
+    "pixel 10",
+    "pixel"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel a",
+   "model": "Pixel 4a",
+   "modelPattern": "Pixel Xa",
+   "tier": "midrange",
+   "matchContains": [
+    "pixel 4a",
+    "pixel a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel a",
+   "model": "Pixel 5a",
+   "modelPattern": "Pixel Xa",
+   "tier": "midrange",
+   "matchContains": [
+    "pixel 5a",
+    "pixel a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel a",
+   "model": "Pixel 6a",
+   "modelPattern": "Pixel Xa",
+   "tier": "midrange",
+   "matchContains": [
+    "pixel 6a",
+    "pixel a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel a",
+   "model": "Pixel 7a",
+   "modelPattern": "Pixel Xa",
+   "tier": "midrange",
+   "matchContains": [
+    "pixel 7a",
+    "pixel a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel a",
+   "model": "Pixel 8a",
+   "modelPattern": "Pixel Xa",
+   "tier": "midrange",
+   "matchContains": [
+    "pixel 8a",
+    "pixel a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Google",
+   "series": "Pixel a",
+   "model": "Pixel 9a",
+   "modelPattern": "Pixel Xa",
+   "tier": "midrange",
+   "matchContains": [
+    "pixel 9a",
+    "pixel a"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Redmi Note",
+   "model": "Redmi Note 8",
+   "modelPattern": "Redmi Note",
+   "tier": "midrange",
+   "matchContains": [
+    "redmi note 8",
+    "redmi note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Redmi Note",
+   "model": "Redmi Note 9",
+   "modelPattern": "Redmi Note",
+   "tier": "midrange",
+   "matchContains": [
+    "redmi note 9",
+    "redmi note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Redmi Note",
+   "model": "Redmi Note 10",
+   "modelPattern": "Redmi Note",
+   "tier": "midrange",
+   "matchContains": [
+    "redmi note 10",
+    "redmi note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Redmi Note",
+   "model": "Redmi Note 11",
+   "modelPattern": "Redmi Note",
+   "tier": "midrange",
+   "matchContains": [
+    "redmi note 11",
+    "redmi note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Redmi Note",
+   "model": "Redmi Note 12",
+   "modelPattern": "Redmi Note",
+   "tier": "midrange",
+   "matchContains": [
+    "redmi note 12",
+    "redmi note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Redmi Note",
+   "model": "Redmi Note 13",
+   "modelPattern": "Redmi Note",
+   "tier": "midrange",
+   "matchContains": [
+    "redmi note 13",
+    "redmi note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Redmi Note",
+   "model": "Redmi Note 14",
+   "modelPattern": "Redmi Note",
+   "tier": "midrange",
+   "matchContains": [
+    "redmi note 14",
+    "redmi note"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Xiaomi",
+   "model": "Xiaomi 11",
+   "modelPattern": "Xiaomi",
+   "tier": "flagship",
+   "matchContains": [
+    "xiaomi 11",
+    "xiaomi"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Xiaomi",
+   "model": "Xiaomi 12",
+   "modelPattern": "Xiaomi",
+   "tier": "flagship",
+   "matchContains": [
+    "xiaomi 12",
+    "xiaomi"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Xiaomi",
+   "model": "Xiaomi 13",
+   "modelPattern": "Xiaomi",
+   "tier": "flagship",
+   "matchContains": [
+    "xiaomi 13",
+    "xiaomi"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Xiaomi",
+   "model": "Xiaomi 14",
+   "modelPattern": "Xiaomi",
+   "tier": "flagship",
+   "matchContains": [
+    "xiaomi 14",
+    "xiaomi"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "Xiaomi",
+   "model": "Xiaomi 15",
+   "modelPattern": "Xiaomi",
+   "tier": "flagship",
+   "matchContains": [
+    "xiaomi 15",
+    "xiaomi"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO X",
+   "model": "POCO X 3",
+   "modelPattern": "POCO X",
+   "tier": "midrange",
+   "matchContains": [
+    "poco x 3",
+    "poco x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO X",
+   "model": "POCO X 4",
+   "modelPattern": "POCO X",
+   "tier": "midrange",
+   "matchContains": [
+    "poco x 4",
+    "poco x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO X",
+   "model": "POCO X 5",
+   "modelPattern": "POCO X",
+   "tier": "midrange",
+   "matchContains": [
+    "poco x 5",
+    "poco x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO X",
+   "model": "POCO X 6",
+   "modelPattern": "POCO X",
+   "tier": "midrange",
+   "matchContains": [
+    "poco x 6",
+    "poco x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO X",
+   "model": "POCO X 7",
+   "modelPattern": "POCO X",
+   "tier": "midrange",
+   "matchContains": [
+    "poco x 7",
+    "poco x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO F",
+   "model": "POCO F 3",
+   "modelPattern": "POCO F",
+   "tier": "flagship",
+   "matchContains": [
+    "poco f 3",
+    "poco f"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO F",
+   "model": "POCO F 4",
+   "modelPattern": "POCO F",
+   "tier": "flagship",
+   "matchContains": [
+    "poco f 4",
+    "poco f"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO F",
+   "model": "POCO F 5",
+   "modelPattern": "POCO F",
+   "tier": "flagship",
+   "matchContains": [
+    "poco f 5",
+    "poco f"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO F",
+   "model": "POCO F 6",
+   "modelPattern": "POCO F",
+   "tier": "flagship",
+   "matchContains": [
+    "poco f 6",
+    "poco f"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Xiaomi",
+   "series": "POCO F",
+   "model": "POCO F 7",
+   "modelPattern": "POCO F",
+   "tier": "flagship",
+   "matchContains": [
+    "poco f 7",
+    "poco f"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "OnePlus",
+   "model": "OnePlus 8",
+   "modelPattern": "OnePlus / CPH / LE",
+   "tier": "flagship",
+   "matchContains": [
+    "oneplus 8",
+    "oneplus"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "OnePlus",
+   "model": "OnePlus 9",
+   "modelPattern": "OnePlus / CPH / LE",
+   "tier": "flagship",
+   "matchContains": [
+    "oneplus 9",
+    "oneplus"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "OnePlus",
+   "model": "OnePlus 10",
+   "modelPattern": "OnePlus / CPH / LE",
+   "tier": "flagship",
+   "matchContains": [
+    "oneplus 10",
+    "oneplus"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "OnePlus",
+   "model": "OnePlus 11",
+   "modelPattern": "OnePlus / CPH / LE",
+   "tier": "flagship",
+   "matchContains": [
+    "oneplus 11",
+    "oneplus"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "OnePlus",
+   "model": "OnePlus 12",
+   "modelPattern": "OnePlus / CPH / LE",
+   "tier": "flagship",
+   "matchContains": [
+    "oneplus 12",
+    "oneplus"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "OnePlus",
+   "model": "OnePlus 13",
+   "modelPattern": "OnePlus / CPH / LE",
+   "tier": "flagship",
+   "matchContains": [
+    "oneplus 13",
+    "oneplus"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "Nord",
+   "model": "Nord 1",
+   "modelPattern": "Nord",
+   "tier": "midrange",
+   "matchContains": [
+    "nord 1",
+    "nord"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "Nord",
+   "model": "Nord 2",
+   "modelPattern": "Nord",
+   "tier": "midrange",
+   "matchContains": [
+    "nord 2",
+    "nord"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "Nord",
+   "model": "Nord 3",
+   "modelPattern": "Nord",
+   "tier": "midrange",
+   "matchContains": [
+    "nord 3",
+    "nord"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "Nord",
+   "model": "Nord 4",
+   "modelPattern": "Nord",
+   "tier": "midrange",
+   "matchContains": [
+    "nord 4",
+    "nord"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "OnePlus",
+   "series": "Nord",
+   "model": "Nord 5",
+   "modelPattern": "Nord",
+   "tier": "midrange",
+   "matchContains": [
+    "nord 5",
+    "nord"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 20",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 20",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 25",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 25",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 30",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 30",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 35",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 35",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 40",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 40",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 45",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 45",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 50",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 50",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 55",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 55",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 60",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 60",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 65",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 65",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 70",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 70",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 75",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 75",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 80",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 80",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Moto G",
+   "model": "Moto G 85",
+   "modelPattern": "moto g",
+   "tier": "midrange",
+   "matchContains": [
+    "moto g 85",
+    "moto g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Edge",
+   "model": "Edge 20",
+   "modelPattern": "motorola edge",
+   "tier": "flagship",
+   "matchContains": [
+    "edge 20",
+    "edge"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Edge",
+   "model": "Edge 30",
+   "modelPattern": "motorola edge",
+   "tier": "flagship",
+   "matchContains": [
+    "edge 30",
+    "edge"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Edge",
+   "model": "Edge 40",
+   "modelPattern": "motorola edge",
+   "tier": "flagship",
+   "matchContains": [
+    "edge 40",
+    "edge"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Motorola",
+   "series": "Edge",
+   "model": "Edge 50",
+   "modelPattern": "motorola edge",
+   "tier": "flagship",
+   "matchContains": [
+    "edge 50",
+    "edge"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 1",
+   "model": "Xperia 1 1",
+   "modelPattern": "XQ-",
+   "tier": "flagship",
+   "matchContains": [
+    "xperia 1 1",
+    "xperia 1"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 1",
+   "model": "Xperia 1 2",
+   "modelPattern": "XQ-",
+   "tier": "flagship",
+   "matchContains": [
+    "xperia 1 2",
+    "xperia 1"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 1",
+   "model": "Xperia 1 3",
+   "modelPattern": "XQ-",
+   "tier": "flagship",
+   "matchContains": [
+    "xperia 1 3",
+    "xperia 1"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 1",
+   "model": "Xperia 1 4",
+   "modelPattern": "XQ-",
+   "tier": "flagship",
+   "matchContains": [
+    "xperia 1 4",
+    "xperia 1"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 1",
+   "model": "Xperia 1 5",
+   "modelPattern": "XQ-",
+   "tier": "flagship",
+   "matchContains": [
+    "xperia 1 5",
+    "xperia 1"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 1",
+   "model": "Xperia 1 6",
+   "modelPattern": "XQ-",
+   "tier": "flagship",
+   "matchContains": [
+    "xperia 1 6",
+    "xperia 1"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 1",
+   "model": "Xperia 1 7",
+   "modelPattern": "XQ-",
+   "tier": "flagship",
+   "matchContains": [
+    "xperia 1 7",
+    "xperia 1"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 10",
+   "model": "Xperia 10 1",
+   "modelPattern": "XQ-",
+   "tier": "midrange",
+   "matchContains": [
+    "xperia 10 1",
+    "xperia 10"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 10",
+   "model": "Xperia 10 2",
+   "modelPattern": "XQ-",
+   "tier": "midrange",
+   "matchContains": [
+    "xperia 10 2",
+    "xperia 10"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 10",
+   "model": "Xperia 10 3",
+   "modelPattern": "XQ-",
+   "tier": "midrange",
+   "matchContains": [
+    "xperia 10 3",
+    "xperia 10"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 10",
+   "model": "Xperia 10 4",
+   "modelPattern": "XQ-",
+   "tier": "midrange",
+   "matchContains": [
+    "xperia 10 4",
+    "xperia 10"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 10",
+   "model": "Xperia 10 5",
+   "modelPattern": "XQ-",
+   "tier": "midrange",
+   "matchContains": [
+    "xperia 10 5",
+    "xperia 10"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 10",
+   "model": "Xperia 10 6",
+   "modelPattern": "XQ-",
+   "tier": "midrange",
+   "matchContains": [
+    "xperia 10 6",
+    "xperia 10"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Sony",
+   "series": "Xperia 10",
+   "model": "Xperia 10 7",
+   "modelPattern": "XQ-",
+   "tier": "midrange",
+   "matchContains": [
+    "xperia 10 7",
+    "xperia 10"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nokia",
+   "series": "Nokia G",
+   "model": "Nokia G 10",
+   "modelPattern": "Nokia G",
+   "tier": "budget",
+   "matchContains": [
+    "nokia g 10",
+    "nokia g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nokia",
+   "series": "Nokia G",
+   "model": "Nokia G 20",
+   "modelPattern": "Nokia G",
+   "tier": "budget",
+   "matchContains": [
+    "nokia g 20",
+    "nokia g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nokia",
+   "series": "Nokia G",
+   "model": "Nokia G 30",
+   "modelPattern": "Nokia G",
+   "tier": "budget",
+   "matchContains": [
+    "nokia g 30",
+    "nokia g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nokia",
+   "series": "Nokia G",
+   "model": "Nokia G 40",
+   "modelPattern": "Nokia G",
+   "tier": "budget",
+   "matchContains": [
+    "nokia g 40",
+    "nokia g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nokia",
+   "series": "Nokia G",
+   "model": "Nokia G 50",
+   "modelPattern": "Nokia G",
+   "tier": "budget",
+   "matchContains": [
+    "nokia g 50",
+    "nokia g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nokia",
+   "series": "Nokia G",
+   "model": "Nokia G 60",
+   "modelPattern": "Nokia G",
+   "tier": "budget",
+   "matchContains": [
+    "nokia g 60",
+    "nokia g"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nokia",
+   "series": "Nokia X",
+   "model": "Nokia X 10",
+   "modelPattern": "Nokia X",
+   "tier": "midrange",
+   "matchContains": [
+    "nokia x 10",
+    "nokia x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nokia",
+   "series": "Nokia X",
+   "model": "Nokia X 20",
+   "modelPattern": "Nokia X",
+   "tier": "midrange",
+   "matchContains": [
+    "nokia x 20",
+    "nokia x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nokia",
+   "series": "Nokia X",
+   "model": "Nokia X 30",
+   "modelPattern": "Nokia X",
+   "tier": "midrange",
+   "matchContains": [
+    "nokia x 30",
+    "nokia x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "P",
+   "model": "P 30",
+   "modelPattern": "Huawei P",
+   "tier": "flagship",
+   "matchContains": [
+    "p 30",
+    "p"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "P",
+   "model": "P 35",
+   "modelPattern": "Huawei P",
+   "tier": "flagship",
+   "matchContains": [
+    "p 35",
+    "p"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "P",
+   "model": "P 40",
+   "modelPattern": "Huawei P",
+   "tier": "flagship",
+   "matchContains": [
+    "p 40",
+    "p"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "P",
+   "model": "P 45",
+   "modelPattern": "Huawei P",
+   "tier": "flagship",
+   "matchContains": [
+    "p 45",
+    "p"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "P",
+   "model": "P 50",
+   "modelPattern": "Huawei P",
+   "tier": "flagship",
+   "matchContains": [
+    "p 50",
+    "p"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "P",
+   "model": "P 55",
+   "modelPattern": "Huawei P",
+   "tier": "flagship",
+   "matchContains": [
+    "p 55",
+    "p"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "P",
+   "model": "P 60",
+   "modelPattern": "Huawei P",
+   "tier": "flagship",
+   "matchContains": [
+    "p 60",
+    "p"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "Mate",
+   "model": "Mate 30",
+   "modelPattern": "Huawei Mate",
+   "tier": "flagship",
+   "matchContains": [
+    "mate 30",
+    "mate"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "Mate",
+   "model": "Mate 35",
+   "modelPattern": "Huawei Mate",
+   "tier": "flagship",
+   "matchContains": [
+    "mate 35",
+    "mate"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "Mate",
+   "model": "Mate 40",
+   "modelPattern": "Huawei Mate",
+   "tier": "flagship",
+   "matchContains": [
+    "mate 40",
+    "mate"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "Mate",
+   "model": "Mate 45",
+   "modelPattern": "Huawei Mate",
+   "tier": "flagship",
+   "matchContains": [
+    "mate 45",
+    "mate"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "Mate",
+   "model": "Mate 50",
+   "modelPattern": "Huawei Mate",
+   "tier": "flagship",
+   "matchContains": [
+    "mate 50",
+    "mate"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "Mate",
+   "model": "Mate 55",
+   "modelPattern": "Huawei Mate",
+   "tier": "flagship",
+   "matchContains": [
+    "mate 55",
+    "mate"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Huawei",
+   "series": "Mate",
+   "model": "Mate 60",
+   "modelPattern": "Huawei Mate",
+   "tier": "flagship",
+   "matchContains": [
+    "mate 60",
+    "mate"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 50",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 50",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 60",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 60",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 70",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 70",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 80",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 80",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 90",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 90",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 100",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 100",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 110",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 110",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 120",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 120",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 130",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 130",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 140",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 140",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 150",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 150",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 160",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 160",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 170",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 170",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 180",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 180",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 190",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 190",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Honor",
+   "model": "Honor 200",
+   "modelPattern": "Honor",
+   "tier": "midrange",
+   "matchContains": [
+    "honor 200",
+    "honor"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Magic",
+   "model": "Magic 4",
+   "modelPattern": "Magic",
+   "tier": "flagship",
+   "matchContains": [
+    "magic 4",
+    "magic"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Magic",
+   "model": "Magic 5",
+   "modelPattern": "Magic",
+   "tier": "flagship",
+   "matchContains": [
+    "magic 5",
+    "magic"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Magic",
+   "model": "Magic 6",
+   "modelPattern": "Magic",
+   "tier": "flagship",
+   "matchContains": [
+    "magic 6",
+    "magic"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Honor",
+   "series": "Magic",
+   "model": "Magic 7",
+   "modelPattern": "Magic",
+   "tier": "flagship",
+   "matchContains": [
+    "magic 7",
+    "magic"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme GT",
+   "model": "Realme GT 1",
+   "modelPattern": "RMX",
+   "tier": "flagship",
+   "matchContains": [
+    "realme gt 1",
+    "realme gt"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme GT",
+   "model": "Realme GT 2",
+   "modelPattern": "RMX",
+   "tier": "flagship",
+   "matchContains": [
+    "realme gt 2",
+    "realme gt"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme GT",
+   "model": "Realme GT 3",
+   "modelPattern": "RMX",
+   "tier": "flagship",
+   "matchContains": [
+    "realme gt 3",
+    "realme gt"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme GT",
+   "model": "Realme GT 4",
+   "modelPattern": "RMX",
+   "tier": "flagship",
+   "matchContains": [
+    "realme gt 4",
+    "realme gt"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme GT",
+   "model": "Realme GT 5",
+   "modelPattern": "RMX",
+   "tier": "flagship",
+   "matchContains": [
+    "realme gt 5",
+    "realme gt"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme GT",
+   "model": "Realme GT 6",
+   "modelPattern": "RMX",
+   "tier": "flagship",
+   "matchContains": [
+    "realme gt 6",
+    "realme gt"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme GT",
+   "model": "Realme GT 7",
+   "modelPattern": "RMX",
+   "tier": "flagship",
+   "matchContains": [
+    "realme gt 7",
+    "realme gt"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme",
+   "model": "Realme 8",
+   "modelPattern": "RMX",
+   "tier": "midrange",
+   "matchContains": [
+    "realme 8",
+    "realme"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme",
+   "model": "Realme 9",
+   "modelPattern": "RMX",
+   "tier": "midrange",
+   "matchContains": [
+    "realme 9",
+    "realme"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme",
+   "model": "Realme 10",
+   "modelPattern": "RMX",
+   "tier": "midrange",
+   "matchContains": [
+    "realme 10",
+    "realme"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme",
+   "model": "Realme 11",
+   "modelPattern": "RMX",
+   "tier": "midrange",
+   "matchContains": [
+    "realme 11",
+    "realme"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme",
+   "model": "Realme 12",
+   "modelPattern": "RMX",
+   "tier": "midrange",
+   "matchContains": [
+    "realme 12",
+    "realme"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme",
+   "model": "Realme 13",
+   "modelPattern": "RMX",
+   "tier": "midrange",
+   "matchContains": [
+    "realme 13",
+    "realme"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Realme",
+   "series": "Realme",
+   "model": "Realme 14",
+   "modelPattern": "RMX",
+   "tier": "midrange",
+   "matchContains": [
+    "realme 14",
+    "realme"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Find X",
+   "model": "Find X 3",
+   "modelPattern": "CPH / Find X",
+   "tier": "flagship",
+   "matchContains": [
+    "find x 3",
+    "find x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Find X",
+   "model": "Find X 4",
+   "modelPattern": "CPH / Find X",
+   "tier": "flagship",
+   "matchContains": [
+    "find x 4",
+    "find x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Find X",
+   "model": "Find X 5",
+   "modelPattern": "CPH / Find X",
+   "tier": "flagship",
+   "matchContains": [
+    "find x 5",
+    "find x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Find X",
+   "model": "Find X 6",
+   "modelPattern": "CPH / Find X",
+   "tier": "flagship",
+   "matchContains": [
+    "find x 6",
+    "find x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Find X",
+   "model": "Find X 7",
+   "modelPattern": "CPH / Find X",
+   "tier": "flagship",
+   "matchContains": [
+    "find x 7",
+    "find x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Find X",
+   "model": "Find X 8",
+   "modelPattern": "CPH / Find X",
+   "tier": "flagship",
+   "matchContains": [
+    "find x 8",
+    "find x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Reno",
+   "model": "Reno 6",
+   "modelPattern": "CPH / Reno",
+   "tier": "midrange",
+   "matchContains": [
+    "reno 6",
+    "reno"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Reno",
+   "model": "Reno 7",
+   "modelPattern": "CPH / Reno",
+   "tier": "midrange",
+   "matchContains": [
+    "reno 7",
+    "reno"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Reno",
+   "model": "Reno 8",
+   "modelPattern": "CPH / Reno",
+   "tier": "midrange",
+   "matchContains": [
+    "reno 8",
+    "reno"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Reno",
+   "model": "Reno 9",
+   "modelPattern": "CPH / Reno",
+   "tier": "midrange",
+   "matchContains": [
+    "reno 9",
+    "reno"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Reno",
+   "model": "Reno 10",
+   "modelPattern": "CPH / Reno",
+   "tier": "midrange",
+   "matchContains": [
+    "reno 10",
+    "reno"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Reno",
+   "model": "Reno 11",
+   "modelPattern": "CPH / Reno",
+   "tier": "midrange",
+   "matchContains": [
+    "reno 11",
+    "reno"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Reno",
+   "model": "Reno 12",
+   "modelPattern": "CPH / Reno",
+   "tier": "midrange",
+   "matchContains": [
+    "reno 12",
+    "reno"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Oppo",
+   "series": "Reno",
+   "model": "Reno 13",
+   "modelPattern": "CPH / Reno",
+   "tier": "midrange",
+   "matchContains": [
+    "reno 13",
+    "reno"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 70",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 70",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 80",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 80",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 90",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 90",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 100",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 100",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 110",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 110",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 120",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 120",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 130",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 130",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 140",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 140",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 150",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 150",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 160",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 160",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 170",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 170",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 180",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 180",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 190",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 190",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo X",
+   "model": "Vivo X 200",
+   "modelPattern": "V2xxx",
+   "tier": "flagship",
+   "matchContains": [
+    "vivo x 200",
+    "vivo x"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo V",
+   "model": "Vivo V 20",
+   "modelPattern": "V2xxx",
+   "tier": "midrange",
+   "matchContains": [
+    "vivo v 20",
+    "vivo v"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo V",
+   "model": "Vivo V 25",
+   "modelPattern": "V2xxx",
+   "tier": "midrange",
+   "matchContains": [
+    "vivo v 25",
+    "vivo v"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo V",
+   "model": "Vivo V 30",
+   "modelPattern": "V2xxx",
+   "tier": "midrange",
+   "matchContains": [
+    "vivo v 30",
+    "vivo v"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo V",
+   "model": "Vivo V 35",
+   "modelPattern": "V2xxx",
+   "tier": "midrange",
+   "matchContains": [
+    "vivo v 35",
+    "vivo v"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Vivo",
+   "series": "Vivo V",
+   "model": "Vivo V 40",
+   "modelPattern": "V2xxx",
+   "tier": "midrange",
+   "matchContains": [
+    "vivo v 40",
+    "vivo v"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Asus",
+   "series": "ROG Phone",
+   "model": "ROG Phone 5",
+   "modelPattern": "ASUS_AI",
+   "tier": "gaming",
+   "matchContains": [
+    "rog phone 5",
+    "rog phone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Asus",
+   "series": "ROG Phone",
+   "model": "ROG Phone 6",
+   "modelPattern": "ASUS_AI",
+   "tier": "gaming",
+   "matchContains": [
+    "rog phone 6",
+    "rog phone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Asus",
+   "series": "ROG Phone",
+   "model": "ROG Phone 7",
+   "modelPattern": "ASUS_AI",
+   "tier": "gaming",
+   "matchContains": [
+    "rog phone 7",
+    "rog phone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Asus",
+   "series": "ROG Phone",
+   "model": "ROG Phone 8",
+   "modelPattern": "ASUS_AI",
+   "tier": "gaming",
+   "matchContains": [
+    "rog phone 8",
+    "rog phone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Asus",
+   "series": "ROG Phone",
+   "model": "ROG Phone 9",
+   "modelPattern": "ASUS_AI",
+   "tier": "gaming",
+   "matchContains": [
+    "rog phone 9",
+    "rog phone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Asus",
+   "series": "Zenfone",
+   "model": "Zenfone 8",
+   "modelPattern": "ASUS_AI",
+   "tier": "flagship",
+   "matchContains": [
+    "zenfone 8",
+    "zenfone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Asus",
+   "series": "Zenfone",
+   "model": "Zenfone 9",
+   "modelPattern": "ASUS_AI",
+   "tier": "flagship",
+   "matchContains": [
+    "zenfone 9",
+    "zenfone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Asus",
+   "series": "Zenfone",
+   "model": "Zenfone 10",
+   "modelPattern": "ASUS_AI",
+   "tier": "flagship",
+   "matchContains": [
+    "zenfone 10",
+    "zenfone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Asus",
+   "series": "Zenfone",
+   "model": "Zenfone 11",
+   "modelPattern": "ASUS_AI",
+   "tier": "flagship",
+   "matchContains": [
+    "zenfone 11",
+    "zenfone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nothing",
+   "series": "Phone",
+   "model": "Phone 1",
+   "modelPattern": "A0xx",
+   "tier": "midrange",
+   "matchContains": [
+    "phone 1",
+    "phone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nothing",
+   "series": "Phone",
+   "model": "Phone 2",
+   "modelPattern": "A0xx",
+   "tier": "midrange",
+   "matchContains": [
+    "phone 2",
+    "phone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Nothing",
+   "series": "Phone",
+   "model": "Phone 3",
+   "modelPattern": "A0xx",
+   "tier": "midrange",
+   "matchContains": [
+    "phone 3",
+    "phone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Fairphone",
+   "series": "Fairphone",
+   "model": "Fairphone 3",
+   "modelPattern": "FP",
+   "tier": "sustainable",
+   "matchContains": [
+    "fairphone 3",
+    "fairphone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Fairphone",
+   "series": "Fairphone",
+   "model": "Fairphone 4",
+   "modelPattern": "FP",
+   "tier": "sustainable",
+   "matchContains": [
+    "fairphone 4",
+    "fairphone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Fairphone",
+   "series": "Fairphone",
+   "model": "Fairphone 5",
+   "modelPattern": "FP",
+   "tier": "sustainable",
+   "matchContains": [
+    "fairphone 5",
+    "fairphone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Fairphone",
+   "series": "Fairphone",
+   "model": "Fairphone 6",
+   "modelPattern": "FP",
+   "tier": "sustainable",
+   "matchContains": [
+    "fairphone 6",
+    "fairphone"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Infinix",
+   "series": "Hot",
+   "model": "Hot 20",
+   "modelPattern": "Infinix X",
+   "tier": "budget",
+   "matchContains": [
+    "hot 20",
+    "hot"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Infinix",
+   "series": "Hot",
+   "model": "Hot 25",
+   "modelPattern": "Infinix X",
+   "tier": "budget",
+   "matchContains": [
+    "hot 25",
+    "hot"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Infinix",
+   "series": "Hot",
+   "model": "Hot 30",
+   "modelPattern": "Infinix X",
+   "tier": "budget",
+   "matchContains": [
+    "hot 30",
+    "hot"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Infinix",
+   "series": "Hot",
+   "model": "Hot 35",
+   "modelPattern": "Infinix X",
+   "tier": "budget",
+   "matchContains": [
+    "hot 35",
+    "hot"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Infinix",
+   "series": "Hot",
+   "model": "Hot 40",
+   "modelPattern": "Infinix X",
+   "tier": "budget",
+   "matchContains": [
+    "hot 40",
+    "hot"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Infinix",
+   "series": "Hot",
+   "model": "Hot 45",
+   "modelPattern": "Infinix X",
+   "tier": "budget",
+   "matchContains": [
+    "hot 45",
+    "hot"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Infinix",
+   "series": "Hot",
+   "model": "Hot 50",
+   "modelPattern": "Infinix X",
+   "tier": "budget",
+   "matchContains": [
+    "hot 50",
+    "hot"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Tecno",
+   "series": "Spark",
+   "model": "Spark 10",
+   "modelPattern": "TECNO",
+   "tier": "budget",
+   "matchContains": [
+    "spark 10",
+    "spark"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Tecno",
+   "series": "Spark",
+   "model": "Spark 12",
+   "modelPattern": "TECNO",
+   "tier": "budget",
+   "matchContains": [
+    "spark 12",
+    "spark"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Tecno",
+   "series": "Spark",
+   "model": "Spark 14",
+   "modelPattern": "TECNO",
+   "tier": "budget",
+   "matchContains": [
+    "spark 14",
+    "spark"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Tecno",
+   "series": "Spark",
+   "model": "Spark 16",
+   "modelPattern": "TECNO",
+   "tier": "budget",
+   "matchContains": [
+    "spark 16",
+    "spark"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Tecno",
+   "series": "Spark",
+   "model": "Spark 18",
+   "modelPattern": "TECNO",
+   "tier": "budget",
+   "matchContains": [
+    "spark 18",
+    "spark"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Tecno",
+   "series": "Spark",
+   "model": "Spark 20",
+   "modelPattern": "TECNO",
+   "tier": "budget",
+   "matchContains": [
+    "spark 20",
+    "spark"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Tecno",
+   "series": "Spark",
+   "model": "Spark 22",
+   "modelPattern": "TECNO",
+   "tier": "budget",
+   "matchContains": [
+    "spark 22",
+    "spark"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "Tecno",
+   "series": "Spark",
+   "model": "Spark 24",
+   "modelPattern": "TECNO",
+   "tier": "budget",
+   "matchContains": [
+    "spark 24",
+    "spark"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "LG",
+   "series": "LG Velvet",
+   "model": "LG Velvet 1",
+   "modelPattern": "LM-G",
+   "tier": "midrange",
+   "matchContains": [
+    "lg velvet 1",
+    "lg velvet"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "LG",
+   "series": "LG Velvet",
+   "model": "LG Velvet 2",
+   "modelPattern": "LM-G",
+   "tier": "midrange",
+   "matchContains": [
+    "lg velvet 2",
+    "lg velvet"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "HTC",
+   "series": "U",
+   "model": "U 11",
+   "modelPattern": "HTC U",
+   "tier": "flagship",
+   "matchContains": [
+    "u 11",
+    "u"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "HTC",
+   "series": "U",
+   "model": "U 13",
+   "modelPattern": "HTC U",
+   "tier": "flagship",
+   "matchContains": [
+    "u 13",
+    "u"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "HTC",
+   "series": "U",
+   "model": "U 15",
+   "modelPattern": "HTC U",
+   "tier": "flagship",
+   "matchContains": [
+    "u 15",
+    "u"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "HTC",
+   "series": "U",
+   "model": "U 17",
+   "modelPattern": "HTC U",
+   "tier": "flagship",
+   "matchContains": [
+    "u 17",
+    "u"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "HTC",
+   "series": "U",
+   "model": "U 19",
+   "modelPattern": "HTC U",
+   "tier": "flagship",
+   "matchContains": [
+    "u 19",
+    "u"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "HTC",
+   "series": "U",
+   "model": "U 21",
+   "modelPattern": "HTC U",
+   "tier": "flagship",
+   "matchContains": [
+    "u 21",
+    "u"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  },
+  {
+   "manufacturer": "HTC",
+   "series": "U",
+   "model": "U 23",
+   "modelPattern": "HTC U",
+   "tier": "flagship",
+   "matchContains": [
+    "u 23",
+    "u"
+   ],
+   "note": "Generic series pattern for matching {device_model}/{device_manufacturer} text; exact retail variants differ by region."
+  }
+ ]
+}

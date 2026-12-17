@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MDAuto own network security config (v39). Cleartext stays
+     permitted exactly as before (usesCleartextTraffic=true):
+     macros, terminal tools and clones legitimately talk to
+     plain-HTTP local/LAN endpoints. System + user CAs trusted. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

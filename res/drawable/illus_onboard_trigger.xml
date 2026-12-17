@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MDAuto original onboarding illustration (own design, v9: trigger). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp" android:height="180dp"
+    android:viewportWidth="240" android:viewportHeight="180">
+    <path android:pathData="M0,0 L240,0 L240,180 L0,180 Z" android:fillColor="#FFF4E5"/>
+    <path android:pathData="M120,35 a42,42 0 1,0 0.01,0" android:fillColor="#00000000" android:strokeColor="#F2A93B" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M120,60 L120,90 L142,102" android:fillColor="#00000000" android:strokeColor="#8C6D4F" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M45,45 C60,35 75,40 82,52 M195,45 C180,35 165,40 158,52" android:fillColor="#00000000" android:strokeColor="#FF7A72" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M70,150 L170,150" android:fillColor="#00000000" android:strokeColor="#2EC4B6" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+</vector>

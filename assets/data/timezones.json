@@ -1,0 +1,3769 @@
+{
+ "kind": "timezones",
+ "source": "IANA tzdata zone.tab (public domain); offsets computed for 2026",
+ "count": 418,
+ "timezones": [
+  {
+   "name": "Europe/Andorra",
+   "country": "AD",
+   "coordinates": "+4230+00131",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Dubai",
+   "country": "AE",
+   "coordinates": "+2518+05518",
+   "comment": "",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Kabul",
+   "country": "AF",
+   "coordinates": "+3431+06912",
+   "comment": "",
+   "utcOffsetMinutesJan": 270,
+   "utcOffsetMinutesJul": 270,
+   "observesDst": false
+  },
+  {
+   "name": "America/Antigua",
+   "country": "AG",
+   "coordinates": "+1703-06148",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Anguilla",
+   "country": "AI",
+   "coordinates": "+1812-06304",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Tirane",
+   "country": "AL",
+   "coordinates": "+4120+01950",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Yerevan",
+   "country": "AM",
+   "coordinates": "+4011+04430",
+   "comment": "",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Luanda",
+   "country": "AO",
+   "coordinates": "-0848+01314",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Antarctica/McMurdo",
+   "country": "AQ",
+   "coordinates": "-7750+16636",
+   "comment": "New Zealand time - McMurdo, South Pole",
+   "utcOffsetMinutesJan": 780,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": true
+  },
+  {
+   "name": "Antarctica/Casey",
+   "country": "AQ",
+   "coordinates": "-6617+11031",
+   "comment": "Casey",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Antarctica/Davis",
+   "country": "AQ",
+   "coordinates": "-6835+07758",
+   "comment": "Davis",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Antarctica/DumontDUrville",
+   "country": "AQ",
+   "coordinates": "-6640+14001",
+   "comment": "Dumont-d'Urville",
+   "utcOffsetMinutesJan": 600,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": false
+  },
+  {
+   "name": "Antarctica/Mawson",
+   "country": "AQ",
+   "coordinates": "-6736+06253",
+   "comment": "Mawson",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Antarctica/Palmer",
+   "country": "AQ",
+   "coordinates": "-6448-06406",
+   "comment": "Palmer",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "Antarctica/Rothera",
+   "country": "AQ",
+   "coordinates": "-6734-06808",
+   "comment": "Rothera",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "Antarctica/Syowa",
+   "country": "AQ",
+   "coordinates": "-690022+0393524",
+   "comment": "Syowa",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Antarctica/Troll",
+   "country": "AQ",
+   "coordinates": "-720041+0023206",
+   "comment": "Troll",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Antarctica/Vostok",
+   "country": "AQ",
+   "coordinates": "-7824+10654",
+   "comment": "Vostok",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/Buenos_Aires",
+   "country": "AR",
+   "coordinates": "-3436-05827",
+   "comment": "Buenos Aires (BA, CF)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/Cordoba",
+   "country": "AR",
+   "coordinates": "-3124-06411",
+   "comment": "Argentina (most areas: CB, CC, CN, ER, FM, MN, SE, SF)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/Salta",
+   "country": "AR",
+   "coordinates": "-2447-06525",
+   "comment": "Salta (SA, LP, NQ, RN)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/Jujuy",
+   "country": "AR",
+   "coordinates": "-2411-06518",
+   "comment": "Jujuy (JY)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/Tucuman",
+   "country": "AR",
+   "coordinates": "-2649-06513",
+   "comment": "Tucuman (TM)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/Catamarca",
+   "country": "AR",
+   "coordinates": "-2828-06547",
+   "comment": "Catamarca (CT), Chubut (CH)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/La_Rioja",
+   "country": "AR",
+   "coordinates": "-2926-06651",
+   "comment": "La Rioja (LR)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/San_Juan",
+   "country": "AR",
+   "coordinates": "-3132-06831",
+   "comment": "San Juan (SJ)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/Mendoza",
+   "country": "AR",
+   "coordinates": "-3253-06849",
+   "comment": "Mendoza (MZ)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/San_Luis",
+   "country": "AR",
+   "coordinates": "-3319-06621",
+   "comment": "San Luis (SL)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/Rio_Gallegos",
+   "country": "AR",
+   "coordinates": "-5138-06913",
+   "comment": "Santa Cruz (SC)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Argentina/Ushuaia",
+   "country": "AR",
+   "coordinates": "-5448-06818",
+   "comment": "Tierra del Fuego (TF)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Pago_Pago",
+   "country": "AS",
+   "coordinates": "-1416-17042",
+   "comment": "",
+   "utcOffsetMinutesJan": -660,
+   "utcOffsetMinutesJul": -660,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Vienna",
+   "country": "AT",
+   "coordinates": "+4813+01620",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Australia/Lord_Howe",
+   "country": "AU",
+   "coordinates": "-3133+15905",
+   "comment": "Lord Howe Island",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 630,
+   "observesDst": true
+  },
+  {
+   "name": "Antarctica/Macquarie",
+   "country": "AU",
+   "coordinates": "-5430+15857",
+   "comment": "Macquarie Island",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": true
+  },
+  {
+   "name": "Australia/Hobart",
+   "country": "AU",
+   "coordinates": "-4253+14719",
+   "comment": "Tasmania",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": true
+  },
+  {
+   "name": "Australia/Melbourne",
+   "country": "AU",
+   "coordinates": "-3749+14458",
+   "comment": "Victoria",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": true
+  },
+  {
+   "name": "Australia/Sydney",
+   "country": "AU",
+   "coordinates": "-3352+15113",
+   "comment": "New South Wales (most areas)",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": true
+  },
+  {
+   "name": "Australia/Broken_Hill",
+   "country": "AU",
+   "coordinates": "-3157+14127",
+   "comment": "New South Wales (Yancowinna)",
+   "utcOffsetMinutesJan": 630,
+   "utcOffsetMinutesJul": 570,
+   "observesDst": true
+  },
+  {
+   "name": "Australia/Brisbane",
+   "country": "AU",
+   "coordinates": "-2728+15302",
+   "comment": "Queensland (most areas)",
+   "utcOffsetMinutesJan": 600,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": false
+  },
+  {
+   "name": "Australia/Lindeman",
+   "country": "AU",
+   "coordinates": "-2016+14900",
+   "comment": "Queensland (Whitsunday Islands)",
+   "utcOffsetMinutesJan": 600,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": false
+  },
+  {
+   "name": "Australia/Adelaide",
+   "country": "AU",
+   "coordinates": "-3455+13835",
+   "comment": "South Australia",
+   "utcOffsetMinutesJan": 630,
+   "utcOffsetMinutesJul": 570,
+   "observesDst": true
+  },
+  {
+   "name": "Australia/Darwin",
+   "country": "AU",
+   "coordinates": "-1228+13050",
+   "comment": "Northern Territory",
+   "utcOffsetMinutesJan": 570,
+   "utcOffsetMinutesJul": 570,
+   "observesDst": false
+  },
+  {
+   "name": "Australia/Perth",
+   "country": "AU",
+   "coordinates": "-3157+11551",
+   "comment": "Western Australia (most areas)",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Australia/Eucla",
+   "country": "AU",
+   "coordinates": "-3143+12852",
+   "comment": "Western Australia (Eucla)",
+   "utcOffsetMinutesJan": 525,
+   "utcOffsetMinutesJul": 525,
+   "observesDst": false
+  },
+  {
+   "name": "America/Aruba",
+   "country": "AW",
+   "coordinates": "+1230-06958",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Mariehamn",
+   "country": "AX",
+   "coordinates": "+6006+01957",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Baku",
+   "country": "AZ",
+   "coordinates": "+4023+04951",
+   "comment": "",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Sarajevo",
+   "country": "BA",
+   "coordinates": "+4352+01825",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "America/Barbados",
+   "country": "BB",
+   "coordinates": "+1306-05937",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Dhaka",
+   "country": "BD",
+   "coordinates": "+2343+09025",
+   "comment": "",
+   "utcOffsetMinutesJan": 360,
+   "utcOffsetMinutesJul": 360,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Brussels",
+   "country": "BE",
+   "coordinates": "+5050+00420",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Ouagadougou",
+   "country": "BF",
+   "coordinates": "+1222-00131",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Sofia",
+   "country": "BG",
+   "coordinates": "+4241+02319",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Bahrain",
+   "country": "BH",
+   "coordinates": "+2623+05035",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Bujumbura",
+   "country": "BI",
+   "coordinates": "-0323+02922",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Porto-Novo",
+   "country": "BJ",
+   "coordinates": "+0629+00237",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "America/St_Barthelemy",
+   "country": "BL",
+   "coordinates": "+1753-06251",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Atlantic/Bermuda",
+   "country": "BM",
+   "coordinates": "+3217-06446",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Brunei",
+   "country": "BN",
+   "coordinates": "+0456+11455",
+   "comment": "",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "America/La_Paz",
+   "country": "BO",
+   "coordinates": "-1630-06809",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Kralendijk",
+   "country": "BQ",
+   "coordinates": "+120903-0681636",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Noronha",
+   "country": "BR",
+   "coordinates": "-0351-03225",
+   "comment": "Atlantic islands",
+   "utcOffsetMinutesJan": -120,
+   "utcOffsetMinutesJul": -120,
+   "observesDst": false
+  },
+  {
+   "name": "America/Belem",
+   "country": "BR",
+   "coordinates": "-0127-04829",
+   "comment": "Para (east), Amapa",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Fortaleza",
+   "country": "BR",
+   "coordinates": "-0343-03830",
+   "comment": "Brazil (northeast: MA, PI, CE, RN, PB)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Recife",
+   "country": "BR",
+   "coordinates": "-0803-03454",
+   "comment": "Pernambuco",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Araguaina",
+   "country": "BR",
+   "coordinates": "-0712-04812",
+   "comment": "Tocantins",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Maceio",
+   "country": "BR",
+   "coordinates": "-0940-03543",
+   "comment": "Alagoas, Sergipe",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Bahia",
+   "country": "BR",
+   "coordinates": "-1259-03831",
+   "comment": "Bahia",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Sao_Paulo",
+   "country": "BR",
+   "coordinates": "-2332-04637",
+   "comment": "Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Campo_Grande",
+   "country": "BR",
+   "coordinates": "-2027-05437",
+   "comment": "Mato Grosso do Sul",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Cuiaba",
+   "country": "BR",
+   "coordinates": "-1535-05605",
+   "comment": "Mato Grosso",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Santarem",
+   "country": "BR",
+   "coordinates": "-0226-05452",
+   "comment": "Para (west)",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Porto_Velho",
+   "country": "BR",
+   "coordinates": "-0846-06354",
+   "comment": "Rondonia",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Boa_Vista",
+   "country": "BR",
+   "coordinates": "+0249-06040",
+   "comment": "Roraima",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Manaus",
+   "country": "BR",
+   "coordinates": "-0308-06001",
+   "comment": "Amazonas (east)",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Eirunepe",
+   "country": "BR",
+   "coordinates": "-0640-06952",
+   "comment": "Amazonas (west)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "America/Rio_Branco",
+   "country": "BR",
+   "coordinates": "-0958-06748",
+   "comment": "Acre",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "America/Nassau",
+   "country": "BS",
+   "coordinates": "+2505-07721",
+   "comment": "",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Thimphu",
+   "country": "BT",
+   "coordinates": "+2728+08939",
+   "comment": "",
+   "utcOffsetMinutesJan": 360,
+   "utcOffsetMinutesJul": 360,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Gaborone",
+   "country": "BW",
+   "coordinates": "-2439+02555",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Minsk",
+   "country": "BY",
+   "coordinates": "+5354+02734",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Belize",
+   "country": "BZ",
+   "coordinates": "+1730-08812",
+   "comment": "",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/St_Johns",
+   "country": "CA",
+   "coordinates": "+4734-05243",
+   "comment": "Newfoundland, Labrador (SE)",
+   "utcOffsetMinutesJan": -210,
+   "utcOffsetMinutesJul": -150,
+   "observesDst": true
+  },
+  {
+   "name": "America/Halifax",
+   "country": "CA",
+   "coordinates": "+4439-06336",
+   "comment": "Atlantic - NS (most areas), PE",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": true
+  },
+  {
+   "name": "America/Glace_Bay",
+   "country": "CA",
+   "coordinates": "+4612-05957",
+   "comment": "Atlantic - NS (Cape Breton)",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": true
+  },
+  {
+   "name": "America/Moncton",
+   "country": "CA",
+   "coordinates": "+4606-06447",
+   "comment": "Atlantic - New Brunswick",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": true
+  },
+  {
+   "name": "America/Goose_Bay",
+   "country": "CA",
+   "coordinates": "+5320-06025",
+   "comment": "Atlantic - Labrador (most areas)",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": true
+  },
+  {
+   "name": "America/Blanc-Sablon",
+   "country": "CA",
+   "coordinates": "+5125-05707",
+   "comment": "AST - QC (Lower North Shore)",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Toronto",
+   "country": "CA",
+   "coordinates": "+4339-07923",
+   "comment": "Eastern - ON & QC (most areas)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Iqaluit",
+   "country": "CA",
+   "coordinates": "+6344-06828",
+   "comment": "Eastern - NU (most areas)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Atikokan",
+   "country": "CA",
+   "coordinates": "+484531-0913718",
+   "comment": "EST - ON (Atikokan), NU (Coral H)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "America/Winnipeg",
+   "country": "CA",
+   "coordinates": "+4953-09709",
+   "comment": "EST - Manitoba, ON (northwest)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/Resolute",
+   "country": "CA",
+   "coordinates": "+744144-0944945",
+   "comment": "Central - NU (Resolute)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/Rankin_Inlet",
+   "country": "CA",
+   "coordinates": "+624900-0920459",
+   "comment": "Central - NU (central)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/Regina",
+   "country": "CA",
+   "coordinates": "+5024-10439",
+   "comment": "CST - SK (most areas)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Swift_Current",
+   "country": "CA",
+   "coordinates": "+5017-10750",
+   "comment": "CST - SK (midwest)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Edmonton",
+   "country": "CA",
+   "coordinates": "+5333-11328",
+   "comment": "CST - AB, BC(E), NT(E), SK(W)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": true
+  },
+  {
+   "name": "America/Cambridge_Bay",
+   "country": "CA",
+   "coordinates": "+690650-1050310",
+   "comment": "Mountain - NU (west)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": true
+  },
+  {
+   "name": "America/Inuvik",
+   "country": "CA",
+   "coordinates": "+682059-1334300",
+   "comment": "CST - NT (west)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": true
+  },
+  {
+   "name": "America/Vancouver",
+   "country": "CA",
+   "coordinates": "+4916-12307",
+   "comment": "MST - BC (most areas)",
+   "utcOffsetMinutesJan": -480,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": true
+  },
+  {
+   "name": "America/Creston",
+   "country": "CA",
+   "coordinates": "+4906-11631",
+   "comment": "MST - BC (Creston)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": false
+  },
+  {
+   "name": "America/Dawson_Creek",
+   "country": "CA",
+   "coordinates": "+5546-12014",
+   "comment": "MST - BC (Dawson Cr, Ft St John)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": false
+  },
+  {
+   "name": "America/Fort_Nelson",
+   "country": "CA",
+   "coordinates": "+5848-12242",
+   "comment": "MST - BC (Ft Nelson)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": false
+  },
+  {
+   "name": "America/Whitehorse",
+   "country": "CA",
+   "coordinates": "+6043-13503",
+   "comment": "MST - Yukon (east)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": false
+  },
+  {
+   "name": "America/Dawson",
+   "country": "CA",
+   "coordinates": "+6404-13925",
+   "comment": "MST - Yukon (west)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Cocos",
+   "country": "CC",
+   "coordinates": "-1210+09655",
+   "comment": "",
+   "utcOffsetMinutesJan": 390,
+   "utcOffsetMinutesJul": 390,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Kinshasa",
+   "country": "CD",
+   "coordinates": "-0418+01518",
+   "comment": "Dem. Rep. of Congo (west)",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Lubumbashi",
+   "country": "CD",
+   "coordinates": "-1140+02728",
+   "comment": "Dem. Rep. of Congo (east)",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Bangui",
+   "country": "CF",
+   "coordinates": "+0422+01835",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Brazzaville",
+   "country": "CG",
+   "coordinates": "-0416+01517",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Zurich",
+   "country": "CH",
+   "coordinates": "+4723+00832",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Abidjan",
+   "country": "CI",
+   "coordinates": "+0519-00402",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Rarotonga",
+   "country": "CK",
+   "coordinates": "-2114-15946",
+   "comment": "",
+   "utcOffsetMinutesJan": -600,
+   "utcOffsetMinutesJul": -600,
+   "observesDst": false
+  },
+  {
+   "name": "America/Santiago",
+   "country": "CL",
+   "coordinates": "-3327-07040",
+   "comment": "most of Chile",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Coyhaique",
+   "country": "CL",
+   "coordinates": "-4534-07204",
+   "comment": "Aysen Region",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Punta_Arenas",
+   "country": "CL",
+   "coordinates": "-5309-07055",
+   "comment": "Magallanes Region",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Easter",
+   "country": "CL",
+   "coordinates": "-2709-10926",
+   "comment": "Easter Island",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Douala",
+   "country": "CM",
+   "coordinates": "+0403+00942",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Shanghai",
+   "country": "CN",
+   "coordinates": "+3114+12128",
+   "comment": "Beijing Time",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Urumqi",
+   "country": "CN",
+   "coordinates": "+4348+08735",
+   "comment": "Xinjiang Time",
+   "utcOffsetMinutesJan": 360,
+   "utcOffsetMinutesJul": 360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Bogota",
+   "country": "CO",
+   "coordinates": "+0436-07405",
+   "comment": "",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "America/Costa_Rica",
+   "country": "CR",
+   "coordinates": "+0956-08405",
+   "comment": "",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Havana",
+   "country": "CU",
+   "coordinates": "+2308-08222",
+   "comment": "",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "Atlantic/Cape_Verde",
+   "country": "CV",
+   "coordinates": "+1455-02331",
+   "comment": "",
+   "utcOffsetMinutesJan": -60,
+   "utcOffsetMinutesJul": -60,
+   "observesDst": false
+  },
+  {
+   "name": "America/Curacao",
+   "country": "CW",
+   "coordinates": "+1211-06900",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Christmas",
+   "country": "CX",
+   "coordinates": "-1025+10543",
+   "comment": "",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Nicosia",
+   "country": "CY",
+   "coordinates": "+3510+03322",
+   "comment": "most of Cyprus",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Famagusta",
+   "country": "CY",
+   "coordinates": "+3507+03357",
+   "comment": "Northern Cyprus",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Prague",
+   "country": "CZ",
+   "coordinates": "+5005+01426",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Berlin",
+   "country": "DE",
+   "coordinates": "+5230+01322",
+   "comment": "most of Germany",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Busingen",
+   "country": "DE",
+   "coordinates": "+4742+00841",
+   "comment": "Busingen",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Djibouti",
+   "country": "DJ",
+   "coordinates": "+1136+04309",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Copenhagen",
+   "country": "DK",
+   "coordinates": "+5540+01235",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "America/Dominica",
+   "country": "DM",
+   "coordinates": "+1518-06124",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Santo_Domingo",
+   "country": "DO",
+   "coordinates": "+1828-06954",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Algiers",
+   "country": "DZ",
+   "coordinates": "+3647+00303",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "America/Guayaquil",
+   "country": "EC",
+   "coordinates": "-0210-07950",
+   "comment": "Ecuador (mainland)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Galapagos",
+   "country": "EC",
+   "coordinates": "-0054-08936",
+   "comment": "Galapagos Islands",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Tallinn",
+   "country": "EE",
+   "coordinates": "+5925+02445",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Cairo",
+   "country": "EG",
+   "coordinates": "+3003+03115",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/El_Aaiun",
+   "country": "EH",
+   "coordinates": "+2709-01312",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Asmara",
+   "country": "ER",
+   "coordinates": "+1520+03853",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Madrid",
+   "country": "ES",
+   "coordinates": "+4024-00341",
+   "comment": "Spain (mainland)",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Ceuta",
+   "country": "ES",
+   "coordinates": "+3553-00519",
+   "comment": "Ceuta, Melilla",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Atlantic/Canary",
+   "country": "ES",
+   "coordinates": "+2806-01524",
+   "comment": "Canary Islands",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Addis_Ababa",
+   "country": "ET",
+   "coordinates": "+0902+03842",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Helsinki",
+   "country": "FI",
+   "coordinates": "+6010+02458",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Pacific/Fiji",
+   "country": "FJ",
+   "coordinates": "-1808+17825",
+   "comment": "",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "Atlantic/Stanley",
+   "country": "FK",
+   "coordinates": "-5142-05751",
+   "comment": "",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Chuuk",
+   "country": "FM",
+   "coordinates": "+0725+15147",
+   "comment": "Chuuk/Truk, Yap",
+   "utcOffsetMinutesJan": 600,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Pohnpei",
+   "country": "FM",
+   "coordinates": "+0658+15813",
+   "comment": "Pohnpei/Ponape",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Kosrae",
+   "country": "FM",
+   "coordinates": "+0519+16259",
+   "comment": "Kosrae",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": false
+  },
+  {
+   "name": "Atlantic/Faroe",
+   "country": "FO",
+   "coordinates": "+6201-00646",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Paris",
+   "country": "FR",
+   "coordinates": "+4852+00220",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Libreville",
+   "country": "GA",
+   "coordinates": "+0023+00927",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/London",
+   "country": "GB",
+   "coordinates": "+513030-0000731",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": true
+  },
+  {
+   "name": "America/Grenada",
+   "country": "GD",
+   "coordinates": "+1203-06145",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Tbilisi",
+   "country": "GE",
+   "coordinates": "+4143+04449",
+   "comment": "",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Cayenne",
+   "country": "GF",
+   "coordinates": "+0456-05220",
+   "comment": "",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Guernsey",
+   "country": "GG",
+   "coordinates": "+492717-0023210",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Accra",
+   "country": "GH",
+   "coordinates": "+0533-00013",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Gibraltar",
+   "country": "GI",
+   "coordinates": "+3608-00521",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "America/Nuuk",
+   "country": "GL",
+   "coordinates": "+6411-05144",
+   "comment": "most of Greenland",
+   "utcOffsetMinutesJan": -120,
+   "utcOffsetMinutesJul": -60,
+   "observesDst": true
+  },
+  {
+   "name": "America/Danmarkshavn",
+   "country": "GL",
+   "coordinates": "+7646-01840",
+   "comment": "National Park (east coast)",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "America/Scoresbysund",
+   "country": "GL",
+   "coordinates": "+7029-02158",
+   "comment": "Scoresbysund/Ittoqqortoormiit",
+   "utcOffsetMinutesJan": -120,
+   "utcOffsetMinutesJul": -60,
+   "observesDst": true
+  },
+  {
+   "name": "America/Thule",
+   "country": "GL",
+   "coordinates": "+7634-06847",
+   "comment": "Thule/Pituffik",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Banjul",
+   "country": "GM",
+   "coordinates": "+1328-01639",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Conakry",
+   "country": "GN",
+   "coordinates": "+0931-01343",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "America/Guadeloupe",
+   "country": "GP",
+   "coordinates": "+1614-06132",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Malabo",
+   "country": "GQ",
+   "coordinates": "+0345+00847",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Athens",
+   "country": "GR",
+   "coordinates": "+3758+02343",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Atlantic/South_Georgia",
+   "country": "GS",
+   "coordinates": "-5416-03632",
+   "comment": "",
+   "utcOffsetMinutesJan": -120,
+   "utcOffsetMinutesJul": -120,
+   "observesDst": false
+  },
+  {
+   "name": "America/Guatemala",
+   "country": "GT",
+   "coordinates": "+1438-09031",
+   "comment": "",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Guam",
+   "country": "GU",
+   "coordinates": "+1328+14445",
+   "comment": "",
+   "utcOffsetMinutesJan": 600,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Bissau",
+   "country": "GW",
+   "coordinates": "+1151-01535",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "America/Guyana",
+   "country": "GY",
+   "coordinates": "+0648-05810",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Hong_Kong",
+   "country": "HK",
+   "coordinates": "+2217+11409",
+   "comment": "",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "America/Tegucigalpa",
+   "country": "HN",
+   "coordinates": "+1406-08713",
+   "comment": "",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Zagreb",
+   "country": "HR",
+   "coordinates": "+4548+01558",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "America/Port-au-Prince",
+   "country": "HT",
+   "coordinates": "+1832-07220",
+   "comment": "",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Budapest",
+   "country": "HU",
+   "coordinates": "+4730+01905",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Jakarta",
+   "country": "ID",
+   "coordinates": "-0610+10648",
+   "comment": "Java, Sumatra",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Pontianak",
+   "country": "ID",
+   "coordinates": "-0002+10920",
+   "comment": "Borneo (west, central)",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Makassar",
+   "country": "ID",
+   "coordinates": "-0507+11924",
+   "comment": "Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west)",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Jayapura",
+   "country": "ID",
+   "coordinates": "-0232+14042",
+   "comment": "New Guinea (West Papua / Irian Jaya), Malukus/Moluccas",
+   "utcOffsetMinutesJan": 540,
+   "utcOffsetMinutesJul": 540,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Dublin",
+   "country": "IE",
+   "coordinates": "+5320-00615",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Jerusalem",
+   "country": "IL",
+   "coordinates": "+314650+0351326",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Isle_of_Man",
+   "country": "IM",
+   "coordinates": "+5409-00428",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Kolkata",
+   "country": "IN",
+   "coordinates": "+2232+08822",
+   "comment": "",
+   "utcOffsetMinutesJan": 330,
+   "utcOffsetMinutesJul": 330,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Chagos",
+   "country": "IO",
+   "coordinates": "-0720+07225",
+   "comment": "",
+   "utcOffsetMinutesJan": 360,
+   "utcOffsetMinutesJul": 360,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Baghdad",
+   "country": "IQ",
+   "coordinates": "+3321+04425",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Tehran",
+   "country": "IR",
+   "coordinates": "+3540+05126",
+   "comment": "",
+   "utcOffsetMinutesJan": 210,
+   "utcOffsetMinutesJul": 210,
+   "observesDst": false
+  },
+  {
+   "name": "Atlantic/Reykjavik",
+   "country": "IS",
+   "coordinates": "+6409-02151",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Rome",
+   "country": "IT",
+   "coordinates": "+4154+01229",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Jersey",
+   "country": "JE",
+   "coordinates": "+491101-0020624",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": true
+  },
+  {
+   "name": "America/Jamaica",
+   "country": "JM",
+   "coordinates": "+175805-0764736",
+   "comment": "",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Amman",
+   "country": "JO",
+   "coordinates": "+3157+03556",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Tokyo",
+   "country": "JP",
+   "coordinates": "+353916+1394441",
+   "comment": "",
+   "utcOffsetMinutesJan": 540,
+   "utcOffsetMinutesJul": 540,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Nairobi",
+   "country": "KE",
+   "coordinates": "-0117+03649",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Bishkek",
+   "country": "KG",
+   "coordinates": "+4254+07436",
+   "comment": "",
+   "utcOffsetMinutesJan": 360,
+   "utcOffsetMinutesJul": 360,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Phnom_Penh",
+   "country": "KH",
+   "coordinates": "+1133+10455",
+   "comment": "",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Tarawa",
+   "country": "KI",
+   "coordinates": "+0125+17300",
+   "comment": "Gilbert Islands",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Kanton",
+   "country": "KI",
+   "coordinates": "-0247-17143",
+   "comment": "Phoenix Islands",
+   "utcOffsetMinutesJan": 780,
+   "utcOffsetMinutesJul": 780,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Kiritimati",
+   "country": "KI",
+   "coordinates": "+0152-15720",
+   "comment": "Line Islands",
+   "utcOffsetMinutesJan": 840,
+   "utcOffsetMinutesJul": 840,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Comoro",
+   "country": "KM",
+   "coordinates": "-1141+04316",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "America/St_Kitts",
+   "country": "KN",
+   "coordinates": "+1718-06243",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Pyongyang",
+   "country": "KP",
+   "coordinates": "+3901+12545",
+   "comment": "",
+   "utcOffsetMinutesJan": 540,
+   "utcOffsetMinutesJul": 540,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Seoul",
+   "country": "KR",
+   "coordinates": "+3733+12658",
+   "comment": "",
+   "utcOffsetMinutesJan": 540,
+   "utcOffsetMinutesJul": 540,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Kuwait",
+   "country": "KW",
+   "coordinates": "+2920+04759",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Cayman",
+   "country": "KY",
+   "coordinates": "+1918-08123",
+   "comment": "",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Almaty",
+   "country": "KZ",
+   "coordinates": "+4315+07657",
+   "comment": "most of Kazakhstan",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Qyzylorda",
+   "country": "KZ",
+   "coordinates": "+4448+06528",
+   "comment": "Qyzylorda/Kyzylorda/Kzyl-Orda",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Qostanay",
+   "country": "KZ",
+   "coordinates": "+5312+06337",
+   "comment": "Qostanay/Kostanay/Kustanay",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Aqtobe",
+   "country": "KZ",
+   "coordinates": "+5017+05710",
+   "comment": "Aqtobe/Aktobe",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Aqtau",
+   "country": "KZ",
+   "coordinates": "+4431+05016",
+   "comment": "Mangghystau/Mankistau",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Atyrau",
+   "country": "KZ",
+   "coordinates": "+4707+05156",
+   "comment": "Atyrau/Atirau/Gur'yev",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Oral",
+   "country": "KZ",
+   "coordinates": "+5113+05121",
+   "comment": "West Kazakhstan",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Vientiane",
+   "country": "LA",
+   "coordinates": "+1758+10236",
+   "comment": "",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Beirut",
+   "country": "LB",
+   "coordinates": "+3353+03530",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "America/St_Lucia",
+   "country": "LC",
+   "coordinates": "+1401-06100",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Vaduz",
+   "country": "LI",
+   "coordinates": "+4709+00931",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Colombo",
+   "country": "LK",
+   "coordinates": "+0656+07951",
+   "comment": "",
+   "utcOffsetMinutesJan": 330,
+   "utcOffsetMinutesJul": 330,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Monrovia",
+   "country": "LR",
+   "coordinates": "+0618-01047",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Maseru",
+   "country": "LS",
+   "coordinates": "-2928+02730",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Vilnius",
+   "country": "LT",
+   "coordinates": "+5441+02519",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Luxembourg",
+   "country": "LU",
+   "coordinates": "+4936+00609",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Riga",
+   "country": "LV",
+   "coordinates": "+5657+02406",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Tripoli",
+   "country": "LY",
+   "coordinates": "+3254+01311",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Casablanca",
+   "country": "MA",
+   "coordinates": "+3339-00735",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Monaco",
+   "country": "MC",
+   "coordinates": "+4342+00723",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Chisinau",
+   "country": "MD",
+   "coordinates": "+4700+02850",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Podgorica",
+   "country": "ME",
+   "coordinates": "+4226+01916",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "America/Marigot",
+   "country": "MF",
+   "coordinates": "+1804-06305",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Antananarivo",
+   "country": "MG",
+   "coordinates": "-1855+04731",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Majuro",
+   "country": "MH",
+   "coordinates": "+0709+17112",
+   "comment": "most of Marshall Islands",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Kwajalein",
+   "country": "MH",
+   "coordinates": "+0905+16720",
+   "comment": "Kwajalein",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Skopje",
+   "country": "MK",
+   "coordinates": "+4159+02126",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Bamako",
+   "country": "ML",
+   "coordinates": "+1239-00800",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Yangon",
+   "country": "MM",
+   "coordinates": "+1647+09610",
+   "comment": "",
+   "utcOffsetMinutesJan": 390,
+   "utcOffsetMinutesJul": 390,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Ulaanbaatar",
+   "country": "MN",
+   "coordinates": "+4755+10653",
+   "comment": "most of Mongolia",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Hovd",
+   "country": "MN",
+   "coordinates": "+4801+09139",
+   "comment": "Bayan-Olgii, Hovd, Uvs",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Macau",
+   "country": "MO",
+   "coordinates": "+221150+1133230",
+   "comment": "",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Saipan",
+   "country": "MP",
+   "coordinates": "+1512+14545",
+   "comment": "",
+   "utcOffsetMinutesJan": 600,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": false
+  },
+  {
+   "name": "America/Martinique",
+   "country": "MQ",
+   "coordinates": "+1436-06105",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Nouakchott",
+   "country": "MR",
+   "coordinates": "+1806-01557",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "America/Montserrat",
+   "country": "MS",
+   "coordinates": "+1643-06213",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Malta",
+   "country": "MT",
+   "coordinates": "+3554+01431",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Indian/Mauritius",
+   "country": "MU",
+   "coordinates": "-2010+05730",
+   "comment": "",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Maldives",
+   "country": "MV",
+   "coordinates": "+0410+07330",
+   "comment": "",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Blantyre",
+   "country": "MW",
+   "coordinates": "-1547+03500",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "America/Mexico_City",
+   "country": "MX",
+   "coordinates": "+1924-09909",
+   "comment": "Central Mexico",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Cancun",
+   "country": "MX",
+   "coordinates": "+2105-08646",
+   "comment": "Quintana Roo",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "America/Merida",
+   "country": "MX",
+   "coordinates": "+2058-08937",
+   "comment": "Campeche, Yucatan",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Monterrey",
+   "country": "MX",
+   "coordinates": "+2540-10019",
+   "comment": "Durango; Coahuila, Nuevo Leon, Tamaulipas (most areas)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Matamoros",
+   "country": "MX",
+   "coordinates": "+2550-09730",
+   "comment": "Coahuila, Nuevo Leon, Tamaulipas (US border)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/Chihuahua",
+   "country": "MX",
+   "coordinates": "+2838-10605",
+   "comment": "Chihuahua (most areas)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Ciudad_Juarez",
+   "country": "MX",
+   "coordinates": "+3144-10629",
+   "comment": "Chihuahua (US border - west)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": true
+  },
+  {
+   "name": "America/Ojinaga",
+   "country": "MX",
+   "coordinates": "+2934-10425",
+   "comment": "Chihuahua (US border - east)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/Mazatlan",
+   "country": "MX",
+   "coordinates": "+2313-10625",
+   "comment": "Baja California Sur, Nayarit (most areas), Sinaloa",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": false
+  },
+  {
+   "name": "America/Bahia_Banderas",
+   "country": "MX",
+   "coordinates": "+2048-10515",
+   "comment": "Bahia de Banderas",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Hermosillo",
+   "country": "MX",
+   "coordinates": "+2904-11058",
+   "comment": "Sonora",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": false
+  },
+  {
+   "name": "America/Tijuana",
+   "country": "MX",
+   "coordinates": "+3232-11701",
+   "comment": "Baja California",
+   "utcOffsetMinutesJan": -480,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Kuala_Lumpur",
+   "country": "MY",
+   "coordinates": "+0310+10142",
+   "comment": "Malaysia (peninsula)",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Kuching",
+   "country": "MY",
+   "coordinates": "+0133+11020",
+   "comment": "Sabah, Sarawak",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Maputo",
+   "country": "MZ",
+   "coordinates": "-2558+03235",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Windhoek",
+   "country": "NA",
+   "coordinates": "-2234+01706",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Noumea",
+   "country": "NC",
+   "coordinates": "-2216+16627",
+   "comment": "",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Niamey",
+   "country": "NE",
+   "coordinates": "+1331+00207",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Norfolk",
+   "country": "NF",
+   "coordinates": "-2903+16758",
+   "comment": "",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Lagos",
+   "country": "NG",
+   "coordinates": "+0627+00324",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "America/Managua",
+   "country": "NI",
+   "coordinates": "+1209-08617",
+   "comment": "",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Amsterdam",
+   "country": "NL",
+   "coordinates": "+5222+00454",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Oslo",
+   "country": "NO",
+   "coordinates": "+5955+01045",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Kathmandu",
+   "country": "NP",
+   "coordinates": "+2743+08519",
+   "comment": "",
+   "utcOffsetMinutesJan": 345,
+   "utcOffsetMinutesJul": 345,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Nauru",
+   "country": "NR",
+   "coordinates": "-0031+16655",
+   "comment": "",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Niue",
+   "country": "NU",
+   "coordinates": "-1901-16955",
+   "comment": "",
+   "utcOffsetMinutesJan": -660,
+   "utcOffsetMinutesJul": -660,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Auckland",
+   "country": "NZ",
+   "coordinates": "-3652+17446",
+   "comment": "most of New Zealand",
+   "utcOffsetMinutesJan": 780,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": true
+  },
+  {
+   "name": "Pacific/Chatham",
+   "country": "NZ",
+   "coordinates": "-4357-17633",
+   "comment": "Chatham Islands",
+   "utcOffsetMinutesJan": 825,
+   "utcOffsetMinutesJul": 765,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Muscat",
+   "country": "OM",
+   "coordinates": "+2336+05835",
+   "comment": "",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Panama",
+   "country": "PA",
+   "coordinates": "+0858-07932",
+   "comment": "",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "America/Lima",
+   "country": "PE",
+   "coordinates": "-1203-07703",
+   "comment": "",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Tahiti",
+   "country": "PF",
+   "coordinates": "-1732-14934",
+   "comment": "Society Islands",
+   "utcOffsetMinutesJan": -600,
+   "utcOffsetMinutesJul": -600,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Marquesas",
+   "country": "PF",
+   "coordinates": "-0900-13930",
+   "comment": "Marquesas Islands",
+   "utcOffsetMinutesJan": -570,
+   "utcOffsetMinutesJul": -570,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Gambier",
+   "country": "PF",
+   "coordinates": "-2308-13457",
+   "comment": "Gambier Islands",
+   "utcOffsetMinutesJan": -540,
+   "utcOffsetMinutesJul": -540,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Port_Moresby",
+   "country": "PG",
+   "coordinates": "-0930+14710",
+   "comment": "most of Papua New Guinea",
+   "utcOffsetMinutesJan": 600,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Bougainville",
+   "country": "PG",
+   "coordinates": "-0613+15534",
+   "comment": "Bougainville",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Manila",
+   "country": "PH",
+   "coordinates": "+143512+1205804",
+   "comment": "",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Karachi",
+   "country": "PK",
+   "coordinates": "+2452+06703",
+   "comment": "",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Warsaw",
+   "country": "PL",
+   "coordinates": "+5215+02100",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "America/Miquelon",
+   "country": "PM",
+   "coordinates": "+4703-05620",
+   "comment": "",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -120,
+   "observesDst": true
+  },
+  {
+   "name": "Pacific/Pitcairn",
+   "country": "PN",
+   "coordinates": "-2504-13005",
+   "comment": "",
+   "utcOffsetMinutesJan": -480,
+   "utcOffsetMinutesJul": -480,
+   "observesDst": false
+  },
+  {
+   "name": "America/Puerto_Rico",
+   "country": "PR",
+   "coordinates": "+182806-0660622",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Gaza",
+   "country": "PS",
+   "coordinates": "+3130+03428",
+   "comment": "Gaza Strip",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Hebron",
+   "country": "PS",
+   "coordinates": "+313200+0350542",
+   "comment": "West Bank",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Lisbon",
+   "country": "PT",
+   "coordinates": "+3843-00908",
+   "comment": "Portugal (mainland)",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": true
+  },
+  {
+   "name": "Atlantic/Madeira",
+   "country": "PT",
+   "coordinates": "+3238-01654",
+   "comment": "Madeira Islands",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": true
+  },
+  {
+   "name": "Atlantic/Azores",
+   "country": "PT",
+   "coordinates": "+3744-02540",
+   "comment": "Azores",
+   "utcOffsetMinutesJan": -60,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": true
+  },
+  {
+   "name": "Pacific/Palau",
+   "country": "PW",
+   "coordinates": "+0720+13429",
+   "comment": "",
+   "utcOffsetMinutesJan": 540,
+   "utcOffsetMinutesJul": 540,
+   "observesDst": false
+  },
+  {
+   "name": "America/Asuncion",
+   "country": "PY",
+   "coordinates": "-2516-05740",
+   "comment": "",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Qatar",
+   "country": "QA",
+   "coordinates": "+2517+05132",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Reunion",
+   "country": "RE",
+   "coordinates": "-2052+05528",
+   "comment": "",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Bucharest",
+   "country": "RO",
+   "coordinates": "+4426+02606",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Belgrade",
+   "country": "RS",
+   "coordinates": "+4450+02030",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Kaliningrad",
+   "country": "RU",
+   "coordinates": "+5443+02030",
+   "comment": "MSK-01 - Kaliningrad",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Moscow",
+   "country": "RU",
+   "coordinates": "+554521+0373704",
+   "comment": "MSK+00 - Moscow area",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Simferopol",
+   "country": "UA",
+   "coordinates": "+4457+03406",
+   "comment": "Crimea",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Kirov",
+   "country": "RU",
+   "coordinates": "+5836+04939",
+   "comment": "MSK+00 - Kirov",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Volgograd",
+   "country": "RU",
+   "coordinates": "+4844+04425",
+   "comment": "MSK+00 - Volgograd",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Astrakhan",
+   "country": "RU",
+   "coordinates": "+4621+04803",
+   "comment": "MSK+01 - Astrakhan",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Saratov",
+   "country": "RU",
+   "coordinates": "+5134+04602",
+   "comment": "MSK+01 - Saratov",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Ulyanovsk",
+   "country": "RU",
+   "coordinates": "+5420+04824",
+   "comment": "MSK+01 - Ulyanovsk",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Samara",
+   "country": "RU",
+   "coordinates": "+5312+05009",
+   "comment": "MSK+01 - Samara, Udmurtia",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Yekaterinburg",
+   "country": "RU",
+   "coordinates": "+5651+06036",
+   "comment": "MSK+02 - Urals",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Omsk",
+   "country": "RU",
+   "coordinates": "+5500+07324",
+   "comment": "MSK+03 - Omsk",
+   "utcOffsetMinutesJan": 360,
+   "utcOffsetMinutesJul": 360,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Novosibirsk",
+   "country": "RU",
+   "coordinates": "+5502+08255",
+   "comment": "MSK+04 - Novosibirsk",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Barnaul",
+   "country": "RU",
+   "coordinates": "+5322+08345",
+   "comment": "MSK+04 - Altai",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Tomsk",
+   "country": "RU",
+   "coordinates": "+5630+08458",
+   "comment": "MSK+04 - Tomsk",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Novokuznetsk",
+   "country": "RU",
+   "coordinates": "+5345+08707",
+   "comment": "MSK+04 - Kemerovo",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Krasnoyarsk",
+   "country": "RU",
+   "coordinates": "+5601+09250",
+   "comment": "MSK+04 - Krasnoyarsk area",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Irkutsk",
+   "country": "RU",
+   "coordinates": "+5216+10420",
+   "comment": "MSK+05 - Irkutsk, Buryatia",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Chita",
+   "country": "RU",
+   "coordinates": "+5203+11328",
+   "comment": "MSK+06 - Zabaykalsky",
+   "utcOffsetMinutesJan": 540,
+   "utcOffsetMinutesJul": 540,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Yakutsk",
+   "country": "RU",
+   "coordinates": "+6200+12940",
+   "comment": "MSK+06 - Lena River",
+   "utcOffsetMinutesJan": 540,
+   "utcOffsetMinutesJul": 540,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Khandyga",
+   "country": "RU",
+   "coordinates": "+623923+1353314",
+   "comment": "MSK+06 - Tomponsky, Ust-Maysky",
+   "utcOffsetMinutesJan": 540,
+   "utcOffsetMinutesJul": 540,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Vladivostok",
+   "country": "RU",
+   "coordinates": "+4310+13156",
+   "comment": "MSK+07 - Amur River",
+   "utcOffsetMinutesJan": 600,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Ust-Nera",
+   "country": "RU",
+   "coordinates": "+643337+1431336",
+   "comment": "MSK+07 - Oymyakonsky",
+   "utcOffsetMinutesJan": 600,
+   "utcOffsetMinutesJul": 600,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Magadan",
+   "country": "RU",
+   "coordinates": "+5934+15048",
+   "comment": "MSK+08 - Magadan",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Sakhalin",
+   "country": "RU",
+   "coordinates": "+4658+14242",
+   "comment": "MSK+08 - Sakhalin Island",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Srednekolymsk",
+   "country": "RU",
+   "coordinates": "+6728+15343",
+   "comment": "MSK+08 - Sakha (E), N Kuril Is",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Kamchatka",
+   "country": "RU",
+   "coordinates": "+5301+15839",
+   "comment": "MSK+09 - Kamchatka",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Anadyr",
+   "country": "RU",
+   "coordinates": "+6445+17729",
+   "comment": "MSK+09 - Bering Sea",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Kigali",
+   "country": "RW",
+   "coordinates": "-0157+03004",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Riyadh",
+   "country": "SA",
+   "coordinates": "+2438+04643",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Guadalcanal",
+   "country": "SB",
+   "coordinates": "-0932+16012",
+   "comment": "",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Mahe",
+   "country": "SC",
+   "coordinates": "-0440+05528",
+   "comment": "",
+   "utcOffsetMinutesJan": 240,
+   "utcOffsetMinutesJul": 240,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Khartoum",
+   "country": "SD",
+   "coordinates": "+1536+03232",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Stockholm",
+   "country": "SE",
+   "coordinates": "+5920+01803",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Asia/Singapore",
+   "country": "SG",
+   "coordinates": "+0117+10351",
+   "comment": "",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Atlantic/St_Helena",
+   "country": "SH",
+   "coordinates": "-1555-00542",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Ljubljana",
+   "country": "SI",
+   "coordinates": "+4603+01431",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Arctic/Longyearbyen",
+   "country": "SJ",
+   "coordinates": "+7800+01600",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Europe/Bratislava",
+   "country": "SK",
+   "coordinates": "+4809+01707",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Freetown",
+   "country": "SL",
+   "coordinates": "+0830-01315",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/San_Marino",
+   "country": "SM",
+   "coordinates": "+4355+01228",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Dakar",
+   "country": "SN",
+   "coordinates": "+1440-01726",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Mogadishu",
+   "country": "SO",
+   "coordinates": "+0204+04522",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Paramaribo",
+   "country": "SR",
+   "coordinates": "+0550-05510",
+   "comment": "",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Juba",
+   "country": "SS",
+   "coordinates": "+0451+03137",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Sao_Tome",
+   "country": "ST",
+   "coordinates": "+0020+00644",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "America/El_Salvador",
+   "country": "SV",
+   "coordinates": "+1342-08912",
+   "comment": "",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": false
+  },
+  {
+   "name": "America/Lower_Princes",
+   "country": "SX",
+   "coordinates": "+180305-0630250",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Damascus",
+   "country": "SY",
+   "coordinates": "+3330+03618",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Mbabane",
+   "country": "SZ",
+   "coordinates": "-2618+03106",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "America/Grand_Turk",
+   "country": "TC",
+   "coordinates": "+2128-07108",
+   "comment": "",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Ndjamena",
+   "country": "TD",
+   "coordinates": "+1207+01503",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Kerguelen",
+   "country": "TF",
+   "coordinates": "-492110+0701303",
+   "comment": "",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Lome",
+   "country": "TG",
+   "coordinates": "+0608+00113",
+   "comment": "",
+   "utcOffsetMinutesJan": 0,
+   "utcOffsetMinutesJul": 0,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Bangkok",
+   "country": "TH",
+   "coordinates": "+1345+10031",
+   "comment": "",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Dushanbe",
+   "country": "TJ",
+   "coordinates": "+3835+06848",
+   "comment": "",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Fakaofo",
+   "country": "TK",
+   "coordinates": "-0922-17114",
+   "comment": "",
+   "utcOffsetMinutesJan": 780,
+   "utcOffsetMinutesJul": 780,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Dili",
+   "country": "TL",
+   "coordinates": "-0833+12535",
+   "comment": "",
+   "utcOffsetMinutesJan": 540,
+   "utcOffsetMinutesJul": 540,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Ashgabat",
+   "country": "TM",
+   "coordinates": "+3757+05823",
+   "comment": "",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Tunis",
+   "country": "TN",
+   "coordinates": "+3648+01011",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 60,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Tongatapu",
+   "country": "TO",
+   "coordinates": "-210800-1751200",
+   "comment": "",
+   "utcOffsetMinutesJan": 780,
+   "utcOffsetMinutesJul": 780,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Istanbul",
+   "country": "TR",
+   "coordinates": "+4101+02858",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "America/Port_of_Spain",
+   "country": "TT",
+   "coordinates": "+1039-06131",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Funafuti",
+   "country": "TV",
+   "coordinates": "-0831+17913",
+   "comment": "",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Taipei",
+   "country": "TW",
+   "coordinates": "+2503+12130",
+   "comment": "",
+   "utcOffsetMinutesJan": 480,
+   "utcOffsetMinutesJul": 480,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Dar_es_Salaam",
+   "country": "TZ",
+   "coordinates": "-0648+03917",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Kyiv",
+   "country": "UA",
+   "coordinates": "+5026+03031",
+   "comment": "most of Ukraine",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": true
+  },
+  {
+   "name": "Africa/Kampala",
+   "country": "UG",
+   "coordinates": "+0019+03225",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Midway",
+   "country": "UM",
+   "coordinates": "+2813-17722",
+   "comment": "Midway Islands",
+   "utcOffsetMinutesJan": -660,
+   "utcOffsetMinutesJul": -660,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Wake",
+   "country": "UM",
+   "coordinates": "+1917+16637",
+   "comment": "Wake Island",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "America/New_York",
+   "country": "US",
+   "coordinates": "+404251-0740023",
+   "comment": "Eastern (most areas)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Detroit",
+   "country": "US",
+   "coordinates": "+421953-0830245",
+   "comment": "Eastern - MI (most areas)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Kentucky/Louisville",
+   "country": "US",
+   "coordinates": "+381515-0854534",
+   "comment": "Eastern - KY (Louisville area)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Kentucky/Monticello",
+   "country": "US",
+   "coordinates": "+364947-0845057",
+   "comment": "Eastern - KY (Wayne)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Indiana/Indianapolis",
+   "country": "US",
+   "coordinates": "+394606-0860929",
+   "comment": "Eastern - IN (most areas)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Indiana/Vincennes",
+   "country": "US",
+   "coordinates": "+384038-0873143",
+   "comment": "Eastern - IN (Da, Du, K, Mn)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Indiana/Winamac",
+   "country": "US",
+   "coordinates": "+410305-0863611",
+   "comment": "Eastern - IN (Pulaski)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Indiana/Marengo",
+   "country": "US",
+   "coordinates": "+382232-0862041",
+   "comment": "Eastern - IN (Crawford)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Indiana/Petersburg",
+   "country": "US",
+   "coordinates": "+382931-0871643",
+   "comment": "Eastern - IN (Pike)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Indiana/Vevay",
+   "country": "US",
+   "coordinates": "+384452-0850402",
+   "comment": "Eastern - IN (Switzerland)",
+   "utcOffsetMinutesJan": -300,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": true
+  },
+  {
+   "name": "America/Chicago",
+   "country": "US",
+   "coordinates": "+415100-0873900",
+   "comment": "Central (most areas)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/Indiana/Tell_City",
+   "country": "US",
+   "coordinates": "+375711-0864541",
+   "comment": "Central - IN (Perry)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/Indiana/Knox",
+   "country": "US",
+   "coordinates": "+411745-0863730",
+   "comment": "Central - IN (Starke)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/Menominee",
+   "country": "US",
+   "coordinates": "+450628-0873651",
+   "comment": "Central - MI (Wisconsin border)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/North_Dakota/Center",
+   "country": "US",
+   "coordinates": "+470659-1011757",
+   "comment": "Central - ND (Oliver)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/North_Dakota/New_Salem",
+   "country": "US",
+   "coordinates": "+465042-1012439",
+   "comment": "Central - ND (Morton rural)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/North_Dakota/Beulah",
+   "country": "US",
+   "coordinates": "+471551-1014640",
+   "comment": "Central - ND (Mercer)",
+   "utcOffsetMinutesJan": -360,
+   "utcOffsetMinutesJul": -300,
+   "observesDst": true
+  },
+  {
+   "name": "America/Denver",
+   "country": "US",
+   "coordinates": "+394421-1045903",
+   "comment": "Mountain (most areas)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": true
+  },
+  {
+   "name": "America/Boise",
+   "country": "US",
+   "coordinates": "+433649-1161209",
+   "comment": "Mountain - ID (south), OR (east)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -360,
+   "observesDst": true
+  },
+  {
+   "name": "America/Phoenix",
+   "country": "US",
+   "coordinates": "+332654-1120424",
+   "comment": "MST - AZ (except Navajo)",
+   "utcOffsetMinutesJan": -420,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": false
+  },
+  {
+   "name": "America/Los_Angeles",
+   "country": "US",
+   "coordinates": "+340308-1181434",
+   "comment": "Pacific",
+   "utcOffsetMinutesJan": -480,
+   "utcOffsetMinutesJul": -420,
+   "observesDst": true
+  },
+  {
+   "name": "America/Anchorage",
+   "country": "US",
+   "coordinates": "+611305-1495401",
+   "comment": "Alaska (most areas)",
+   "utcOffsetMinutesJan": -540,
+   "utcOffsetMinutesJul": -480,
+   "observesDst": true
+  },
+  {
+   "name": "America/Juneau",
+   "country": "US",
+   "coordinates": "+581807-1342511",
+   "comment": "Alaska - Juneau area",
+   "utcOffsetMinutesJan": -540,
+   "utcOffsetMinutesJul": -480,
+   "observesDst": true
+  },
+  {
+   "name": "America/Sitka",
+   "country": "US",
+   "coordinates": "+571035-1351807",
+   "comment": "Alaska - Sitka area",
+   "utcOffsetMinutesJan": -540,
+   "utcOffsetMinutesJul": -480,
+   "observesDst": true
+  },
+  {
+   "name": "America/Metlakatla",
+   "country": "US",
+   "coordinates": "+550737-1313435",
+   "comment": "Alaska - Annette Island",
+   "utcOffsetMinutesJan": -540,
+   "utcOffsetMinutesJul": -480,
+   "observesDst": true
+  },
+  {
+   "name": "America/Yakutat",
+   "country": "US",
+   "coordinates": "+593249-1394338",
+   "comment": "Alaska - Yakutat",
+   "utcOffsetMinutesJan": -540,
+   "utcOffsetMinutesJul": -480,
+   "observesDst": true
+  },
+  {
+   "name": "America/Nome",
+   "country": "US",
+   "coordinates": "+643004-1652423",
+   "comment": "Alaska (west)",
+   "utcOffsetMinutesJan": -540,
+   "utcOffsetMinutesJul": -480,
+   "observesDst": true
+  },
+  {
+   "name": "America/Adak",
+   "country": "US",
+   "coordinates": "+515248-1763929",
+   "comment": "Alaska - western Aleutians",
+   "utcOffsetMinutesJan": -600,
+   "utcOffsetMinutesJul": -540,
+   "observesDst": true
+  },
+  {
+   "name": "Pacific/Honolulu",
+   "country": "US",
+   "coordinates": "+211825-1575130",
+   "comment": "Hawaii",
+   "utcOffsetMinutesJan": -600,
+   "utcOffsetMinutesJul": -600,
+   "observesDst": false
+  },
+  {
+   "name": "America/Montevideo",
+   "country": "UY",
+   "coordinates": "-345433-0561245",
+   "comment": "",
+   "utcOffsetMinutesJan": -180,
+   "utcOffsetMinutesJul": -180,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Samarkand",
+   "country": "UZ",
+   "coordinates": "+3940+06648",
+   "comment": "Uzbekistan (west)",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Tashkent",
+   "country": "UZ",
+   "coordinates": "+4120+06918",
+   "comment": "Uzbekistan (east)",
+   "utcOffsetMinutesJan": 300,
+   "utcOffsetMinutesJul": 300,
+   "observesDst": false
+  },
+  {
+   "name": "Europe/Vatican",
+   "country": "VA",
+   "coordinates": "+415408+0122711",
+   "comment": "",
+   "utcOffsetMinutesJan": 60,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": true
+  },
+  {
+   "name": "America/St_Vincent",
+   "country": "VC",
+   "coordinates": "+1309-06114",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Caracas",
+   "country": "VE",
+   "coordinates": "+1030-06656",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/Tortola",
+   "country": "VG",
+   "coordinates": "+1827-06437",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "America/St_Thomas",
+   "country": "VI",
+   "coordinates": "+1821-06456",
+   "comment": "",
+   "utcOffsetMinutesJan": -240,
+   "utcOffsetMinutesJul": -240,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Ho_Chi_Minh",
+   "country": "VN",
+   "coordinates": "+1045+10640",
+   "comment": "",
+   "utcOffsetMinutesJan": 420,
+   "utcOffsetMinutesJul": 420,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Efate",
+   "country": "VU",
+   "coordinates": "-1740+16825",
+   "comment": "",
+   "utcOffsetMinutesJan": 660,
+   "utcOffsetMinutesJul": 660,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Wallis",
+   "country": "WF",
+   "coordinates": "-1318-17610",
+   "comment": "",
+   "utcOffsetMinutesJan": 720,
+   "utcOffsetMinutesJul": 720,
+   "observesDst": false
+  },
+  {
+   "name": "Pacific/Apia",
+   "country": "WS",
+   "coordinates": "-1350-17144",
+   "comment": "",
+   "utcOffsetMinutesJan": 780,
+   "utcOffsetMinutesJul": 780,
+   "observesDst": false
+  },
+  {
+   "name": "Asia/Aden",
+   "country": "YE",
+   "coordinates": "+1245+04512",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Indian/Mayotte",
+   "country": "YT",
+   "coordinates": "-1247+04514",
+   "comment": "",
+   "utcOffsetMinutesJan": 180,
+   "utcOffsetMinutesJul": 180,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Johannesburg",
+   "country": "ZA",
+   "coordinates": "-2615+02800",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Lusaka",
+   "country": "ZM",
+   "coordinates": "-1525+02817",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  },
+  {
+   "name": "Africa/Harare",
+   "country": "ZW",
+   "coordinates": "-1750+03103",
+   "comment": "",
+   "utcOffsetMinutesJan": 120,
+   "utcOffsetMinutesJul": 120,
+   "observesDst": false
+  }
+ ]
+}

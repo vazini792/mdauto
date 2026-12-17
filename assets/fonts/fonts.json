@@ -1,0 +1,134 @@
+{
+ "kind": "fonts",
+ "note": "Open-licensed variable fonts bundled for UI, Persian/Arabic text and terminal/code. Each family keeps its OFL license file beside it.",
+ "fonts": [
+  {
+   "family": "Vazirmatn",
+   "file": "Vazirmatn-Variable.ttf",
+   "license": "Vazirmatn-OFL.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Arabic",
+    "Latin"
+   ],
+   "use": "Persian UI and text (fa), Arabic-script text",
+   "source": "github.com/google/fonts ofl/vazirmatn"
+  },
+  {
+   "family": "Noto Sans",
+   "file": "NotoSans-Variable.ttf",
+   "license": "NotoSans-OFL.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic"
+   ],
+   "use": "Latin/Greek/Cyrillic UI text",
+   "source": "github.com/google/fonts ofl/notosans"
+  },
+  {
+   "family": "Noto Naskh Arabic",
+   "file": "NotoNaskhArabic-Variable.ttf",
+   "license": "NotoNaskhArabic-OFL.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Arabic"
+   ],
+   "use": "Arabic and Urdu text",
+   "source": "github.com/google/fonts ofl/notonaskharabic"
+  },
+  {
+   "family": "JetBrains Mono",
+   "file": "JetBrainsMono-Variable.ttf",
+   "license": "JetBrainsMono-OFL.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic"
+   ],
+   "use": "Terminal, code, logs",
+   "source": "github.com/google/fonts ofl/jetbrainsmono"
+  },
+  {
+   "family": "Noto Sans Mono",
+   "file": "NotoSansMono-Variable.ttf",
+   "license": "NotoSansMono-OFL.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Latin",
+    "Greek",
+    "Cyrillic"
+   ],
+   "use": "Terminal fallback monospace",
+   "source": "github.com/google/fonts ofl/notosansmono"
+  },
+  {
+   "family": "Cascadia Code",
+   "file": "CascadiaCode.ttf",
+   "license": "CascadiaCode-LICENSE.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Latin"
+   ],
+   "use": "Terminal monospace (v15)",
+   "source": "github.com/google/fonts"
+  },
+  {
+   "family": "Fira Code",
+   "file": "FiraCode.ttf",
+   "license": "FiraCode-LICENSE.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Latin"
+   ],
+   "use": "Terminal monospace (v15)",
+   "source": "github.com/google/fonts"
+  },
+  {
+   "family": "IBM Plex Mono",
+   "file": "IBMPlexMono.ttf",
+   "license": "IBMPlexMono-LICENSE.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Latin"
+   ],
+   "use": "Terminal monospace (v15)",
+   "source": "github.com/google/fonts"
+  },
+  {
+   "family": "Source Code Pro",
+   "file": "SourceCodePro.ttf",
+   "license": "SourceCodePro-LICENSE.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Latin"
+   ],
+   "use": "Terminal monospace (v15)",
+   "source": "github.com/google/fonts"
+  },
+  {
+   "family": "Roboto Mono",
+   "file": "RobotoMono.ttf",
+   "license": "RobotoMono-LICENSE.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Latin"
+   ],
+   "use": "Terminal monospace (v15)",
+   "source": "github.com/google/fonts"
+  },
+  {
+   "family": "Inconsolata",
+   "file": "Inconsolata.ttf",
+   "license": "Inconsolata-LICENSE.txt",
+   "licenseName": "SIL Open Font License 1.1",
+   "scripts": [
+    "Latin"
+   ],
+   "use": "Terminal monospace (v15)",
+   "source": "github.com/google/fonts ofl/inconsolata"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+# سایر
+
+راهنمای دسته MDAuto: 0 تریگر، 0 اکشن، 78 محدودیت. پارامترها طبق راهنمای ویرایشگرند و {متغیر} در پارامترهای متنی کار می‌کند.
+
+## محدودیت‌ها
+
+- **زمان بین** (`time_range`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: زمان بین. با این تنظیمش کنید: HH:MM-HH:MM, مثلاً 22:00-07:00 (overnight ok).
+- **باتری در کمترین %** (`battery_gte`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: باتری در کمترین %. پارامتر: درصد, مثلاً 50.
+- **باتری در بیشترین %** (`battery_lte`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: باتری در بیشترین %. با این تنظیمش کنید: درصد, مثلاً 50.
+- **وای‌فای متصل** (`wifi_connected`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: وای‌فای متصل. تنظیم: پارامتر لازم نیست.
+- **وای‌فای نه متصل** (`wifi_disconnected`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: وای‌فای نه متصل. پارامتر: پارامتر لازم نیست.
+- **صفحه روشن** (`screen_on`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: صفحه روشن. پارامتر: پارامتر لازم نیست.
+- **صفحه خاموش** (`screen_off`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: صفحه خاموش. تنظیم: پارامتر لازم نیست.
+- **درحال‌شارژ** (`charging`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: درحال‌شارژ. با این تنظیمش کنید: پارامتر لازم نیست.
+- **نه درحال‌شارژ** (`not_charging`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: نه درحال‌شارژ. با این تنظیمش کنید: پارامتر لازم نیست.
+- **متغیر مقایسه** (`var_compare`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: متغیر مقایسه. تنظیم: نام|op|مقدار, op: == != شامل > < >= <=.
+- **روز از هفته** (`day_of_week`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: روز از هفته. تنظیم: روزها, مثلاً Mon,Tue,Wed,Thu,Fri.
+- **دستگاه قفل** (`device_locked`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: دستگاه قفل. با این تنظیمش کنید: پارامتر لازم نیست.
+- **دستگاه بازشد** (`device_unlocked`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: دستگاه بازشد. تنظیم: پارامتر لازم نیست.
+- **بلوتوث متصل** (`bt_connected`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: بلوتوث متصل. پارامتر: اختیاری: دستگاه نام شامل.
+- **هدفون متصل** (`headphones_connected`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: هدفون متصل. تنظیم: پارامتر لازم نیست.
+- **هواپیما حالت** (`airplane_mode`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: هواپیما حالت. با این تنظیمش کنید: پارامتر لازم نیست.
+- **موبایل داده** (`mobile_data`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: موبایل داده. تنظیم: پارامتر لازم نیست.
+- **رومینگ** (`roaming`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: رومینگ. پارامتر: پارامتر لازم نیست.
+- **VPN فعال** (`vpn_active`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: VPN فعال. تنظیم: پارامتر لازم نیست.
+- **NFC روشن** (`nfc_on`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: NFC روشن. تنظیم: پارامتر لازم نیست.
+- **GPS/مکان روشن** (`gps_on`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: GPS/مکان روشن. با این تنظیمش کنید: پارامتر لازم نیست.
+- **برنامه نصب‌شده** (`app_installed`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: برنامه نصب‌شده. پارامتر: نام پکیج.
+- **برنامه فعال** (`app_enabled`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: برنامه فعال. تنظیم: نام پکیج.
+- **در تماس** (`in_call`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: در تماس. پارامتر: پارامتر لازم نیست.
+- **موسیقی فعال** (`music_active`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: موسیقی فعال. با این تنظیمش کنید: پارامتر لازم نیست.
+- **Media صدا در کمترین %** (`volume_gte`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: Media صدا در کمترین %. پارامتر: درصد 0-100.
+- **Media صدا در بیشترین %** (`volume_lte`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: Media صدا در بیشترین %. با این تنظیمش کنید: درصد 0-100.
+- **روشنایی حداقل** (`brightness_gte`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: روشنایی حداقل. پارامتر: درصد 0-100.
+- **روشنایی در بیشترین %** (`brightness_lte`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: روشنایی در بیشترین %. با این تنظیمش کنید: درصد 0-100.
+- **مزاحم نشوید روشن** (`dnd_on`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: مزاحم نشوید روشن. پارامتر: اختیاری: priority, silence, هشدارها, یا هر.
+- **تیره تم** (`dark_theme`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: تیره تم. تنظیم: پارامتر لازم نیست.
+- **خودکار چرخش** (`auto_rotate`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: خودکار چرخش. تنظیم: پارامتر لازم نیست.
+- **چراغ‌قوه روشن** (`torch_on`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: چراغ‌قوه روشن. پارامتر: پارامتر لازم نیست.
+- **باتری دما در کمترین °C** (`battery_temp_gte`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: باتری دما در کمترین °C. با این تنظیمش کنید: درجه سلسیوس.
+- **ذخیره باتری** (`battery_saver`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: ذخیره باتری. پارامتر: پارامتر لازم نیست.
+- **مقایسه مقدار** (`compare_value`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: مقایسه مقدار. پارامتر: left|op|right; {var} کارکردنها روشن both sides.
+- **پیش‌زمینه برنامه** (`foreground_app`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: پیش‌زمینه برنامه. پارامتر: نام پکیج شامل (نیاز به مصرف access).
+- **تقویم مشغول** (`calendar_busy`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: تقویم مشغول. با این تنظیمش کنید: اختیاری: title شامل.
+- **زمان since راه‌اندازی در کمترین دقیقه** (`time_since_boot_gte`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: زمان since راه‌اندازی در کمترین دقیقه. با این تنظیمش کنید: دقیقه.
+- **ماکرو فعال** (`macro_enabled`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: ماکرو فعال. پارامتر: ماکرو نام یا id.
+- **سیستم تنظیم** (`system_setting`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: سیستم تنظیم. پارامتر: table:کلید=مقدار یا table:کلید|op|مقدار (table: سیستم, امن, سراسری; op: == != شامل > <).
+- **دسترس‌پذیری روشن** (`accessibility_on`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: دسترس‌پذیری روشن. پارامتر: پارامتر لازم نیست.
+- **روز از ماه** (`day_of_month`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: روز از ماه. پارامتر: روز(s) 1-31, comma-separated.
+- **ماه** (`month`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: ماه. با این تنظیمش کنید: ماه(s) 1-12, comma-separated.
+- **روز** (`daytime`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: روز. پارامتر: روز یا night.
+- **وای‌فای SSID مطابقت** (`ssid_match`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: وای‌فای SSID مطابقت. پارامتر: SSID شامل (نیاز به مکان permission).
+- **IP نشانی مطابقت** (`ip_match`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: IP نشانی مطابقت. تنظیم: IP نشانی یا prefix شامل.
+- **بلوتوث نه متصل** (`bt_disconnected`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: بلوتوث نه متصل. با این تنظیمش کنید: اختیاری: دستگاه نام شامل.
+- **هدفون نه متصل** (`headphones_disconnected`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: هدفون نه متصل. پارامتر: پارامتر لازم نیست.
+- **هواپیما حالت خاموش** (`airplane_off`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: هواپیما حالت خاموش. تنظیم: پارامتر لازم نیست.
+- **موبایل داده خاموش** (`mobile_data_off`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: موبایل داده خاموش. پارامتر: پارامتر لازم نیست.
+- **داده connection در‌دسترس** (`data_available`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: داده connection در‌دسترس. تنظیم: پارامتر لازم نیست.
+- **No داده connection** (`data_unavailable`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: No داده connection. پارامتر: پارامتر لازم نیست.
+- **نه رومینگ** (`not_roaming`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: نه رومینگ. پارامتر: پارامتر لازم نیست.
+- **داده رومینگ تنظیم روشن** (`roaming_setting`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: داده رومینگ تنظیم روشن. پارامتر: پارامتر لازم نیست.
+- **داده رومینگ تنظیم خاموش** (`roaming_setting_off`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: داده رومینگ تنظیم خاموش. با این تنظیمش کنید: پارامتر لازم نیست.
+- **VPN نه فعال** (`vpn_inactive`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: VPN نه فعال. پارامتر: پارامتر لازم نیست.
+- **NFC خاموش** (`nfc_off`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: NFC خاموش. با این تنظیمش کنید: پارامتر لازم نیست.
+- **GPS/مکان خاموش** (`gps_off`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: GPS/مکان خاموش. پارامتر: پارامتر لازم نیست.
+- **برنامه نه نصب‌شده** (`app_not_installed`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: برنامه نه نصب‌شده. پارامتر: نام پکیج.
+- **برنامه غیرفعال** (`app_disabled`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: برنامه غیرفعال. با این تنظیمش کنید: نام پکیج.
+- **نه در a تماس** (`not_in_call`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: نه در a تماس. پارامتر: پارامتر لازم نیست.
+- **موسیقی نه درحال‌پخش** (`music_inactive`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: موسیقی نه درحال‌پخش. تنظیم: پارامتر لازم نیست.
+- **Media صدا برابر %** (`volume_eq`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: Media صدا برابر %. با این تنظیمش کنید: درصد 0-100.
+- **روشنایی برابر %** (`brightness_eq`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: روشنایی برابر %. با این تنظیمش کنید: درصد 0-100.
+- **روشنایی خودکار روشن** (`auto_brightness`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: روشنایی خودکار روشن. تنظیم: اختیاری: خاموش.
+- **مزاحم نشوید خاموش** (`dnd_off`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: مزاحم نشوید خاموش. تنظیم: پارامتر لازم نیست.
+- **نور تم روشن** (`light_theme`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: نور تم روشن. با این تنظیمش کنید: پارامتر لازم نیست.
+- **چرخش خودکار خاموش** (`auto_rotate_off`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: چرخش خودکار خاموش. پارامتر: پارامتر لازم نیست.
+- **چراغ‌قوه خاموش** (`torch_off`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: چراغ‌قوه خاموش. تنظیم: پارامتر لازم نیست.
+- **باتری دما در بیشترین °C** (`battery_temp_lte`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: باتری دما در بیشترین °C. تنظیم: درجه سلسیوس.
+- **باتری دما برابر °C** (`battery_temp_eq`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: باتری دما برابر °C. تنظیم: درجه سلسیوس.
+- **ذخیره باتری خاموش** (`battery_saver_off`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: ذخیره باتری خاموش. با این تنظیمش کنید: پارامتر لازم نیست.
+- **No تقویم رویداد اکنون** (`calendar_free`) — محدودیت — جلوی ماکرو را می‌گیرد مگر این برقرار باشد: No تقویم رویداد اکنون. با این تنظیمش کنید: اختیاری: title شامل.
+- **زمان since راه‌اندازی در بیشترین دقیقه** (`time_since_boot_lte`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: زمان since راه‌اندازی در بیشترین دقیقه. تنظیم: دقیقه.
+- **ماکرو غیرفعال** (`macro_disabled`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: ماکرو غیرفعال. تنظیم: ماکرو نام یا id.
+- **دسترس‌پذیری سرویس خاموش** (`accessibility_off`) — ماکرو فقط وقتی اجرا می‌شود که این در زمان تریگر درست باشد: دسترس‌پذیری سرویس خاموش. تنظیم: پارامتر لازم نیست.
+- **زنگ حالت است** (`ringer_mode_is`) — این محدودیت را اضافه کنید تا ماکرو فقط در این حالت مجاز باشد: زنگ حالت است. پارامتر: عادی, لرزش, بی‌صدا, یا لرزش_یا_بی‌صدا.
+
+<!-- v8 item pages -->
+## صفحه راهنمای موردها
+
+- [زمان بین](items/constraint_time_range.md) (`constraint_time_range`)
+- [باتری در کمترین %](items/constraint_battery_gte.md) (`constraint_battery_gte`)
+- [باتری در بیشترین %](items/constraint_battery_lte.md) (`constraint_battery_lte`)
+- [وای‌فای متصل](items/constraint_wifi_connected.md) (`constraint_wifi_connected`)
+- [وای‌فای نه متصل](items/constraint_wifi_disconnected.md) (`constraint_wifi_disconnected`)
+- [صفحه روشن](items/constraint_screen_on.md) (`constraint_screen_on`)
+- [صفحه خاموش](items/constraint_screen_off.md) (`constraint_screen_off`)
+- [درحال‌شارژ](items/constraint_charging.md) (`constraint_charging`)
+- [نه درحال‌شارژ](items/constraint_not_charging.md) (`constraint_not_charging`)
+- [متغیر مقایسه](items/constraint_var_compare.md) (`constraint_var_compare`)
+- [روز از هفته](items/constraint_day_of_week.md) (`constraint_day_of_week`)
+- [دستگاه قفل](items/constraint_device_locked.md) (`constraint_device_locked`)
+- [دستگاه بازشد](items/constraint_device_unlocked.md) (`constraint_device_unlocked`)
+- [بلوتوث متصل](items/constraint_bt_connected.md) (`constraint_bt_connected`)
+- [هدفون متصل](items/constraint_headphones_connected.md) (`constraint_headphones_connected`)
+- [هواپیما حالت](items/constraint_airplane_mode.md) (`constraint_airplane_mode`)
+- [موبایل داده](items/constraint_mobile_data.md) (`constraint_mobile_data`)
+- [رومینگ](items/constraint_roaming.md) (`constraint_roaming`)
+- [VPN فعال](items/constraint_vpn_active.md) (`constraint_vpn_active`)
+- [NFC روشن](items/constraint_nfc_on.md) (`constraint_nfc_on`)
+- [GPS/مکان روشن](items/constraint_gps_on.md) (`constraint_gps_on`)
+- [برنامه نصب‌شده](items/constraint_app_installed.md) (`constraint_app_installed`)
+- [برنامه فعال](items/constraint_app_enabled.md) (`constraint_app_enabled`)
+- [در تماس](items/constraint_in_call.md) (`constraint_in_call`)
+- [موسیقی فعال](items/constraint_music_active.md) (`constraint_music_active`)
+- [Media صدا در کمترین %](items/constraint_volume_gte.md) (`constraint_volume_gte`)
+- [Media صدا در بیشترین %](items/constraint_volume_lte.md) (`constraint_volume_lte`)
+- [روشنایی حداقل](items/constraint_brightness_gte.md) (`constraint_brightness_gte`)
+- [روشنایی در بیشترین %](items/constraint_brightness_lte.md) (`constraint_brightness_lte`)
+- [مزاحم نشوید روشن](items/constraint_dnd_on.md) (`constraint_dnd_on`)
+- [تیره تم](items/constraint_dark_theme.md) (`constraint_dark_theme`)
+- [خودکار چرخش](items/constraint_auto_rotate.md) (`constraint_auto_rotate`)
+- [چراغ‌قوه روشن](items/constraint_torch_on.md) (`constraint_torch_on`)
+- [باتری دما در کمترین °C](items/constraint_battery_temp_gte.md) (`constraint_battery_temp_gte`)
+- [ذخیره باتری](items/constraint_battery_saver.md) (`constraint_battery_saver`)
+- [مقایسه مقدار](items/constraint_compare_value.md) (`constraint_compare_value`)
+- [پیش‌زمینه برنامه](items/constraint_foreground_app.md) (`constraint_foreground_app`)
+- [تقویم مشغول](items/constraint_calendar_busy.md) (`constraint_calendar_busy`)
+- [زمان since راه‌اندازی در کمترین دقیقه](items/constraint_time_since_boot_gte.md) (`constraint_time_since_boot_gte`)
+- [ماکرو فعال](items/constraint_macro_enabled.md) (`constraint_macro_enabled`)
+- [سیستم تنظیم](items/constraint_system_setting.md) (`constraint_system_setting`)
+- [دسترس‌پذیری روشن](items/constraint_accessibility_on.md) (`constraint_accessibility_on`)
+- [روز از ماه](items/constraint_day_of_month.md) (`constraint_day_of_month`)
+- [ماه](items/constraint_month.md) (`constraint_month`)
+- [روز](items/constraint_daytime.md) (`constraint_daytime`)
+- [وای‌فای SSID مطابقت](items/constraint_ssid_match.md) (`constraint_ssid_match`)
+- [IP نشانی مطابقت](items/constraint_ip_match.md) (`constraint_ip_match`)
+- [بلوتوث نه متصل](items/constraint_bt_disconnected.md) (`constraint_bt_disconnected`)
+- [هدفون نه متصل](items/constraint_headphones_disconnected.md) (`constraint_headphones_disconnected`)
+- [هواپیما حالت خاموش](items/constraint_airplane_off.md) (`constraint_airplane_off`)
+- [موبایل داده خاموش](items/constraint_mobile_data_off.md) (`constraint_mobile_data_off`)
+- [داده connection در‌دسترس](items/constraint_data_available.md) (`constraint_data_available`)
+- [No داده connection](items/constraint_data_unavailable.md) (`constraint_data_unavailable`)
+- [نه رومینگ](items/constraint_not_roaming.md) (`constraint_not_roaming`)
+- [داده رومینگ تنظیم روشن](items/constraint_roaming_setting.md) (`constraint_roaming_setting`)
+- [داده رومینگ تنظیم خاموش](items/constraint_roaming_setting_off.md) (`constraint_roaming_setting_off`)
+- [VPN نه فعال](items/constraint_vpn_inactive.md) (`constraint_vpn_inactive`)
+- [NFC خاموش](items/constraint_nfc_off.md) (`constraint_nfc_off`)
+- [GPS/مکان خاموش](items/constraint_gps_off.md) (`constraint_gps_off`)
+- [برنامه نه نصب‌شده](items/constraint_app_not_installed.md) (`constraint_app_not_installed`)
+- [برنامه غیرفعال](items/constraint_app_disabled.md) (`constraint_app_disabled`)
+- [نه در a تماس](items/constraint_not_in_call.md) (`constraint_not_in_call`)
+- [موسیقی نه درحال‌پخش](items/constraint_music_inactive.md) (`constraint_music_inactive`)
+- [Media صدا برابر %](items/constraint_volume_eq.md) (`constraint_volume_eq`)
+- [روشنایی برابر %](items/constraint_brightness_eq.md) (`constraint_brightness_eq`)
+- [روشنایی خودکار روشن](items/constraint_auto_brightness.md) (`constraint_auto_brightness`)
+- [مزاحم نشوید خاموش](items/constraint_dnd_off.md) (`constraint_dnd_off`)
+- [نور تم روشن](items/constraint_light_theme.md) (`constraint_light_theme`)
+- [چرخش خودکار خاموش](items/constraint_auto_rotate_off.md) (`constraint_auto_rotate_off`)
+- [چراغ‌قوه خاموش](items/constraint_torch_off.md) (`constraint_torch_off`)
+- [باتری دما در بیشترین °C](items/constraint_battery_temp_lte.md) (`constraint_battery_temp_lte`)
+- [باتری دما برابر °C](items/constraint_battery_temp_eq.md) (`constraint_battery_temp_eq`)
+- [ذخیره باتری خاموش](items/constraint_battery_saver_off.md) (`constraint_battery_saver_off`)
+- [No تقویم رویداد اکنون](items/constraint_calendar_free.md) (`constraint_calendar_free`)
+- [زمان since راه‌اندازی در بیشترین دقیقه](items/constraint_time_since_boot_lte.md) (`constraint_time_since_boot_lte`)
+- [ماکرو غیرفعال](items/constraint_macro_disabled.md) (`constraint_macro_disabled`)
+- [دسترس‌پذیری سرویس خاموش](items/constraint_accessibility_off.md) (`constraint_accessibility_off`)
+- [زنگ حالت است](items/constraint_ringer_mode_is.md) (`constraint_ringer_mode_is`)

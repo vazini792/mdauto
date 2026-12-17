@@ -1,0 +1,13 @@
+<!-- MDAuto v9 library manifest additions (integrator: merge into
+     AndroidManifest.xml). INTERNET, ACCESS_NETWORK_STATE and
+     USE_BIOMETRIC are already declared. No new components are
+     required: media3 playback is in-process (no MediaSessionService),
+     USB permission is requested with a dynamic receiver, and
+     PDFBox/MPAndroidChart/usb-serial AAR manifests declare no
+     components. -->
+<uses-permission android:name="android.permission.USE_FINGERPRINT"
+    android:maxSdkVersion="27" />
+<!-- Optional but recommended so Play/devices report USB host support;
+     required=false keeps the app installable on devices without it. -->
+<uses-feature android:name="android.hardware.usb.host"
+    android:required="false" />

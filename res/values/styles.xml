@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MDAuto own theme: deep slate background, teal accent. Original design. -->
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0F1419</item>
+        <item name="android:colorAccent">#2EC4B6</item>
+        <item name="android:navigationBarColor">#182028</item>
+        <item name="android:statusBarColor">#0F1419</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textColorPrimary">#EDF2F4</item>
+        <item name="android:textColorSecondary">#9FB0BC</item>
+    </style>
+</resources>

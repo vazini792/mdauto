@@ -1,0 +1,7513 @@
+{
+ "kind": "countries",
+ "source": "mledoze/countries (ODbL 1.0, attribution in README.md) merged with IANA tzdata",
+ "count": 250,
+ "countries": [
+  {
+   "name": "Afghanistan",
+   "officialName": "Islamic Republic of Afghanistan",
+   "nativeNames": {
+    "prs": "افغانستان",
+    "pus": "افغانستان",
+    "tuk": "Owganystan"
+   },
+   "alpha2": "AF",
+   "alpha3": "AFG",
+   "numeric": "004",
+   "capital": "Kabul",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "currencies": [
+    "AFN"
+   ],
+   "languages": {
+    "prs": "Dari",
+    "pus": "Pashto",
+    "tuk": "Turkmen"
+   },
+   "callingCode": "+93",
+   "latlng": [
+    33,
+    65
+   ],
+   "flag": "🇦🇫",
+   "timezones": [
+    "Asia/Kabul"
+   ]
+  },
+  {
+   "name": "Albania",
+   "officialName": "Republic of Albania",
+   "nativeNames": {
+    "sqi": "Shqipëria"
+   },
+   "alpha2": "AL",
+   "alpha3": "ALB",
+   "numeric": "008",
+   "capital": "Tirana",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "currencies": [
+    "ALL"
+   ],
+   "languages": {
+    "sqi": "Albanian"
+   },
+   "callingCode": "+355",
+   "latlng": [
+    41,
+    20
+   ],
+   "flag": "🇦🇱",
+   "timezones": [
+    "Europe/Tirane"
+   ]
+  },
+  {
+   "name": "Algeria",
+   "officialName": "People's Democratic Republic of Algeria",
+   "nativeNames": {
+    "ara": "الجزائر"
+   },
+   "alpha2": "DZ",
+   "alpha3": "DZA",
+   "numeric": "012",
+   "capital": "Algiers",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "currencies": [
+    "DZD"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+213",
+   "latlng": [
+    28,
+    3
+   ],
+   "flag": "🇩🇿",
+   "timezones": [
+    "Africa/Algiers"
+   ]
+  },
+  {
+   "name": "American Samoa",
+   "officialName": "American Samoa",
+   "nativeNames": {
+    "eng": "American Samoa",
+    "smo": "Sāmoa Amelika"
+   },
+   "alpha2": "AS",
+   "alpha3": "ASM",
+   "numeric": "016",
+   "capital": "Pago Pago",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English",
+    "smo": "Samoan"
+   },
+   "callingCode": "+1684",
+   "latlng": [
+    -14.33333333,
+    -170
+   ],
+   "flag": "🇦🇸",
+   "timezones": [
+    "Pacific/Pago_Pago"
+   ]
+  },
+  {
+   "name": "Andorra",
+   "officialName": "Principality of Andorra",
+   "nativeNames": {
+    "cat": "Andorra"
+   },
+   "alpha2": "AD",
+   "alpha3": "AND",
+   "numeric": "020",
+   "capital": "Andorra la Vella",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "cat": "Catalan"
+   },
+   "callingCode": "+376",
+   "latlng": [
+    42.5,
+    1.5
+   ],
+   "flag": "🇦🇩",
+   "timezones": [
+    "Europe/Andorra"
+   ]
+  },
+  {
+   "name": "Angola",
+   "officialName": "Republic of Angola",
+   "nativeNames": {
+    "por": "Angola"
+   },
+   "alpha2": "AO",
+   "alpha3": "AGO",
+   "numeric": "024",
+   "capital": "Luanda",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "AOA"
+   ],
+   "languages": {
+    "por": "Portuguese"
+   },
+   "callingCode": "+244",
+   "latlng": [
+    -12.5,
+    18.5
+   ],
+   "flag": "🇦🇴",
+   "timezones": [
+    "Africa/Luanda"
+   ]
+  },
+  {
+   "name": "Anguilla",
+   "officialName": "Anguilla",
+   "nativeNames": {
+    "eng": "Anguilla"
+   },
+   "alpha2": "AI",
+   "alpha3": "AIA",
+   "numeric": "660",
+   "capital": "The Valley",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1264",
+   "latlng": [
+    18.25,
+    -63.16666666
+   ],
+   "flag": "🇦🇮",
+   "timezones": [
+    "America/Anguilla"
+   ]
+  },
+  {
+   "name": "Antarctica",
+   "officialName": "Antarctica",
+   "nativeNames": {},
+   "alpha2": "AQ",
+   "alpha3": "ATA",
+   "numeric": "010",
+   "capital": "",
+   "region": "Antarctic",
+   "subregion": "",
+   "currencies": [],
+   "languages": {},
+   "callingCode": "",
+   "latlng": [
+    -90,
+    0
+   ],
+   "flag": "🇦🇶",
+   "timezones": [
+    "Antarctica/McMurdo",
+    "Antarctica/Casey",
+    "Antarctica/Davis",
+    "Antarctica/DumontDUrville",
+    "Antarctica/Mawson",
+    "Antarctica/Palmer",
+    "Antarctica/Rothera",
+    "Antarctica/Syowa",
+    "Antarctica/Troll",
+    "Antarctica/Vostok"
+   ]
+  },
+  {
+   "name": "Antigua and Barbuda",
+   "officialName": "Antigua and Barbuda",
+   "nativeNames": {
+    "eng": "Antigua and Barbuda"
+   },
+   "alpha2": "AG",
+   "alpha3": "ATG",
+   "numeric": "028",
+   "capital": "Saint John's",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1268",
+   "latlng": [
+    17.05,
+    -61.8
+   ],
+   "flag": "🇦🇬",
+   "timezones": [
+    "America/Antigua"
+   ]
+  },
+  {
+   "name": "Argentina",
+   "officialName": "Argentine Republic",
+   "nativeNames": {
+    "grn": "Argentina",
+    "spa": "Argentina"
+   },
+   "alpha2": "AR",
+   "alpha3": "ARG",
+   "numeric": "032",
+   "capital": "Buenos Aires",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "ARS"
+   ],
+   "languages": {
+    "grn": "Guaraní",
+    "spa": "Spanish"
+   },
+   "callingCode": "+54",
+   "latlng": [
+    -34,
+    -64
+   ],
+   "flag": "🇦🇷",
+   "timezones": [
+    "America/Argentina/Buenos_Aires",
+    "America/Argentina/Cordoba",
+    "America/Argentina/Salta",
+    "America/Argentina/Jujuy",
+    "America/Argentina/Tucuman",
+    "America/Argentina/Catamarca",
+    "America/Argentina/La_Rioja",
+    "America/Argentina/San_Juan",
+    "America/Argentina/Mendoza",
+    "America/Argentina/San_Luis",
+    "America/Argentina/Rio_Gallegos",
+    "America/Argentina/Ushuaia"
+   ]
+  },
+  {
+   "name": "Armenia",
+   "officialName": "Republic of Armenia",
+   "nativeNames": {
+    "hye": "Հայաստան"
+   },
+   "alpha2": "AM",
+   "alpha3": "ARM",
+   "numeric": "051",
+   "capital": "Yerevan",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "AMD"
+   ],
+   "languages": {
+    "hye": "Armenian"
+   },
+   "callingCode": "+374",
+   "latlng": [
+    40,
+    45
+   ],
+   "flag": "🇦🇲",
+   "timezones": [
+    "Asia/Yerevan"
+   ]
+  },
+  {
+   "name": "Aruba",
+   "officialName": "Aruba",
+   "nativeNames": {
+    "nld": "Aruba",
+    "pap": "Aruba"
+   },
+   "alpha2": "AW",
+   "alpha3": "ABW",
+   "numeric": "533",
+   "capital": "Oranjestad",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "AWG"
+   ],
+   "languages": {
+    "nld": "Dutch",
+    "pap": "Papiamento"
+   },
+   "callingCode": "+297",
+   "latlng": [
+    12.5,
+    -69.96666666
+   ],
+   "flag": "🇦🇼",
+   "timezones": [
+    "America/Aruba"
+   ]
+  },
+  {
+   "name": "Australia",
+   "officialName": "Commonwealth of Australia",
+   "nativeNames": {
+    "eng": "Australia"
+   },
+   "alpha2": "AU",
+   "alpha3": "AUS",
+   "numeric": "036",
+   "capital": "Canberra",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "currencies": [
+    "AUD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+61",
+   "latlng": [
+    -27,
+    133
+   ],
+   "flag": "🇦🇺",
+   "timezones": [
+    "Australia/Lord_Howe",
+    "Antarctica/Macquarie",
+    "Australia/Hobart",
+    "Australia/Melbourne",
+    "Australia/Sydney",
+    "Australia/Broken_Hill",
+    "Australia/Brisbane",
+    "Australia/Lindeman",
+    "Australia/Adelaide",
+    "Australia/Darwin",
+    "Australia/Perth",
+    "Australia/Eucla"
+   ]
+  },
+  {
+   "name": "Austria",
+   "officialName": "Republic of Austria",
+   "nativeNames": {
+    "bar": "Österreich"
+   },
+   "alpha2": "AT",
+   "alpha3": "AUT",
+   "numeric": "040",
+   "capital": "Vienna",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "bar": "Austro-Bavarian German"
+   },
+   "callingCode": "+43",
+   "latlng": [
+    47.33333333,
+    13.33333333
+   ],
+   "flag": "🇦🇹",
+   "timezones": [
+    "Europe/Vienna"
+   ]
+  },
+  {
+   "name": "Azerbaijan",
+   "officialName": "Republic of Azerbaijan",
+   "nativeNames": {
+    "aze": "Azərbaycan",
+    "rus": "Азербайджан"
+   },
+   "alpha2": "AZ",
+   "alpha3": "AZE",
+   "numeric": "031",
+   "capital": "Baku",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "AZN"
+   ],
+   "languages": {
+    "aze": "Azerbaijani",
+    "rus": "Russian"
+   },
+   "callingCode": "+994",
+   "latlng": [
+    40.5,
+    47.5
+   ],
+   "flag": "🇦🇿",
+   "timezones": [
+    "Asia/Baku"
+   ]
+  },
+  {
+   "name": "Bahamas",
+   "officialName": "Commonwealth of the Bahamas",
+   "nativeNames": {
+    "eng": "Bahamas"
+   },
+   "alpha2": "BS",
+   "alpha3": "BHS",
+   "numeric": "044",
+   "capital": "Nassau",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "BSD",
+    "USD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1242",
+   "latlng": [
+    24.25,
+    -76
+   ],
+   "flag": "🇧🇸",
+   "timezones": [
+    "America/Nassau"
+   ]
+  },
+  {
+   "name": "Bahrain",
+   "officialName": "Kingdom of Bahrain",
+   "nativeNames": {
+    "ara": "البحرين"
+   },
+   "alpha2": "BH",
+   "alpha3": "BHR",
+   "numeric": "048",
+   "capital": "Manama",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "BHD"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+973",
+   "latlng": [
+    26,
+    50.55
+   ],
+   "flag": "🇧🇭",
+   "timezones": [
+    "Asia/Bahrain"
+   ]
+  },
+  {
+   "name": "Bangladesh",
+   "officialName": "People's Republic of Bangladesh",
+   "nativeNames": {
+    "ben": "বাংলাদেশ"
+   },
+   "alpha2": "BD",
+   "alpha3": "BGD",
+   "numeric": "050",
+   "capital": "Dhaka",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "currencies": [
+    "BDT"
+   ],
+   "languages": {
+    "ben": "Bengali"
+   },
+   "callingCode": "+880",
+   "latlng": [
+    24,
+    90
+   ],
+   "flag": "🇧🇩",
+   "timezones": [
+    "Asia/Dhaka"
+   ]
+  },
+  {
+   "name": "Barbados",
+   "officialName": "Barbados",
+   "nativeNames": {
+    "eng": "Barbados"
+   },
+   "alpha2": "BB",
+   "alpha3": "BRB",
+   "numeric": "052",
+   "capital": "Bridgetown",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "BBD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1246",
+   "latlng": [
+    13.16666666,
+    -59.53333333
+   ],
+   "flag": "🇧🇧",
+   "timezones": [
+    "America/Barbados"
+   ]
+  },
+  {
+   "name": "Belarus",
+   "officialName": "Republic of Belarus",
+   "nativeNames": {
+    "bel": "Белару́сь",
+    "rus": "Беларусь"
+   },
+   "alpha2": "BY",
+   "alpha3": "BLR",
+   "numeric": "112",
+   "capital": "Minsk",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "currencies": [
+    "BYN"
+   ],
+   "languages": {
+    "bel": "Belarusian",
+    "rus": "Russian"
+   },
+   "callingCode": "+375",
+   "latlng": [
+    53,
+    28
+   ],
+   "flag": "🇧🇾",
+   "timezones": [
+    "Europe/Minsk"
+   ]
+  },
+  {
+   "name": "Belgium",
+   "officialName": "Kingdom of Belgium",
+   "nativeNames": {
+    "deu": "Belgien",
+    "fra": "Belgique",
+    "nld": "België"
+   },
+   "alpha2": "BE",
+   "alpha3": "BEL",
+   "numeric": "056",
+   "capital": "Brussels",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "deu": "German",
+    "fra": "French",
+    "nld": "Dutch"
+   },
+   "callingCode": "+32",
+   "latlng": [
+    50.83333333,
+    4
+   ],
+   "flag": "🇧🇪",
+   "timezones": [
+    "Europe/Brussels"
+   ]
+  },
+  {
+   "name": "Belize",
+   "officialName": "Belize",
+   "nativeNames": {
+    "bjz": "Belize",
+    "eng": "Belize",
+    "spa": "Belice"
+   },
+   "alpha2": "BZ",
+   "alpha3": "BLZ",
+   "numeric": "084",
+   "capital": "Belmopan",
+   "region": "Americas",
+   "subregion": "Central America",
+   "currencies": [
+    "BZD"
+   ],
+   "languages": {
+    "bjz": "Belizean Creole",
+    "eng": "English",
+    "spa": "Spanish"
+   },
+   "callingCode": "+501",
+   "latlng": [
+    17.25,
+    -88.75
+   ],
+   "flag": "🇧🇿",
+   "timezones": [
+    "America/Belize"
+   ]
+  },
+  {
+   "name": "Benin",
+   "officialName": "Republic of Benin",
+   "nativeNames": {
+    "fra": "Bénin"
+   },
+   "alpha2": "BJ",
+   "alpha3": "BEN",
+   "numeric": "204",
+   "capital": "Porto-Novo",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "XOF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+229",
+   "latlng": [
+    9.5,
+    2.25
+   ],
+   "flag": "🇧🇯",
+   "timezones": [
+    "Africa/Porto-Novo"
+   ]
+  },
+  {
+   "name": "Bermuda",
+   "officialName": "Bermuda",
+   "nativeNames": {
+    "eng": "Bermuda"
+   },
+   "alpha2": "BM",
+   "alpha3": "BMU",
+   "numeric": "060",
+   "capital": "Hamilton",
+   "region": "Americas",
+   "subregion": "North America",
+   "currencies": [
+    "BMD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1441",
+   "latlng": [
+    32.33333333,
+    -64.75
+   ],
+   "flag": "🇧🇲",
+   "timezones": [
+    "Atlantic/Bermuda"
+   ]
+  },
+  {
+   "name": "Bhutan",
+   "officialName": "Kingdom of Bhutan",
+   "nativeNames": {
+    "dzo": "འབྲུག་ཡུལ་"
+   },
+   "alpha2": "BT",
+   "alpha3": "BTN",
+   "numeric": "064",
+   "capital": "Thimphu",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "currencies": [
+    "BTN",
+    "INR"
+   ],
+   "languages": {
+    "dzo": "Dzongkha"
+   },
+   "callingCode": "+975",
+   "latlng": [
+    27.5,
+    90.5
+   ],
+   "flag": "🇧🇹",
+   "timezones": [
+    "Asia/Thimphu"
+   ]
+  },
+  {
+   "name": "Bolivia",
+   "officialName": "Plurinational State of Bolivia",
+   "nativeNames": {
+    "aym": "Wuliwya",
+    "grn": "Volívia",
+    "que": "Buliwya",
+    "spa": "Bolivia"
+   },
+   "alpha2": "BO",
+   "alpha3": "BOL",
+   "numeric": "068",
+   "capital": "Sucre",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "BOB"
+   ],
+   "languages": {
+    "aym": "Aymara",
+    "grn": "Guaraní",
+    "que": "Quechua",
+    "spa": "Spanish"
+   },
+   "callingCode": "+591",
+   "latlng": [
+    -17,
+    -65
+   ],
+   "flag": "🇧🇴",
+   "timezones": [
+    "America/La_Paz"
+   ]
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "officialName": "Bosnia and Herzegovina",
+   "nativeNames": {
+    "bos": "Bosna i Hercegovina",
+    "hrv": "Bosna i Hercegovina",
+    "srp": "Боснa и Херцеговина"
+   },
+   "alpha2": "BA",
+   "alpha3": "BIH",
+   "numeric": "070",
+   "capital": "Sarajevo",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "currencies": [
+    "BAM"
+   ],
+   "languages": {
+    "bos": "Bosnian",
+    "hrv": "Croatian",
+    "srp": "Serbian"
+   },
+   "callingCode": "+387",
+   "latlng": [
+    44,
+    18
+   ],
+   "flag": "🇧🇦",
+   "timezones": [
+    "Europe/Sarajevo"
+   ]
+  },
+  {
+   "name": "Botswana",
+   "officialName": "Republic of Botswana",
+   "nativeNames": {
+    "eng": "Botswana",
+    "tsn": "Botswana"
+   },
+   "alpha2": "BW",
+   "alpha3": "BWA",
+   "numeric": "072",
+   "capital": "Gaborone",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "currencies": [
+    "BWP"
+   ],
+   "languages": {
+    "eng": "English",
+    "tsn": "Tswana"
+   },
+   "callingCode": "+267",
+   "latlng": [
+    -22,
+    24
+   ],
+   "flag": "🇧🇼",
+   "timezones": [
+    "Africa/Gaborone"
+   ]
+  },
+  {
+   "name": "Bouvet Island",
+   "officialName": "Bouvet Island",
+   "nativeNames": {
+    "nor": "Bouvetøya"
+   },
+   "alpha2": "BV",
+   "alpha3": "BVT",
+   "numeric": "074",
+   "capital": "",
+   "region": "Antarctic",
+   "subregion": "",
+   "currencies": [],
+   "languages": {
+    "nor": "Norwegian"
+   },
+   "callingCode": "+47",
+   "latlng": [
+    -54.43333333,
+    3.4
+   ],
+   "flag": "🇧🇻",
+   "timezones": []
+  },
+  {
+   "name": "Brazil",
+   "officialName": "Federative Republic of Brazil",
+   "nativeNames": {
+    "por": "Brasil"
+   },
+   "alpha2": "BR",
+   "alpha3": "BRA",
+   "numeric": "076",
+   "capital": "Brasília",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "BRL"
+   ],
+   "languages": {
+    "por": "Portuguese"
+   },
+   "callingCode": "+55",
+   "latlng": [
+    -10,
+    -55
+   ],
+   "flag": "🇧🇷",
+   "timezones": [
+    "America/Noronha",
+    "America/Belem",
+    "America/Fortaleza",
+    "America/Recife",
+    "America/Araguaina",
+    "America/Maceio",
+    "America/Bahia",
+    "America/Sao_Paulo",
+    "America/Campo_Grande",
+    "America/Cuiaba",
+    "America/Santarem",
+    "America/Porto_Velho",
+    "America/Boa_Vista",
+    "America/Manaus",
+    "America/Eirunepe",
+    "America/Rio_Branco"
+   ]
+  },
+  {
+   "name": "British Indian Ocean Territory",
+   "officialName": "British Indian Ocean Territory",
+   "nativeNames": {
+    "eng": "British Indian Ocean Territory"
+   },
+   "alpha2": "IO",
+   "alpha3": "IOT",
+   "numeric": "086",
+   "capital": "Diego Garcia",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+246",
+   "latlng": [
+    -6,
+    71.5
+   ],
+   "flag": "🇮🇴",
+   "timezones": [
+    "Indian/Chagos"
+   ]
+  },
+  {
+   "name": "British Virgin Islands",
+   "officialName": "Virgin Islands",
+   "nativeNames": {
+    "eng": "British Virgin Islands"
+   },
+   "alpha2": "VG",
+   "alpha3": "VGB",
+   "numeric": "092",
+   "capital": "Road Town",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1284",
+   "latlng": [
+    18.431383,
+    -64.62305
+   ],
+   "flag": "🇻🇬",
+   "timezones": [
+    "America/Tortola"
+   ]
+  },
+  {
+   "name": "Brunei",
+   "officialName": "Nation of Brunei, Abode of Peace",
+   "nativeNames": {
+    "msa": "Negara Brunei Darussalam"
+   },
+   "alpha2": "BN",
+   "alpha3": "BRN",
+   "numeric": "096",
+   "capital": "Bandar Seri Begawan",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "BND",
+    "SGD"
+   ],
+   "languages": {
+    "msa": "Malay"
+   },
+   "callingCode": "+673",
+   "latlng": [
+    4.5,
+    114.66666666
+   ],
+   "flag": "🇧🇳",
+   "timezones": [
+    "Asia/Brunei"
+   ]
+  },
+  {
+   "name": "Bulgaria",
+   "officialName": "Republic of Bulgaria",
+   "nativeNames": {
+    "bul": "България"
+   },
+   "alpha2": "BG",
+   "alpha3": "BGR",
+   "numeric": "100",
+   "capital": "Sofia",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "bul": "Bulgarian"
+   },
+   "callingCode": "+359",
+   "latlng": [
+    43,
+    25
+   ],
+   "flag": "🇧🇬",
+   "timezones": [
+    "Europe/Sofia"
+   ]
+  },
+  {
+   "name": "Burkina Faso",
+   "officialName": "Burkina Faso",
+   "nativeNames": {
+    "fra": "Burkina Faso"
+   },
+   "alpha2": "BF",
+   "alpha3": "BFA",
+   "numeric": "854",
+   "capital": "Ouagadougou",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "XOF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+226",
+   "latlng": [
+    13,
+    -2
+   ],
+   "flag": "🇧🇫",
+   "timezones": [
+    "Africa/Ouagadougou"
+   ]
+  },
+  {
+   "name": "Burundi",
+   "officialName": "Republic of Burundi",
+   "nativeNames": {
+    "fra": "Burundi",
+    "run": "Uburundi"
+   },
+   "alpha2": "BI",
+   "alpha3": "BDI",
+   "numeric": "108",
+   "capital": "Gitega",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "BIF"
+   ],
+   "languages": {
+    "fra": "French",
+    "run": "Kirundi"
+   },
+   "callingCode": "+257",
+   "latlng": [
+    -3.5,
+    30
+   ],
+   "flag": "🇧🇮",
+   "timezones": [
+    "Africa/Bujumbura"
+   ]
+  },
+  {
+   "name": "Cambodia",
+   "officialName": "Kingdom of Cambodia",
+   "nativeNames": {
+    "khm": "Kâmpŭchéa"
+   },
+   "alpha2": "KH",
+   "alpha3": "KHM",
+   "numeric": "116",
+   "capital": "Phnom Penh",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "KHR",
+    "USD"
+   ],
+   "languages": {
+    "khm": "Khmer"
+   },
+   "callingCode": "+855",
+   "latlng": [
+    13,
+    105
+   ],
+   "flag": "🇰🇭",
+   "timezones": [
+    "Asia/Phnom_Penh"
+   ]
+  },
+  {
+   "name": "Cameroon",
+   "officialName": "Republic of Cameroon",
+   "nativeNames": {
+    "eng": "Cameroon",
+    "fra": "Cameroun"
+   },
+   "alpha2": "CM",
+   "alpha3": "CMR",
+   "numeric": "120",
+   "capital": "Yaoundé",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "XAF"
+   ],
+   "languages": {
+    "eng": "English",
+    "fra": "French"
+   },
+   "callingCode": "+237",
+   "latlng": [
+    6,
+    12
+   ],
+   "flag": "🇨🇲",
+   "timezones": [
+    "Africa/Douala"
+   ]
+  },
+  {
+   "name": "Canada",
+   "officialName": "Canada",
+   "nativeNames": {
+    "eng": "Canada",
+    "fra": "Canada"
+   },
+   "alpha2": "CA",
+   "alpha3": "CAN",
+   "numeric": "124",
+   "capital": "Ottawa",
+   "region": "Americas",
+   "subregion": "North America",
+   "currencies": [
+    "CAD"
+   ],
+   "languages": {
+    "eng": "English",
+    "fra": "French"
+   },
+   "callingCode": "+1204,226,236,249,250,263,289,306,343,354,365,367,368,382,387,403,416,418,428,431,437,438,450,468,474,506,514,519,548,579,581,584,587,600,604,613,622,633,639,644,647,655,672,677,683,688,705,709,742,753,778,780,782,807,819,825,867,873,879,902,905,942",
+   "latlng": [
+    60,
+    -95
+   ],
+   "flag": "🇨🇦",
+   "timezones": [
+    "America/St_Johns",
+    "America/Halifax",
+    "America/Glace_Bay",
+    "America/Moncton",
+    "America/Goose_Bay",
+    "America/Blanc-Sablon",
+    "America/Toronto",
+    "America/Iqaluit",
+    "America/Atikokan",
+    "America/Winnipeg",
+    "America/Resolute",
+    "America/Rankin_Inlet",
+    "America/Regina",
+    "America/Swift_Current",
+    "America/Edmonton",
+    "America/Cambridge_Bay",
+    "America/Inuvik",
+    "America/Vancouver",
+    "America/Creston",
+    "America/Dawson_Creek",
+    "America/Fort_Nelson",
+    "America/Whitehorse",
+    "America/Dawson"
+   ]
+  },
+  {
+   "name": "Cape Verde",
+   "officialName": "Republic of Cabo Verde",
+   "nativeNames": {
+    "por": "Cabo Verde"
+   },
+   "alpha2": "CV",
+   "alpha3": "CPV",
+   "numeric": "132",
+   "capital": "Praia",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "CVE"
+   ],
+   "languages": {
+    "por": "Portuguese"
+   },
+   "callingCode": "+238",
+   "latlng": [
+    16,
+    -24
+   ],
+   "flag": "🇨🇻",
+   "timezones": [
+    "Atlantic/Cape_Verde"
+   ]
+  },
+  {
+   "name": "Caribbean Netherlands",
+   "officialName": "Bonaire, Sint Eustatius and Saba",
+   "nativeNames": {
+    "nld": "Caribisch Nederland",
+    "pap": "Boneiru, Sint Eustatius y Saba"
+   },
+   "alpha2": "BQ",
+   "alpha3": "BES",
+   "numeric": "535",
+   "capital": "Kralendijk",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English",
+    "nld": "Dutch",
+    "pap": "Papiamento"
+   },
+   "callingCode": "+599",
+   "latlng": [
+    12.18,
+    -68.25
+   ],
+   "flag": "",
+   "timezones": [
+    "America/Kralendijk"
+   ]
+  },
+  {
+   "name": "Cayman Islands",
+   "officialName": "Cayman Islands",
+   "nativeNames": {
+    "eng": "Cayman Islands"
+   },
+   "alpha2": "KY",
+   "alpha3": "CYM",
+   "numeric": "136",
+   "capital": "George Town",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "KYD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1345",
+   "latlng": [
+    19.5,
+    -80.5
+   ],
+   "flag": "🇰🇾",
+   "timezones": [
+    "America/Cayman"
+   ]
+  },
+  {
+   "name": "Central African Republic",
+   "officialName": "Central African Republic",
+   "nativeNames": {
+    "fra": "République centrafricaine",
+    "sag": "Bêafrîka"
+   },
+   "alpha2": "CF",
+   "alpha3": "CAF",
+   "numeric": "140",
+   "capital": "Bangui",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "XAF"
+   ],
+   "languages": {
+    "fra": "French",
+    "sag": "Sango"
+   },
+   "callingCode": "+236",
+   "latlng": [
+    7,
+    21
+   ],
+   "flag": "🇨🇫",
+   "timezones": [
+    "Africa/Bangui"
+   ]
+  },
+  {
+   "name": "Chad",
+   "officialName": "Republic of Chad",
+   "nativeNames": {
+    "ara": "تشاد",
+    "fra": "Tchad"
+   },
+   "alpha2": "TD",
+   "alpha3": "TCD",
+   "numeric": "148",
+   "capital": "N'Djamena",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "XAF"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "fra": "French"
+   },
+   "callingCode": "+235",
+   "latlng": [
+    15,
+    19
+   ],
+   "flag": "🇹🇩",
+   "timezones": [
+    "Africa/Ndjamena"
+   ]
+  },
+  {
+   "name": "Chile",
+   "officialName": "Republic of Chile",
+   "nativeNames": {
+    "spa": "Chile"
+   },
+   "alpha2": "CL",
+   "alpha3": "CHL",
+   "numeric": "152",
+   "capital": "Santiago",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "CLP"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+56",
+   "latlng": [
+    -30,
+    -71
+   ],
+   "flag": "🇨🇱",
+   "timezones": [
+    "America/Santiago",
+    "America/Coyhaique",
+    "America/Punta_Arenas",
+    "Pacific/Easter"
+   ]
+  },
+  {
+   "name": "China",
+   "officialName": "People's Republic of China",
+   "nativeNames": {
+    "zho": "中国"
+   },
+   "alpha2": "CN",
+   "alpha3": "CHN",
+   "numeric": "156",
+   "capital": "Beijing",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "currencies": [
+    "CNY"
+   ],
+   "languages": {
+    "zho": "Chinese"
+   },
+   "callingCode": "+86",
+   "latlng": [
+    35,
+    105
+   ],
+   "flag": "🇨🇳",
+   "timezones": [
+    "Asia/Shanghai",
+    "Asia/Urumqi"
+   ]
+  },
+  {
+   "name": "Christmas Island",
+   "officialName": "Territory of Christmas Island",
+   "nativeNames": {
+    "eng": "Christmas Island"
+   },
+   "alpha2": "CX",
+   "alpha3": "CXR",
+   "numeric": "162",
+   "capital": "Flying Fish Cove",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "currencies": [
+    "AUD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+61",
+   "latlng": [
+    -10.5,
+    105.66666666
+   ],
+   "flag": "🇨🇽",
+   "timezones": [
+    "Indian/Christmas"
+   ]
+  },
+  {
+   "name": "Cocos (Keeling) Islands",
+   "officialName": "Territory of the Cocos (Keeling) Islands",
+   "nativeNames": {
+    "eng": "Cocos (Keeling) Islands"
+   },
+   "alpha2": "CC",
+   "alpha3": "CCK",
+   "numeric": "166",
+   "capital": "West Island",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "currencies": [
+    "AUD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+61",
+   "latlng": [
+    -12.5,
+    96.83333333
+   ],
+   "flag": "🇨🇨",
+   "timezones": [
+    "Indian/Cocos"
+   ]
+  },
+  {
+   "name": "Colombia",
+   "officialName": "Republic of Colombia",
+   "nativeNames": {
+    "spa": "Colombia"
+   },
+   "alpha2": "CO",
+   "alpha3": "COL",
+   "numeric": "170",
+   "capital": "Bogotá",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "COP"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+57",
+   "latlng": [
+    4,
+    -72
+   ],
+   "flag": "🇨🇴",
+   "timezones": [
+    "America/Bogota"
+   ]
+  },
+  {
+   "name": "Comoros",
+   "officialName": "Union of the Comoros",
+   "nativeNames": {
+    "ara": "جزر القمر",
+    "fra": "Comores",
+    "zdj": "Komori"
+   },
+   "alpha2": "KM",
+   "alpha3": "COM",
+   "numeric": "174",
+   "capital": "Moroni",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "KMF"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "fra": "French",
+    "zdj": "Comorian"
+   },
+   "callingCode": "+269",
+   "latlng": [
+    -12.16666666,
+    44.25
+   ],
+   "flag": "🇰🇲",
+   "timezones": [
+    "Indian/Comoro"
+   ]
+  },
+  {
+   "name": "Congo",
+   "officialName": "Republic of the Congo",
+   "nativeNames": {
+    "fra": "République du Congo",
+    "kon": "Repubilika ya Kongo",
+    "lin": "Republíki ya Kongó"
+   },
+   "alpha2": "CG",
+   "alpha3": "COG",
+   "numeric": "178",
+   "capital": "Brazzaville",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "XAF"
+   ],
+   "languages": {
+    "fra": "French",
+    "kon": "Kikongo",
+    "lin": "Lingala"
+   },
+   "callingCode": "+242",
+   "latlng": [
+    -1,
+    15
+   ],
+   "flag": "🇨🇬",
+   "timezones": [
+    "Africa/Brazzaville"
+   ]
+  },
+  {
+   "name": "Cook Islands",
+   "officialName": "Cook Islands",
+   "nativeNames": {
+    "eng": "Cook Islands",
+    "rar": "Kūki 'Āirani"
+   },
+   "alpha2": "CK",
+   "alpha3": "COK",
+   "numeric": "184",
+   "capital": "Avarua",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "CKD",
+    "NZD"
+   ],
+   "languages": {
+    "eng": "English",
+    "rar": "Cook Islands Māori"
+   },
+   "callingCode": "+682",
+   "latlng": [
+    -21.23333333,
+    -159.76666666
+   ],
+   "flag": "🇨🇰",
+   "timezones": [
+    "Pacific/Rarotonga"
+   ]
+  },
+  {
+   "name": "Costa Rica",
+   "officialName": "Republic of Costa Rica",
+   "nativeNames": {
+    "spa": "Costa Rica"
+   },
+   "alpha2": "CR",
+   "alpha3": "CRI",
+   "numeric": "188",
+   "capital": "San José",
+   "region": "Americas",
+   "subregion": "Central America",
+   "currencies": [
+    "CRC"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+506",
+   "latlng": [
+    10,
+    -84
+   ],
+   "flag": "🇨🇷",
+   "timezones": [
+    "America/Costa_Rica"
+   ]
+  },
+  {
+   "name": "Croatia",
+   "officialName": "Republic of Croatia",
+   "nativeNames": {
+    "hrv": "Hrvatska"
+   },
+   "alpha2": "HR",
+   "alpha3": "HRV",
+   "numeric": "191",
+   "capital": "Zagreb",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "hrv": "Croatian"
+   },
+   "callingCode": "+385",
+   "latlng": [
+    45.16666666,
+    15.5
+   ],
+   "flag": "🇭🇷",
+   "timezones": [
+    "Europe/Zagreb"
+   ]
+  },
+  {
+   "name": "Cuba",
+   "officialName": "Republic of Cuba",
+   "nativeNames": {
+    "spa": "Cuba"
+   },
+   "alpha2": "CU",
+   "alpha3": "CUB",
+   "numeric": "192",
+   "capital": "Havana",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "CUP"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+53",
+   "latlng": [
+    21.5,
+    -80
+   ],
+   "flag": "🇨🇺",
+   "timezones": [
+    "America/Havana"
+   ]
+  },
+  {
+   "name": "Curaçao",
+   "officialName": "Country of Curaçao",
+   "nativeNames": {
+    "eng": "Curaçao",
+    "nld": "Curaçao",
+    "pap": "Pais Kòrsou"
+   },
+   "alpha2": "CW",
+   "alpha3": "CUW",
+   "numeric": "531",
+   "capital": "Willemstad",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCG"
+   ],
+   "languages": {
+    "eng": "English",
+    "nld": "Dutch",
+    "pap": "Papiamento"
+   },
+   "callingCode": "+599",
+   "latlng": [
+    12.116667,
+    -68.933333
+   ],
+   "flag": "🇨🇼",
+   "timezones": [
+    "America/Curacao"
+   ]
+  },
+  {
+   "name": "Cyprus",
+   "officialName": "Republic of Cyprus",
+   "nativeNames": {
+    "ell": "Κύπρος",
+    "tur": "Kıbrıs"
+   },
+   "alpha2": "CY",
+   "alpha3": "CYP",
+   "numeric": "196",
+   "capital": "Nicosia",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "ell": "Greek",
+    "tur": "Turkish"
+   },
+   "callingCode": "+357",
+   "latlng": [
+    35,
+    33
+   ],
+   "flag": "🇨🇾",
+   "timezones": [
+    "Asia/Nicosia",
+    "Asia/Famagusta"
+   ]
+  },
+  {
+   "name": "Czechia",
+   "officialName": "Czech Republic",
+   "nativeNames": {
+    "ces": "Česko",
+    "slk": "Česko"
+   },
+   "alpha2": "CZ",
+   "alpha3": "CZE",
+   "numeric": "203",
+   "capital": "Prague",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "currencies": [
+    "CZK"
+   ],
+   "languages": {
+    "ces": "Czech",
+    "slk": "Slovak"
+   },
+   "callingCode": "+420",
+   "latlng": [
+    49.75,
+    15.5
+   ],
+   "flag": "🇨🇿",
+   "timezones": [
+    "Europe/Prague"
+   ]
+  },
+  {
+   "name": "DR Congo",
+   "officialName": "Democratic Republic of the Congo",
+   "nativeNames": {
+    "fra": "RD Congo",
+    "kon": "Repubilika ya Kongo Demokratiki",
+    "lin": "Republiki ya Kongó Demokratiki",
+    "lua": "Ditunga dia Kongu wa Mungalaata",
+    "swa": "Jamhuri ya Kidemokrasia ya Kongo"
+   },
+   "alpha2": "CD",
+   "alpha3": "COD",
+   "numeric": "180",
+   "capital": "Kinshasa",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "CDF"
+   ],
+   "languages": {
+    "fra": "French",
+    "kon": "Kikongo",
+    "lin": "Lingala",
+    "lua": "Tshiluba",
+    "swa": "Swahili"
+   },
+   "callingCode": "+243",
+   "latlng": [
+    0,
+    25
+   ],
+   "flag": "🇨🇩",
+   "timezones": [
+    "Africa/Kinshasa",
+    "Africa/Lubumbashi"
+   ]
+  },
+  {
+   "name": "Denmark",
+   "officialName": "Kingdom of Denmark",
+   "nativeNames": {
+    "dan": "Danmark"
+   },
+   "alpha2": "DK",
+   "alpha3": "DNK",
+   "numeric": "208",
+   "capital": "Copenhagen",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "DKK"
+   ],
+   "languages": {
+    "dan": "Danish"
+   },
+   "callingCode": "+45",
+   "latlng": [
+    56,
+    10
+   ],
+   "flag": "🇩🇰",
+   "timezones": [
+    "Europe/Copenhagen"
+   ]
+  },
+  {
+   "name": "Djibouti",
+   "officialName": "Republic of Djibouti",
+   "nativeNames": {
+    "ara": "جيبوتي",
+    "fra": "Djibouti"
+   },
+   "alpha2": "DJ",
+   "alpha3": "DJI",
+   "numeric": "262",
+   "capital": "Djibouti",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "DJF"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "fra": "French"
+   },
+   "callingCode": "+253",
+   "latlng": [
+    11.5,
+    43
+   ],
+   "flag": "🇩🇯",
+   "timezones": [
+    "Africa/Djibouti"
+   ]
+  },
+  {
+   "name": "Dominica",
+   "officialName": "Commonwealth of Dominica",
+   "nativeNames": {
+    "eng": "Dominica"
+   },
+   "alpha2": "DM",
+   "alpha3": "DMA",
+   "numeric": "212",
+   "capital": "Roseau",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1767",
+   "latlng": [
+    15.41666666,
+    -61.33333333
+   ],
+   "flag": "🇩🇲",
+   "timezones": [
+    "America/Dominica"
+   ]
+  },
+  {
+   "name": "Dominican Republic",
+   "officialName": "Dominican Republic",
+   "nativeNames": {
+    "spa": "República Dominicana"
+   },
+   "alpha2": "DO",
+   "alpha3": "DOM",
+   "numeric": "214",
+   "capital": "Santo Domingo",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "DOP"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+1809,829,849",
+   "latlng": [
+    19,
+    -70.66666666
+   ],
+   "flag": "🇩🇴",
+   "timezones": [
+    "America/Santo_Domingo"
+   ]
+  },
+  {
+   "name": "Ecuador",
+   "officialName": "Republic of Ecuador",
+   "nativeNames": {
+    "spa": "Ecuador"
+   },
+   "alpha2": "EC",
+   "alpha3": "ECU",
+   "numeric": "218",
+   "capital": "Quito",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+593",
+   "latlng": [
+    -2,
+    -77.5
+   ],
+   "flag": "🇪🇨",
+   "timezones": [
+    "America/Guayaquil",
+    "Pacific/Galapagos"
+   ]
+  },
+  {
+   "name": "Egypt",
+   "officialName": "Arab Republic of Egypt",
+   "nativeNames": {
+    "ara": "مصر"
+   },
+   "alpha2": "EG",
+   "alpha3": "EGY",
+   "numeric": "818",
+   "capital": "Cairo",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "currencies": [
+    "EGP"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+20",
+   "latlng": [
+    27,
+    30
+   ],
+   "flag": "🇪🇬",
+   "timezones": [
+    "Africa/Cairo"
+   ]
+  },
+  {
+   "name": "El Salvador",
+   "officialName": "Republic of El Salvador",
+   "nativeNames": {
+    "spa": "El Salvador"
+   },
+   "alpha2": "SV",
+   "alpha3": "SLV",
+   "numeric": "222",
+   "capital": "San Salvador",
+   "region": "Americas",
+   "subregion": "Central America",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+503",
+   "latlng": [
+    13.83333333,
+    -88.91666666
+   ],
+   "flag": "🇸🇻",
+   "timezones": [
+    "America/El_Salvador"
+   ]
+  },
+  {
+   "name": "Equatorial Guinea",
+   "officialName": "Republic of Equatorial Guinea",
+   "nativeNames": {
+    "fra": "Guinée équatoriale",
+    "por": "Guiné Equatorial",
+    "spa": "Guinea Ecuatorial"
+   },
+   "alpha2": "GQ",
+   "alpha3": "GNQ",
+   "numeric": "226",
+   "capital": "Ciudad de la Paz",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "XAF"
+   ],
+   "languages": {
+    "fra": "French",
+    "por": "Portuguese",
+    "spa": "Spanish"
+   },
+   "callingCode": "+240",
+   "latlng": [
+    2,
+    10
+   ],
+   "flag": "🇬🇶",
+   "timezones": [
+    "Africa/Malabo"
+   ]
+  },
+  {
+   "name": "Eritrea",
+   "officialName": "State of Eritrea",
+   "nativeNames": {
+    "ara": "إريتريا",
+    "eng": "Eritrea",
+    "tir": "ኤርትራ"
+   },
+   "alpha2": "ER",
+   "alpha3": "ERI",
+   "numeric": "232",
+   "capital": "Asmara",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "ERN"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "eng": "English",
+    "tir": "Tigrinya"
+   },
+   "callingCode": "+291",
+   "latlng": [
+    15,
+    39
+   ],
+   "flag": "🇪🇷",
+   "timezones": [
+    "Africa/Asmara"
+   ]
+  },
+  {
+   "name": "Estonia",
+   "officialName": "Republic of Estonia",
+   "nativeNames": {
+    "est": "Eesti"
+   },
+   "alpha2": "EE",
+   "alpha3": "EST",
+   "numeric": "233",
+   "capital": "Tallinn",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "est": "Estonian"
+   },
+   "callingCode": "+372",
+   "latlng": [
+    59,
+    26
+   ],
+   "flag": "🇪🇪",
+   "timezones": [
+    "Europe/Tallinn"
+   ]
+  },
+  {
+   "name": "Eswatini",
+   "officialName": "Kingdom of Eswatini",
+   "nativeNames": {
+    "eng": "Eswatini",
+    "ssw": "eSwatini"
+   },
+   "alpha2": "SZ",
+   "alpha3": "SWZ",
+   "numeric": "748",
+   "capital": "Lobamba",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "currencies": [
+    "SZL",
+    "ZAR"
+   ],
+   "languages": {
+    "eng": "English",
+    "ssw": "Swazi"
+   },
+   "callingCode": "+268",
+   "latlng": [
+    -26.5,
+    31.5
+   ],
+   "flag": "🇸🇿",
+   "timezones": [
+    "Africa/Mbabane"
+   ]
+  },
+  {
+   "name": "Ethiopia",
+   "officialName": "Federal Democratic Republic of Ethiopia",
+   "nativeNames": {
+    "amh": "ኢትዮጵያ"
+   },
+   "alpha2": "ET",
+   "alpha3": "ETH",
+   "numeric": "231",
+   "capital": "Addis Ababa",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "ETB"
+   ],
+   "languages": {
+    "amh": "Amharic"
+   },
+   "callingCode": "+251",
+   "latlng": [
+    8,
+    38
+   ],
+   "flag": "🇪🇹",
+   "timezones": [
+    "Africa/Addis_Ababa"
+   ]
+  },
+  {
+   "name": "Falkland Islands",
+   "officialName": "Falkland Islands",
+   "nativeNames": {
+    "eng": "Falkland Islands"
+   },
+   "alpha2": "FK",
+   "alpha3": "FLK",
+   "numeric": "238",
+   "capital": "Stanley",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "FKP"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+500",
+   "latlng": [
+    -51.75,
+    -59
+   ],
+   "flag": "🇫🇰",
+   "timezones": [
+    "Atlantic/Stanley"
+   ]
+  },
+  {
+   "name": "Faroe Islands",
+   "officialName": "Faroe Islands",
+   "nativeNames": {
+    "dan": "Færøerne",
+    "fao": "Føroyar"
+   },
+   "alpha2": "FO",
+   "alpha3": "FRO",
+   "numeric": "234",
+   "capital": "Tórshavn",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "DKK",
+    "FOK"
+   ],
+   "languages": {
+    "dan": "Danish",
+    "fao": "Faroese"
+   },
+   "callingCode": "+298",
+   "latlng": [
+    62,
+    -7
+   ],
+   "flag": "🇫🇴",
+   "timezones": [
+    "Atlantic/Faroe"
+   ]
+  },
+  {
+   "name": "Fiji",
+   "officialName": "Republic of Fiji",
+   "nativeNames": {
+    "eng": "Fiji",
+    "fij": "Viti",
+    "hif": "फिजी"
+   },
+   "alpha2": "FJ",
+   "alpha3": "FJI",
+   "numeric": "242",
+   "capital": "Suva",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "currencies": [
+    "FJD"
+   ],
+   "languages": {
+    "eng": "English",
+    "fij": "Fijian",
+    "hif": "Fiji Hindi"
+   },
+   "callingCode": "+679",
+   "latlng": [
+    -18,
+    175
+   ],
+   "flag": "🇫🇯",
+   "timezones": [
+    "Pacific/Fiji"
+   ]
+  },
+  {
+   "name": "Finland",
+   "officialName": "Republic of Finland",
+   "nativeNames": {
+    "fin": "Suomi",
+    "swe": "Finland"
+   },
+   "alpha2": "FI",
+   "alpha3": "FIN",
+   "numeric": "246",
+   "capital": "Helsinki",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fin": "Finnish",
+    "swe": "Swedish"
+   },
+   "callingCode": "+358",
+   "latlng": [
+    64,
+    26
+   ],
+   "flag": "🇫🇮",
+   "timezones": [
+    "Europe/Helsinki"
+   ]
+  },
+  {
+   "name": "France",
+   "officialName": "French Republic",
+   "nativeNames": {
+    "fra": "France"
+   },
+   "alpha2": "FR",
+   "alpha3": "FRA",
+   "numeric": "250",
+   "capital": "Paris",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+33",
+   "latlng": [
+    46,
+    2
+   ],
+   "flag": "🇫🇷",
+   "timezones": [
+    "Europe/Paris"
+   ]
+  },
+  {
+   "name": "French Guiana",
+   "officialName": "Guiana",
+   "nativeNames": {
+    "fra": "Guyane française"
+   },
+   "alpha2": "GF",
+   "alpha3": "GUF",
+   "numeric": "254",
+   "capital": "Cayenne",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+594",
+   "latlng": [
+    4,
+    -53
+   ],
+   "flag": "🇬🇫",
+   "timezones": [
+    "America/Cayenne"
+   ]
+  },
+  {
+   "name": "French Polynesia",
+   "officialName": "French Polynesia",
+   "nativeNames": {
+    "fra": "Polynésie française"
+   },
+   "alpha2": "PF",
+   "alpha3": "PYF",
+   "numeric": "258",
+   "capital": "Papeetē",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "XPF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+689",
+   "latlng": [
+    -15,
+    -140
+   ],
+   "flag": "🇵🇫",
+   "timezones": [
+    "Pacific/Tahiti",
+    "Pacific/Marquesas",
+    "Pacific/Gambier"
+   ]
+  },
+  {
+   "name": "French Southern and Antarctic Lands",
+   "officialName": "Territory of the French Southern and Antarctic Lands",
+   "nativeNames": {
+    "fra": "Terres australes et antarctiques françaises"
+   },
+   "alpha2": "TF",
+   "alpha3": "ATF",
+   "numeric": "260",
+   "capital": "Port-aux-Français",
+   "region": "Antarctic",
+   "subregion": "",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+262",
+   "latlng": [
+    -49.25,
+    69.167
+   ],
+   "flag": "🇹🇫",
+   "timezones": [
+    "Indian/Kerguelen"
+   ]
+  },
+  {
+   "name": "Gabon",
+   "officialName": "Gabonese Republic",
+   "nativeNames": {
+    "fra": "Gabon"
+   },
+   "alpha2": "GA",
+   "alpha3": "GAB",
+   "numeric": "266",
+   "capital": "Libreville",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "XAF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+241",
+   "latlng": [
+    -1,
+    11.75
+   ],
+   "flag": "🇬🇦",
+   "timezones": [
+    "Africa/Libreville"
+   ]
+  },
+  {
+   "name": "Gambia",
+   "officialName": "Republic of the Gambia",
+   "nativeNames": {
+    "eng": "Gambia"
+   },
+   "alpha2": "GM",
+   "alpha3": "GMB",
+   "numeric": "270",
+   "capital": "Banjul",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "GMD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+220",
+   "latlng": [
+    13.46666666,
+    -16.56666666
+   ],
+   "flag": "🇬🇲",
+   "timezones": [
+    "Africa/Banjul"
+   ]
+  },
+  {
+   "name": "Georgia",
+   "officialName": "Georgia",
+   "nativeNames": {
+    "kat": "საქართველო"
+   },
+   "alpha2": "GE",
+   "alpha3": "GEO",
+   "numeric": "268",
+   "capital": "Tbilisi",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "GEL"
+   ],
+   "languages": {
+    "kat": "Georgian"
+   },
+   "callingCode": "+995",
+   "latlng": [
+    42,
+    43.5
+   ],
+   "flag": "🇬🇪",
+   "timezones": [
+    "Asia/Tbilisi"
+   ]
+  },
+  {
+   "name": "Germany",
+   "officialName": "Federal Republic of Germany",
+   "nativeNames": {
+    "deu": "Deutschland"
+   },
+   "alpha2": "DE",
+   "alpha3": "DEU",
+   "numeric": "276",
+   "capital": "Berlin",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "deu": "German"
+   },
+   "callingCode": "+49",
+   "latlng": [
+    51,
+    9
+   ],
+   "flag": "🇩🇪",
+   "timezones": [
+    "Europe/Berlin",
+    "Europe/Busingen"
+   ]
+  },
+  {
+   "name": "Ghana",
+   "officialName": "Republic of Ghana",
+   "nativeNames": {
+    "eng": "Ghana"
+   },
+   "alpha2": "GH",
+   "alpha3": "GHA",
+   "numeric": "288",
+   "capital": "Accra",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "GHS"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+233",
+   "latlng": [
+    8,
+    -2
+   ],
+   "flag": "🇬🇭",
+   "timezones": [
+    "Africa/Accra"
+   ]
+  },
+  {
+   "name": "Gibraltar",
+   "officialName": "Gibraltar",
+   "nativeNames": {
+    "eng": "Gibraltar"
+   },
+   "alpha2": "GI",
+   "alpha3": "GIB",
+   "numeric": "292",
+   "capital": "Gibraltar",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "GIP"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+350",
+   "latlng": [
+    36.13333333,
+    -5.35
+   ],
+   "flag": "🇬🇮",
+   "timezones": [
+    "Europe/Gibraltar"
+   ]
+  },
+  {
+   "name": "Greece",
+   "officialName": "Hellenic Republic",
+   "nativeNames": {
+    "ell": "Ελλάδα"
+   },
+   "alpha2": "GR",
+   "alpha3": "GRC",
+   "numeric": "300",
+   "capital": "Athens",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "ell": "Greek"
+   },
+   "callingCode": "+30",
+   "latlng": [
+    39,
+    22
+   ],
+   "flag": "🇬🇷",
+   "timezones": [
+    "Europe/Athens"
+   ]
+  },
+  {
+   "name": "Greenland",
+   "officialName": "Greenland",
+   "nativeNames": {
+    "kal": "Kalaallit Nunaat"
+   },
+   "alpha2": "GL",
+   "alpha3": "GRL",
+   "numeric": "304",
+   "capital": "Nuuk",
+   "region": "Americas",
+   "subregion": "North America",
+   "currencies": [
+    "DKK"
+   ],
+   "languages": {
+    "kal": "Greenlandic"
+   },
+   "callingCode": "+299",
+   "latlng": [
+    72,
+    -40
+   ],
+   "flag": "🇬🇱",
+   "timezones": [
+    "America/Nuuk",
+    "America/Danmarkshavn",
+    "America/Scoresbysund",
+    "America/Thule"
+   ]
+  },
+  {
+   "name": "Grenada",
+   "officialName": "Grenada",
+   "nativeNames": {
+    "eng": "Grenada"
+   },
+   "alpha2": "GD",
+   "alpha3": "GRD",
+   "numeric": "308",
+   "capital": "St. George's",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1473",
+   "latlng": [
+    12.11666666,
+    -61.66666666
+   ],
+   "flag": "🇬🇩",
+   "timezones": [
+    "America/Grenada"
+   ]
+  },
+  {
+   "name": "Guadeloupe",
+   "officialName": "Guadeloupe",
+   "nativeNames": {
+    "fra": "Guadeloupe"
+   },
+   "alpha2": "GP",
+   "alpha3": "GLP",
+   "numeric": "312",
+   "capital": "Basse-Terre",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+590",
+   "latlng": [
+    16.25,
+    -61.583333
+   ],
+   "flag": "🇬🇵",
+   "timezones": [
+    "America/Guadeloupe"
+   ]
+  },
+  {
+   "name": "Guam",
+   "officialName": "Guam",
+   "nativeNames": {
+    "cha": "Guåhån",
+    "eng": "Guam",
+    "spa": "Guam"
+   },
+   "alpha2": "GU",
+   "alpha3": "GUM",
+   "numeric": "316",
+   "capital": "Hagåtña",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "cha": "Chamorro",
+    "eng": "English",
+    "spa": "Spanish"
+   },
+   "callingCode": "+1671",
+   "latlng": [
+    13.46666666,
+    144.78333333
+   ],
+   "flag": "🇬🇺",
+   "timezones": [
+    "Pacific/Guam"
+   ]
+  },
+  {
+   "name": "Guatemala",
+   "officialName": "Republic of Guatemala",
+   "nativeNames": {
+    "spa": "Guatemala"
+   },
+   "alpha2": "GT",
+   "alpha3": "GTM",
+   "numeric": "320",
+   "capital": "Guatemala City",
+   "region": "Americas",
+   "subregion": "Central America",
+   "currencies": [
+    "GTQ"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+502",
+   "latlng": [
+    15.5,
+    -90.25
+   ],
+   "flag": "🇬🇹",
+   "timezones": [
+    "America/Guatemala"
+   ]
+  },
+  {
+   "name": "Guernsey",
+   "officialName": "Bailiwick of Guernsey",
+   "nativeNames": {
+    "eng": "Guernsey",
+    "fra": "Guernesey",
+    "nfr": "Dgèrnésiais"
+   },
+   "alpha2": "GG",
+   "alpha3": "GGY",
+   "numeric": "831",
+   "capital": "St. Peter Port",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "GBP",
+    "GGP"
+   ],
+   "languages": {
+    "eng": "English",
+    "fra": "French",
+    "nfr": "Guernésiais"
+   },
+   "callingCode": "+44",
+   "latlng": [
+    49.46666666,
+    -2.58333333
+   ],
+   "flag": "🇬🇬",
+   "timezones": [
+    "Europe/Guernsey"
+   ]
+  },
+  {
+   "name": "Guinea",
+   "officialName": "Republic of Guinea",
+   "nativeNames": {
+    "fra": "Guinée"
+   },
+   "alpha2": "GN",
+   "alpha3": "GIN",
+   "numeric": "324",
+   "capital": "Conakry",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "GNF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+224",
+   "latlng": [
+    11,
+    -10
+   ],
+   "flag": "🇬🇳",
+   "timezones": [
+    "Africa/Conakry"
+   ]
+  },
+  {
+   "name": "Guinea-Bissau",
+   "officialName": "Republic of Guinea-Bissau",
+   "nativeNames": {
+    "por": "Guiné-Bissau",
+    "pov": "Guiné-Bissau"
+   },
+   "alpha2": "GW",
+   "alpha3": "GNB",
+   "numeric": "624",
+   "capital": "Bissau",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "XOF"
+   ],
+   "languages": {
+    "por": "Portuguese",
+    "pov": "Upper Guinea Creole"
+   },
+   "callingCode": "+245",
+   "latlng": [
+    12,
+    -15
+   ],
+   "flag": "🇬🇼",
+   "timezones": [
+    "Africa/Bissau"
+   ]
+  },
+  {
+   "name": "Guyana",
+   "officialName": "Co-operative Republic of Guyana",
+   "nativeNames": {
+    "eng": "Guyana"
+   },
+   "alpha2": "GY",
+   "alpha3": "GUY",
+   "numeric": "328",
+   "capital": "Georgetown",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "GYD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+592",
+   "latlng": [
+    5,
+    -59
+   ],
+   "flag": "🇬🇾",
+   "timezones": [
+    "America/Guyana"
+   ]
+  },
+  {
+   "name": "Haiti",
+   "officialName": "Republic of Haiti",
+   "nativeNames": {
+    "fra": "Haïti",
+    "hat": "Ayiti"
+   },
+   "alpha2": "HT",
+   "alpha3": "HTI",
+   "numeric": "332",
+   "capital": "Port-au-Prince",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "HTG"
+   ],
+   "languages": {
+    "fra": "French",
+    "hat": "Haitian Creole"
+   },
+   "callingCode": "+509",
+   "latlng": [
+    19,
+    -72.41666666
+   ],
+   "flag": "🇭🇹",
+   "timezones": [
+    "America/Port-au-Prince"
+   ]
+  },
+  {
+   "name": "Heard Island and McDonald Islands",
+   "officialName": "Heard Island and McDonald Islands",
+   "nativeNames": {
+    "eng": "Heard Island and McDonald Islands"
+   },
+   "alpha2": "HM",
+   "alpha3": "HMD",
+   "numeric": "334",
+   "capital": "",
+   "region": "Antarctic",
+   "subregion": "",
+   "currencies": [],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "",
+   "latlng": [
+    -53.1,
+    72.51666666
+   ],
+   "flag": "🇭🇲",
+   "timezones": []
+  },
+  {
+   "name": "Honduras",
+   "officialName": "Republic of Honduras",
+   "nativeNames": {
+    "spa": "Honduras"
+   },
+   "alpha2": "HN",
+   "alpha3": "HND",
+   "numeric": "340",
+   "capital": "Tegucigalpa",
+   "region": "Americas",
+   "subregion": "Central America",
+   "currencies": [
+    "HNL"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+504",
+   "latlng": [
+    15,
+    -86.5
+   ],
+   "flag": "🇭🇳",
+   "timezones": [
+    "America/Tegucigalpa"
+   ]
+  },
+  {
+   "name": "Hong Kong",
+   "officialName": "Hong Kong Special Administrative Region of the People's Republic of China",
+   "nativeNames": {
+    "eng": "Hong Kong",
+    "zho": "香港"
+   },
+   "alpha2": "HK",
+   "alpha3": "HKG",
+   "numeric": "344",
+   "capital": "City of Victoria",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "currencies": [
+    "HKD"
+   ],
+   "languages": {
+    "eng": "English",
+    "zho": "Chinese"
+   },
+   "callingCode": "+852",
+   "latlng": [
+    22.267,
+    114.188
+   ],
+   "flag": "🇭🇰",
+   "timezones": [
+    "Asia/Hong_Kong"
+   ]
+  },
+  {
+   "name": "Hungary",
+   "officialName": "Hungary",
+   "nativeNames": {
+    "hun": "Magyarország"
+   },
+   "alpha2": "HU",
+   "alpha3": "HUN",
+   "numeric": "348",
+   "capital": "Budapest",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "currencies": [
+    "HUF"
+   ],
+   "languages": {
+    "hun": "Hungarian"
+   },
+   "callingCode": "+36",
+   "latlng": [
+    47,
+    20
+   ],
+   "flag": "🇭🇺",
+   "timezones": [
+    "Europe/Budapest"
+   ]
+  },
+  {
+   "name": "Iceland",
+   "officialName": "Iceland",
+   "nativeNames": {
+    "isl": "Ísland"
+   },
+   "alpha2": "IS",
+   "alpha3": "ISL",
+   "numeric": "352",
+   "capital": "Reykjavik",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "ISK"
+   ],
+   "languages": {
+    "isl": "Icelandic"
+   },
+   "callingCode": "+354",
+   "latlng": [
+    65,
+    -18
+   ],
+   "flag": "🇮🇸",
+   "timezones": [
+    "Atlantic/Reykjavik"
+   ]
+  },
+  {
+   "name": "India",
+   "officialName": "Republic of India",
+   "nativeNames": {
+    "eng": "India",
+    "hin": "भारत",
+    "tam": "இந்தியா"
+   },
+   "alpha2": "IN",
+   "alpha3": "IND",
+   "numeric": "356",
+   "capital": "New Delhi",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "currencies": [
+    "INR"
+   ],
+   "languages": {
+    "eng": "English",
+    "hin": "Hindi",
+    "tam": "Tamil"
+   },
+   "callingCode": "+91",
+   "latlng": [
+    20,
+    77
+   ],
+   "flag": "🇮🇳",
+   "timezones": [
+    "Asia/Kolkata"
+   ]
+  },
+  {
+   "name": "Indonesia",
+   "officialName": "Republic of Indonesia",
+   "nativeNames": {
+    "ind": "Indonesia"
+   },
+   "alpha2": "ID",
+   "alpha3": "IDN",
+   "numeric": "360",
+   "capital": "Jakarta",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "IDR"
+   ],
+   "languages": {
+    "ind": "Indonesian"
+   },
+   "callingCode": "+62",
+   "latlng": [
+    -5,
+    120
+   ],
+   "flag": "🇮🇩",
+   "timezones": [
+    "Asia/Jakarta",
+    "Asia/Pontianak",
+    "Asia/Makassar",
+    "Asia/Jayapura"
+   ]
+  },
+  {
+   "name": "Iran",
+   "officialName": "Islamic Republic of Iran",
+   "nativeNames": {
+    "fas": "ایران"
+   },
+   "alpha2": "IR",
+   "alpha3": "IRN",
+   "numeric": "364",
+   "capital": "Tehran",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "currencies": [
+    "IRR"
+   ],
+   "languages": {
+    "fas": "Persian (Farsi)"
+   },
+   "callingCode": "+98",
+   "latlng": [
+    32,
+    53
+   ],
+   "flag": "🇮🇷",
+   "timezones": [
+    "Asia/Tehran"
+   ]
+  },
+  {
+   "name": "Iraq",
+   "officialName": "Republic of Iraq",
+   "nativeNames": {
+    "ara": "العراق",
+    "arc": "ܩܘܼܛܢܵܐ",
+    "ckb": "کۆماری"
+   },
+   "alpha2": "IQ",
+   "alpha3": "IRQ",
+   "numeric": "368",
+   "capital": "Baghdad",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "IQD"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "arc": "Aramaic",
+    "ckb": "Sorani"
+   },
+   "callingCode": "+964",
+   "latlng": [
+    33,
+    44
+   ],
+   "flag": "🇮🇶",
+   "timezones": [
+    "Asia/Baghdad"
+   ]
+  },
+  {
+   "name": "Ireland",
+   "officialName": "Republic of Ireland",
+   "nativeNames": {
+    "eng": "Ireland",
+    "gle": "Éire"
+   },
+   "alpha2": "IE",
+   "alpha3": "IRL",
+   "numeric": "372",
+   "capital": "Dublin",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "eng": "English",
+    "gle": "Irish"
+   },
+   "callingCode": "+353",
+   "latlng": [
+    53,
+    -8
+   ],
+   "flag": "🇮🇪",
+   "timezones": [
+    "Europe/Dublin"
+   ]
+  },
+  {
+   "name": "Isle of Man",
+   "officialName": "Isle of Man",
+   "nativeNames": {
+    "eng": "Isle of Man",
+    "glv": "Mannin"
+   },
+   "alpha2": "IM",
+   "alpha3": "IMN",
+   "numeric": "833",
+   "capital": "Douglas",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "GBP",
+    "IMP"
+   ],
+   "languages": {
+    "eng": "English",
+    "glv": "Manx"
+   },
+   "callingCode": "+44",
+   "latlng": [
+    54.25,
+    -4.5
+   ],
+   "flag": "🇮🇲",
+   "timezones": [
+    "Europe/Isle_of_Man"
+   ]
+  },
+  {
+   "name": "Israel",
+   "officialName": "State of Israel",
+   "nativeNames": {
+    "ara": "إسرائيل",
+    "heb": "ישראל"
+   },
+   "alpha2": "IL",
+   "alpha3": "ISR",
+   "numeric": "376",
+   "capital": "Jerusalem",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "ILS"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "heb": "Hebrew"
+   },
+   "callingCode": "+972",
+   "latlng": [
+    31.47,
+    35.13
+   ],
+   "flag": "🇮🇱",
+   "timezones": [
+    "Asia/Jerusalem"
+   ]
+  },
+  {
+   "name": "Italy",
+   "officialName": "Italian Republic",
+   "nativeNames": {
+    "ita": "Italia"
+   },
+   "alpha2": "IT",
+   "alpha3": "ITA",
+   "numeric": "380",
+   "capital": "Rome",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "ita": "Italian"
+   },
+   "callingCode": "+39",
+   "latlng": [
+    42.83333333,
+    12.83333333
+   ],
+   "flag": "🇮🇹",
+   "timezones": [
+    "Europe/Rome"
+   ]
+  },
+  {
+   "name": "Ivory Coast",
+   "officialName": "Republic of Côte d'Ivoire",
+   "nativeNames": {
+    "fra": "Côte d'Ivoire"
+   },
+   "alpha2": "CI",
+   "alpha3": "CIV",
+   "numeric": "384",
+   "capital": "Yamoussoukro",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "XOF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+225",
+   "latlng": [
+    8,
+    -5
+   ],
+   "flag": "🇨🇮",
+   "timezones": [
+    "Africa/Abidjan"
+   ]
+  },
+  {
+   "name": "Jamaica",
+   "officialName": "Jamaica",
+   "nativeNames": {
+    "eng": "Jamaica",
+    "jam": "Jamaica"
+   },
+   "alpha2": "JM",
+   "alpha3": "JAM",
+   "numeric": "388",
+   "capital": "Kingston",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "JMD"
+   ],
+   "languages": {
+    "eng": "English",
+    "jam": "Jamaican Patois"
+   },
+   "callingCode": "+1876",
+   "latlng": [
+    18.25,
+    -77.5
+   ],
+   "flag": "🇯🇲",
+   "timezones": [
+    "America/Jamaica"
+   ]
+  },
+  {
+   "name": "Japan",
+   "officialName": "Japan",
+   "nativeNames": {
+    "jpn": "日本"
+   },
+   "alpha2": "JP",
+   "alpha3": "JPN",
+   "numeric": "392",
+   "capital": "Tokyo",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "currencies": [
+    "JPY"
+   ],
+   "languages": {
+    "jpn": "Japanese"
+   },
+   "callingCode": "+81",
+   "latlng": [
+    36,
+    138
+   ],
+   "flag": "🇯🇵",
+   "timezones": [
+    "Asia/Tokyo"
+   ]
+  },
+  {
+   "name": "Jersey",
+   "officialName": "Bailiwick of Jersey",
+   "nativeNames": {
+    "eng": "Jersey",
+    "fra": "Jersey",
+    "nrf": "Jèrri"
+   },
+   "alpha2": "JE",
+   "alpha3": "JEY",
+   "numeric": "832",
+   "capital": "Saint Helier",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "GBP",
+    "JEP"
+   ],
+   "languages": {
+    "eng": "English",
+    "fra": "French",
+    "nrf": "Jèrriais"
+   },
+   "callingCode": "+44",
+   "latlng": [
+    49.25,
+    -2.16666666
+   ],
+   "flag": "🇯🇪",
+   "timezones": [
+    "Europe/Jersey"
+   ]
+  },
+  {
+   "name": "Jordan",
+   "officialName": "Hashemite Kingdom of Jordan",
+   "nativeNames": {
+    "ara": "الأردن"
+   },
+   "alpha2": "JO",
+   "alpha3": "JOR",
+   "numeric": "400",
+   "capital": "Amman",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "JOD"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+962",
+   "latlng": [
+    31,
+    36
+   ],
+   "flag": "🇯🇴",
+   "timezones": [
+    "Asia/Amman"
+   ]
+  },
+  {
+   "name": "Kazakhstan",
+   "officialName": "Republic of Kazakhstan",
+   "nativeNames": {
+    "kaz": "Қазақстан",
+    "rus": "Казахстан"
+   },
+   "alpha2": "KZ",
+   "alpha3": "KAZ",
+   "numeric": "398",
+   "capital": "Astana",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "currencies": [
+    "KZT"
+   ],
+   "languages": {
+    "kaz": "Kazakh",
+    "rus": "Russian"
+   },
+   "callingCode": "+76,7",
+   "latlng": [
+    48,
+    68
+   ],
+   "flag": "🇰🇿",
+   "timezones": [
+    "Asia/Almaty",
+    "Asia/Qyzylorda",
+    "Asia/Qostanay",
+    "Asia/Aqtobe",
+    "Asia/Aqtau",
+    "Asia/Atyrau",
+    "Asia/Oral"
+   ]
+  },
+  {
+   "name": "Kenya",
+   "officialName": "Republic of Kenya",
+   "nativeNames": {
+    "eng": "Kenya",
+    "swa": "Kenya"
+   },
+   "alpha2": "KE",
+   "alpha3": "KEN",
+   "numeric": "404",
+   "capital": "Nairobi",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "KES"
+   ],
+   "languages": {
+    "eng": "English",
+    "swa": "Swahili"
+   },
+   "callingCode": "+254",
+   "latlng": [
+    1,
+    38
+   ],
+   "flag": "🇰🇪",
+   "timezones": [
+    "Africa/Nairobi"
+   ]
+  },
+  {
+   "name": "Kiribati",
+   "officialName": "Independent and Sovereign Republic of Kiribati",
+   "nativeNames": {
+    "eng": "Kiribati",
+    "gil": "Kiribati"
+   },
+   "alpha2": "KI",
+   "alpha3": "KIR",
+   "numeric": "296",
+   "capital": "South Tarawa",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "currencies": [
+    "AUD",
+    "KID"
+   ],
+   "languages": {
+    "eng": "English",
+    "gil": "Gilbertese"
+   },
+   "callingCode": "+686",
+   "latlng": [
+    1.41666666,
+    173
+   ],
+   "flag": "🇰🇮",
+   "timezones": [
+    "Pacific/Tarawa",
+    "Pacific/Kanton",
+    "Pacific/Kiritimati"
+   ]
+  },
+  {
+   "name": "Kosovo",
+   "officialName": "Republic of Kosovo",
+   "nativeNames": {
+    "sqi": "Kosova",
+    "srp": "Косово"
+   },
+   "alpha2": "XK",
+   "alpha3": "UNK",
+   "numeric": "",
+   "capital": "Pristina",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "sqi": "Albanian",
+    "srp": "Serbian"
+   },
+   "callingCode": "+383",
+   "latlng": [
+    42.666667,
+    21.166667
+   ],
+   "flag": "🇽🇰",
+   "timezones": []
+  },
+  {
+   "name": "Kuwait",
+   "officialName": "State of Kuwait",
+   "nativeNames": {
+    "ara": "الكويت"
+   },
+   "alpha2": "KW",
+   "alpha3": "KWT",
+   "numeric": "414",
+   "capital": "Kuwait City",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "KWD"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+965",
+   "latlng": [
+    29.5,
+    45.75
+   ],
+   "flag": "🇰🇼",
+   "timezones": [
+    "Asia/Kuwait"
+   ]
+  },
+  {
+   "name": "Kyrgyzstan",
+   "officialName": "Kyrgyz Republic",
+   "nativeNames": {
+    "kir": "Кыргызстан",
+    "rus": "Киргизия"
+   },
+   "alpha2": "KG",
+   "alpha3": "KGZ",
+   "numeric": "417",
+   "capital": "Bishkek",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "currencies": [
+    "KGS"
+   ],
+   "languages": {
+    "kir": "Kyrgyz",
+    "rus": "Russian"
+   },
+   "callingCode": "+996",
+   "latlng": [
+    41,
+    75
+   ],
+   "flag": "🇰🇬",
+   "timezones": [
+    "Asia/Bishkek"
+   ]
+  },
+  {
+   "name": "Laos",
+   "officialName": "Lao People's Democratic Republic",
+   "nativeNames": {
+    "lao": "ສປປລາວ"
+   },
+   "alpha2": "LA",
+   "alpha3": "LAO",
+   "numeric": "418",
+   "capital": "Vientiane",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "LAK"
+   ],
+   "languages": {
+    "lao": "Lao"
+   },
+   "callingCode": "+856",
+   "latlng": [
+    18,
+    105
+   ],
+   "flag": "🇱🇦",
+   "timezones": [
+    "Asia/Vientiane"
+   ]
+  },
+  {
+   "name": "Latvia",
+   "officialName": "Republic of Latvia",
+   "nativeNames": {
+    "lav": "Latvija"
+   },
+   "alpha2": "LV",
+   "alpha3": "LVA",
+   "numeric": "428",
+   "capital": "Riga",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "lav": "Latvian"
+   },
+   "callingCode": "+371",
+   "latlng": [
+    57,
+    25
+   ],
+   "flag": "🇱🇻",
+   "timezones": [
+    "Europe/Riga"
+   ]
+  },
+  {
+   "name": "Lebanon",
+   "officialName": "Lebanese Republic",
+   "nativeNames": {
+    "ara": "لبنان",
+    "fra": "Liban"
+   },
+   "alpha2": "LB",
+   "alpha3": "LBN",
+   "numeric": "422",
+   "capital": "Beirut",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "LBP"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "fra": "French"
+   },
+   "callingCode": "+961",
+   "latlng": [
+    33.83333333,
+    35.83333333
+   ],
+   "flag": "🇱🇧",
+   "timezones": [
+    "Asia/Beirut"
+   ]
+  },
+  {
+   "name": "Lesotho",
+   "officialName": "Kingdom of Lesotho",
+   "nativeNames": {
+    "eng": "Lesotho",
+    "sot": "Lesotho"
+   },
+   "alpha2": "LS",
+   "alpha3": "LSO",
+   "numeric": "426",
+   "capital": "Maseru",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "currencies": [
+    "LSL",
+    "ZAR"
+   ],
+   "languages": {
+    "eng": "English",
+    "sot": "Sotho"
+   },
+   "callingCode": "+266",
+   "latlng": [
+    -29.5,
+    28.5
+   ],
+   "flag": "🇱🇸",
+   "timezones": [
+    "Africa/Maseru"
+   ]
+  },
+  {
+   "name": "Liberia",
+   "officialName": "Republic of Liberia",
+   "nativeNames": {
+    "eng": "Liberia"
+   },
+   "alpha2": "LR",
+   "alpha3": "LBR",
+   "numeric": "430",
+   "capital": "Monrovia",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "LRD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+231",
+   "latlng": [
+    6.5,
+    -9.5
+   ],
+   "flag": "🇱🇷",
+   "timezones": [
+    "Africa/Monrovia"
+   ]
+  },
+  {
+   "name": "Libya",
+   "officialName": "State of Libya",
+   "nativeNames": {
+    "ara": "ليبيا"
+   },
+   "alpha2": "LY",
+   "alpha3": "LBY",
+   "numeric": "434",
+   "capital": "Tripoli",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "currencies": [
+    "LYD"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+218",
+   "latlng": [
+    25,
+    17
+   ],
+   "flag": "🇱🇾",
+   "timezones": [
+    "Africa/Tripoli"
+   ]
+  },
+  {
+   "name": "Liechtenstein",
+   "officialName": "Principality of Liechtenstein",
+   "nativeNames": {
+    "deu": "Liechtenstein"
+   },
+   "alpha2": "LI",
+   "alpha3": "LIE",
+   "numeric": "438",
+   "capital": "Vaduz",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "currencies": [
+    "CHF"
+   ],
+   "languages": {
+    "deu": "German"
+   },
+   "callingCode": "+423",
+   "latlng": [
+    47.26666666,
+    9.53333333
+   ],
+   "flag": "🇱🇮",
+   "timezones": [
+    "Europe/Vaduz"
+   ]
+  },
+  {
+   "name": "Lithuania",
+   "officialName": "Republic of Lithuania",
+   "nativeNames": {
+    "lit": "Lietuva"
+   },
+   "alpha2": "LT",
+   "alpha3": "LTU",
+   "numeric": "440",
+   "capital": "Vilnius",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "lit": "Lithuanian"
+   },
+   "callingCode": "+370",
+   "latlng": [
+    56,
+    24
+   ],
+   "flag": "🇱🇹",
+   "timezones": [
+    "Europe/Vilnius"
+   ]
+  },
+  {
+   "name": "Luxembourg",
+   "officialName": "Grand Duchy of Luxembourg",
+   "nativeNames": {
+    "deu": "Luxemburg",
+    "fra": "Luxembourg",
+    "ltz": "Lëtzebuerg"
+   },
+   "alpha2": "LU",
+   "alpha3": "LUX",
+   "numeric": "442",
+   "capital": "Luxembourg",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "deu": "German",
+    "fra": "French",
+    "ltz": "Luxembourgish"
+   },
+   "callingCode": "+352",
+   "latlng": [
+    49.75,
+    6.16666666
+   ],
+   "flag": "🇱🇺",
+   "timezones": [
+    "Europe/Luxembourg"
+   ]
+  },
+  {
+   "name": "Macau",
+   "officialName": "Macao Special Administrative Region of the People's Republic of China",
+   "nativeNames": {
+    "por": "Macau",
+    "zho": "澳门"
+   },
+   "alpha2": "MO",
+   "alpha3": "MAC",
+   "numeric": "446",
+   "capital": "",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "currencies": [
+    "MOP"
+   ],
+   "languages": {
+    "por": "Portuguese",
+    "zho": "Chinese"
+   },
+   "callingCode": "+853",
+   "latlng": [
+    22.16666666,
+    113.55
+   ],
+   "flag": "🇲🇴",
+   "timezones": [
+    "Asia/Macau"
+   ]
+  },
+  {
+   "name": "Madagascar",
+   "officialName": "Republic of Madagascar",
+   "nativeNames": {
+    "fra": "Madagascar",
+    "mlg": "Madagasikara"
+   },
+   "alpha2": "MG",
+   "alpha3": "MDG",
+   "numeric": "450",
+   "capital": "Antananarivo",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "MGA"
+   ],
+   "languages": {
+    "fra": "French",
+    "mlg": "Malagasy"
+   },
+   "callingCode": "+261",
+   "latlng": [
+    -20,
+    47
+   ],
+   "flag": "🇲🇬",
+   "timezones": [
+    "Indian/Antananarivo"
+   ]
+  },
+  {
+   "name": "Malawi",
+   "officialName": "Republic of Malawi",
+   "nativeNames": {
+    "eng": "Malawi",
+    "nya": "Malaŵi"
+   },
+   "alpha2": "MW",
+   "alpha3": "MWI",
+   "numeric": "454",
+   "capital": "Lilongwe",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "MWK"
+   ],
+   "languages": {
+    "eng": "English",
+    "nya": "Chewa"
+   },
+   "callingCode": "+265",
+   "latlng": [
+    -13.5,
+    34
+   ],
+   "flag": "🇲🇼",
+   "timezones": [
+    "Africa/Blantyre"
+   ]
+  },
+  {
+   "name": "Malaysia",
+   "officialName": "Malaysia",
+   "nativeNames": {
+    "eng": "Malaysia",
+    "msa": "مليسيا"
+   },
+   "alpha2": "MY",
+   "alpha3": "MYS",
+   "numeric": "458",
+   "capital": "Kuala Lumpur",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "MYR"
+   ],
+   "languages": {
+    "eng": "English",
+    "msa": "Malay"
+   },
+   "callingCode": "+60",
+   "latlng": [
+    2.5,
+    112.5
+   ],
+   "flag": "🇲🇾",
+   "timezones": [
+    "Asia/Kuala_Lumpur",
+    "Asia/Kuching"
+   ]
+  },
+  {
+   "name": "Maldives",
+   "officialName": "Republic of the Maldives",
+   "nativeNames": {
+    "div": "ދިވެހިރާއްޖޭގެ"
+   },
+   "alpha2": "MV",
+   "alpha3": "MDV",
+   "numeric": "462",
+   "capital": "Malé",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "currencies": [
+    "MVR"
+   ],
+   "languages": {
+    "div": "Maldivian"
+   },
+   "callingCode": "+960",
+   "latlng": [
+    3.25,
+    73
+   ],
+   "flag": "🇲🇻",
+   "timezones": [
+    "Indian/Maldives"
+   ]
+  },
+  {
+   "name": "Mali",
+   "officialName": "Republic of Mali",
+   "nativeNames": {
+    "fra": "Mali"
+   },
+   "alpha2": "ML",
+   "alpha3": "MLI",
+   "numeric": "466",
+   "capital": "Bamako",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "XOF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+223",
+   "latlng": [
+    17,
+    -4
+   ],
+   "flag": "🇲🇱",
+   "timezones": [
+    "Africa/Bamako"
+   ]
+  },
+  {
+   "name": "Malta",
+   "officialName": "Republic of Malta",
+   "nativeNames": {
+    "eng": "Malta",
+    "mlt": "Malta"
+   },
+   "alpha2": "MT",
+   "alpha3": "MLT",
+   "numeric": "470",
+   "capital": "Valletta",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "eng": "English",
+    "mlt": "Maltese"
+   },
+   "callingCode": "+356",
+   "latlng": [
+    35.83333333,
+    14.58333333
+   ],
+   "flag": "🇲🇹",
+   "timezones": [
+    "Europe/Malta"
+   ]
+  },
+  {
+   "name": "Marshall Islands",
+   "officialName": "Republic of the Marshall Islands",
+   "nativeNames": {
+    "eng": "Marshall Islands",
+    "mah": "M̧ajeļ"
+   },
+   "alpha2": "MH",
+   "alpha3": "MHL",
+   "numeric": "584",
+   "capital": "Majuro",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English",
+    "mah": "Marshallese"
+   },
+   "callingCode": "+692",
+   "latlng": [
+    9,
+    168
+   ],
+   "flag": "🇲🇭",
+   "timezones": [
+    "Pacific/Majuro",
+    "Pacific/Kwajalein"
+   ]
+  },
+  {
+   "name": "Martinique",
+   "officialName": "Martinique",
+   "nativeNames": {
+    "fra": "Martinique"
+   },
+   "alpha2": "MQ",
+   "alpha3": "MTQ",
+   "numeric": "474",
+   "capital": "Fort-de-France",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+596",
+   "latlng": [
+    14.666667,
+    -61
+   ],
+   "flag": "🇲🇶",
+   "timezones": [
+    "America/Martinique"
+   ]
+  },
+  {
+   "name": "Mauritania",
+   "officialName": "Islamic Republic of Mauritania",
+   "nativeNames": {
+    "ara": "موريتانيا"
+   },
+   "alpha2": "MR",
+   "alpha3": "MRT",
+   "numeric": "478",
+   "capital": "Nouakchott",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "MRU"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+222",
+   "latlng": [
+    20,
+    -12
+   ],
+   "flag": "🇲🇷",
+   "timezones": [
+    "Africa/Nouakchott"
+   ]
+  },
+  {
+   "name": "Mauritius",
+   "officialName": "Republic of Mauritius",
+   "nativeNames": {
+    "eng": "Mauritius",
+    "fra": "Maurice",
+    "mfe": "Moris"
+   },
+   "alpha2": "MU",
+   "alpha3": "MUS",
+   "numeric": "480",
+   "capital": "Port Louis",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "MUR"
+   ],
+   "languages": {
+    "eng": "English",
+    "fra": "French",
+    "mfe": "Mauritian Creole"
+   },
+   "callingCode": "+230",
+   "latlng": [
+    -20.28333333,
+    57.55
+   ],
+   "flag": "🇲🇺",
+   "timezones": [
+    "Indian/Mauritius"
+   ]
+  },
+  {
+   "name": "Mayotte",
+   "officialName": "Department of Mayotte",
+   "nativeNames": {
+    "fra": "Mayotte"
+   },
+   "alpha2": "YT",
+   "alpha3": "MYT",
+   "numeric": "175",
+   "capital": "Mamoudzou",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+262",
+   "latlng": [
+    -12.83333333,
+    45.16666666
+   ],
+   "flag": "🇾🇹",
+   "timezones": [
+    "Indian/Mayotte"
+   ]
+  },
+  {
+   "name": "Mexico",
+   "officialName": "United Mexican States",
+   "nativeNames": {
+    "spa": "México"
+   },
+   "alpha2": "MX",
+   "alpha3": "MEX",
+   "numeric": "484",
+   "capital": "Mexico City",
+   "region": "Americas",
+   "subregion": "North America",
+   "currencies": [
+    "MXN"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+52",
+   "latlng": [
+    23,
+    -102
+   ],
+   "flag": "🇲🇽",
+   "timezones": [
+    "America/Mexico_City",
+    "America/Cancun",
+    "America/Merida",
+    "America/Monterrey",
+    "America/Matamoros",
+    "America/Chihuahua",
+    "America/Ciudad_Juarez",
+    "America/Ojinaga",
+    "America/Mazatlan",
+    "America/Bahia_Banderas",
+    "America/Hermosillo",
+    "America/Tijuana"
+   ]
+  },
+  {
+   "name": "Micronesia",
+   "officialName": "Federated States of Micronesia",
+   "nativeNames": {
+    "eng": "Micronesia"
+   },
+   "alpha2": "FM",
+   "alpha3": "FSM",
+   "numeric": "583",
+   "capital": "Palikir",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "currencies": [],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+691",
+   "latlng": [
+    6.91666666,
+    158.25
+   ],
+   "flag": "🇫🇲",
+   "timezones": [
+    "Pacific/Chuuk",
+    "Pacific/Pohnpei",
+    "Pacific/Kosrae"
+   ]
+  },
+  {
+   "name": "Moldova",
+   "officialName": "Republic of Moldova",
+   "nativeNames": {
+    "ron": "Moldova"
+   },
+   "alpha2": "MD",
+   "alpha3": "MDA",
+   "numeric": "498",
+   "capital": "Chișinău",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "currencies": [
+    "MDL"
+   ],
+   "languages": {
+    "ron": "Moldavian"
+   },
+   "callingCode": "+373",
+   "latlng": [
+    47,
+    29
+   ],
+   "flag": "🇲🇩",
+   "timezones": [
+    "Europe/Chisinau"
+   ]
+  },
+  {
+   "name": "Monaco",
+   "officialName": "Principality of Monaco",
+   "nativeNames": {
+    "fra": "Monaco"
+   },
+   "alpha2": "MC",
+   "alpha3": "MCO",
+   "numeric": "492",
+   "capital": "Monaco",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+377",
+   "latlng": [
+    43.73333333,
+    7.4
+   ],
+   "flag": "🇲🇨",
+   "timezones": [
+    "Europe/Monaco"
+   ]
+  },
+  {
+   "name": "Mongolia",
+   "officialName": "Mongolia",
+   "nativeNames": {
+    "mon": "Монгол улс"
+   },
+   "alpha2": "MN",
+   "alpha3": "MNG",
+   "numeric": "496",
+   "capital": "Ulan Bator",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "currencies": [
+    "MNT"
+   ],
+   "languages": {
+    "mon": "Mongolian"
+   },
+   "callingCode": "+976",
+   "latlng": [
+    46,
+    105
+   ],
+   "flag": "🇲🇳",
+   "timezones": [
+    "Asia/Ulaanbaatar",
+    "Asia/Hovd"
+   ]
+  },
+  {
+   "name": "Montenegro",
+   "officialName": "Montenegro",
+   "nativeNames": {
+    "cnr": "Црна Гора"
+   },
+   "alpha2": "ME",
+   "alpha3": "MNE",
+   "numeric": "499",
+   "capital": "Podgorica",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "cnr": "Montenegrin"
+   },
+   "callingCode": "+382",
+   "latlng": [
+    42.5,
+    19.3
+   ],
+   "flag": "🇲🇪",
+   "timezones": [
+    "Europe/Podgorica"
+   ]
+  },
+  {
+   "name": "Montserrat",
+   "officialName": "Montserrat",
+   "nativeNames": {
+    "eng": "Montserrat"
+   },
+   "alpha2": "MS",
+   "alpha3": "MSR",
+   "numeric": "500",
+   "capital": "Plymouth",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1664",
+   "latlng": [
+    16.75,
+    -62.2
+   ],
+   "flag": "🇲🇸",
+   "timezones": [
+    "America/Montserrat"
+   ]
+  },
+  {
+   "name": "Morocco",
+   "officialName": "Kingdom of Morocco",
+   "nativeNames": {
+    "ara": "المغرب",
+    "ber": "ⵍⵎⴰⵖⵔⵉⴱ"
+   },
+   "alpha2": "MA",
+   "alpha3": "MAR",
+   "numeric": "504",
+   "capital": "Rabat",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "currencies": [
+    "MAD"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "ber": "Berber"
+   },
+   "callingCode": "+212",
+   "latlng": [
+    32,
+    -5
+   ],
+   "flag": "🇲🇦",
+   "timezones": [
+    "Africa/Casablanca"
+   ]
+  },
+  {
+   "name": "Mozambique",
+   "officialName": "Republic of Mozambique",
+   "nativeNames": {
+    "por": "Moçambique"
+   },
+   "alpha2": "MZ",
+   "alpha3": "MOZ",
+   "numeric": "508",
+   "capital": "Maputo",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "MZN"
+   ],
+   "languages": {
+    "por": "Portuguese"
+   },
+   "callingCode": "+258",
+   "latlng": [
+    -18.25,
+    35
+   ],
+   "flag": "🇲🇿",
+   "timezones": [
+    "Africa/Maputo"
+   ]
+  },
+  {
+   "name": "Myanmar",
+   "officialName": "Republic of the Union of Myanmar",
+   "nativeNames": {
+    "mya": "မြန်မာ"
+   },
+   "alpha2": "MM",
+   "alpha3": "MMR",
+   "numeric": "104",
+   "capital": "Naypyidaw",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "MMK"
+   ],
+   "languages": {
+    "mya": "Burmese"
+   },
+   "callingCode": "+95",
+   "latlng": [
+    22,
+    98
+   ],
+   "flag": "🇲🇲",
+   "timezones": [
+    "Asia/Yangon"
+   ]
+  },
+  {
+   "name": "Namibia",
+   "officialName": "Republic of Namibia",
+   "nativeNames": {
+    "afr": "Namibië",
+    "deu": "Namibia",
+    "eng": "Namibia",
+    "her": "Namibia",
+    "hgm": "Namibia",
+    "kwn": "Namibia",
+    "loz": "Namibia",
+    "ndo": "Namibia",
+    "tsn": "Namibia"
+   },
+   "alpha2": "NA",
+   "alpha3": "NAM",
+   "numeric": "516",
+   "capital": "Windhoek",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "currencies": [
+    "NAD",
+    "ZAR"
+   ],
+   "languages": {
+    "afr": "Afrikaans",
+    "deu": "German",
+    "eng": "English",
+    "her": "Herero",
+    "hgm": "Khoekhoe",
+    "kwn": "Kwangali",
+    "loz": "Lozi",
+    "ndo": "Ndonga",
+    "tsn": "Tswana"
+   },
+   "callingCode": "+264",
+   "latlng": [
+    -22,
+    17
+   ],
+   "flag": "🇳🇦",
+   "timezones": [
+    "Africa/Windhoek"
+   ]
+  },
+  {
+   "name": "Nauru",
+   "officialName": "Republic of Nauru",
+   "nativeNames": {
+    "eng": "Nauru",
+    "nau": "Nauru"
+   },
+   "alpha2": "NR",
+   "alpha3": "NRU",
+   "numeric": "520",
+   "capital": "Yaren",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "currencies": [
+    "AUD"
+   ],
+   "languages": {
+    "eng": "English",
+    "nau": "Nauru"
+   },
+   "callingCode": "+674",
+   "latlng": [
+    -0.53333333,
+    166.91666666
+   ],
+   "flag": "🇳🇷",
+   "timezones": [
+    "Pacific/Nauru"
+   ]
+  },
+  {
+   "name": "Nepal",
+   "officialName": "Federal Democratic Republic of Nepal",
+   "nativeNames": {
+    "nep": "नेपाल"
+   },
+   "alpha2": "NP",
+   "alpha3": "NPL",
+   "numeric": "524",
+   "capital": "Kathmandu",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "currencies": [
+    "NPR"
+   ],
+   "languages": {
+    "nep": "Nepali"
+   },
+   "callingCode": "+977",
+   "latlng": [
+    28,
+    84
+   ],
+   "flag": "🇳🇵",
+   "timezones": [
+    "Asia/Kathmandu"
+   ]
+  },
+  {
+   "name": "Netherlands",
+   "officialName": "Kingdom of the Netherlands",
+   "nativeNames": {
+    "nld": "Nederland"
+   },
+   "alpha2": "NL",
+   "alpha3": "NLD",
+   "numeric": "528",
+   "capital": "Amsterdam",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "nld": "Dutch"
+   },
+   "callingCode": "+31",
+   "latlng": [
+    52.5,
+    5.75
+   ],
+   "flag": "🇳🇱",
+   "timezones": [
+    "Europe/Amsterdam"
+   ]
+  },
+  {
+   "name": "New Caledonia",
+   "officialName": "New Caledonia",
+   "nativeNames": {
+    "fra": "Nouvelle-Calédonie"
+   },
+   "alpha2": "NC",
+   "alpha3": "NCL",
+   "numeric": "540",
+   "capital": "Nouméa",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "currencies": [
+    "XPF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+687",
+   "latlng": [
+    -21.5,
+    165.5
+   ],
+   "flag": "🇳🇨",
+   "timezones": [
+    "Pacific/Noumea"
+   ]
+  },
+  {
+   "name": "New Zealand",
+   "officialName": "New Zealand",
+   "nativeNames": {
+    "eng": "New Zealand",
+    "mri": "Aotearoa",
+    "nzs": "New Zealand"
+   },
+   "alpha2": "NZ",
+   "alpha3": "NZL",
+   "numeric": "554",
+   "capital": "Wellington",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "languages": {
+    "eng": "English",
+    "mri": "Māori",
+    "nzs": "New Zealand Sign Language"
+   },
+   "callingCode": "+64",
+   "latlng": [
+    -41,
+    174
+   ],
+   "flag": "🇳🇿",
+   "timezones": [
+    "Pacific/Auckland",
+    "Pacific/Chatham"
+   ]
+  },
+  {
+   "name": "Nicaragua",
+   "officialName": "Republic of Nicaragua",
+   "nativeNames": {
+    "spa": "Nicaragua"
+   },
+   "alpha2": "NI",
+   "alpha3": "NIC",
+   "numeric": "558",
+   "capital": "Managua",
+   "region": "Americas",
+   "subregion": "Central America",
+   "currencies": [
+    "NIO"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+505",
+   "latlng": [
+    13,
+    -85
+   ],
+   "flag": "🇳🇮",
+   "timezones": [
+    "America/Managua"
+   ]
+  },
+  {
+   "name": "Niger",
+   "officialName": "Republic of Niger",
+   "nativeNames": {
+    "fra": "Niger"
+   },
+   "alpha2": "NE",
+   "alpha3": "NER",
+   "numeric": "562",
+   "capital": "Niamey",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "XOF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+227",
+   "latlng": [
+    16,
+    8
+   ],
+   "flag": "🇳🇪",
+   "timezones": [
+    "Africa/Niamey"
+   ]
+  },
+  {
+   "name": "Nigeria",
+   "officialName": "Federal Republic of Nigeria",
+   "nativeNames": {
+    "eng": "Nigeria"
+   },
+   "alpha2": "NG",
+   "alpha3": "NGA",
+   "numeric": "566",
+   "capital": "Abuja",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "NGN"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+234",
+   "latlng": [
+    10,
+    8
+   ],
+   "flag": "🇳🇬",
+   "timezones": [
+    "Africa/Lagos"
+   ]
+  },
+  {
+   "name": "Niue",
+   "officialName": "Niue",
+   "nativeNames": {
+    "eng": "Niue",
+    "niu": "Niuē"
+   },
+   "alpha2": "NU",
+   "alpha3": "NIU",
+   "numeric": "570",
+   "capital": "Alofi",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "NZD"
+   ],
+   "languages": {
+    "eng": "English",
+    "niu": "Niuean"
+   },
+   "callingCode": "+683",
+   "latlng": [
+    -19.03333333,
+    -169.86666666
+   ],
+   "flag": "🇳🇺",
+   "timezones": [
+    "Pacific/Niue"
+   ]
+  },
+  {
+   "name": "Norfolk Island",
+   "officialName": "Territory of Norfolk Island",
+   "nativeNames": {
+    "eng": "Norfolk Island",
+    "pih": "Norf'k Ailen"
+   },
+   "alpha2": "NF",
+   "alpha3": "NFK",
+   "numeric": "574",
+   "capital": "Kingston",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "currencies": [
+    "AUD"
+   ],
+   "languages": {
+    "eng": "English",
+    "pih": "Norfuk"
+   },
+   "callingCode": "+672",
+   "latlng": [
+    -29.03333333,
+    167.95
+   ],
+   "flag": "🇳🇫",
+   "timezones": [
+    "Pacific/Norfolk"
+   ]
+  },
+  {
+   "name": "North Korea",
+   "officialName": "Democratic People's Republic of Korea",
+   "nativeNames": {
+    "kor": "조선"
+   },
+   "alpha2": "KP",
+   "alpha3": "PRK",
+   "numeric": "408",
+   "capital": "Pyongyang",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "currencies": [
+    "KPW"
+   ],
+   "languages": {
+    "kor": "Korean"
+   },
+   "callingCode": "+850",
+   "latlng": [
+    40,
+    127
+   ],
+   "flag": "🇰🇵",
+   "timezones": [
+    "Asia/Pyongyang"
+   ]
+  },
+  {
+   "name": "North Macedonia",
+   "officialName": "Republic of North Macedonia",
+   "nativeNames": {
+    "mkd": "Македонија"
+   },
+   "alpha2": "MK",
+   "alpha3": "MKD",
+   "numeric": "807",
+   "capital": "Skopje",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "currencies": [
+    "MKD"
+   ],
+   "languages": {
+    "mkd": "Macedonian"
+   },
+   "callingCode": "+389",
+   "latlng": [
+    41.83333333,
+    22
+   ],
+   "flag": "🇲🇰",
+   "timezones": [
+    "Europe/Skopje"
+   ]
+  },
+  {
+   "name": "Northern Mariana Islands",
+   "officialName": "Commonwealth of the Northern Mariana Islands",
+   "nativeNames": {
+    "cal": "Northern Mariana Islands",
+    "cha": "Na Islas Mariånas",
+    "eng": "Northern Mariana Islands"
+   },
+   "alpha2": "MP",
+   "alpha3": "MNP",
+   "numeric": "580",
+   "capital": "Saipan",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "cal": "Carolinian",
+    "cha": "Chamorro",
+    "eng": "English"
+   },
+   "callingCode": "+1670",
+   "latlng": [
+    15.2,
+    145.75
+   ],
+   "flag": "🇲🇵",
+   "timezones": [
+    "Pacific/Saipan"
+   ]
+  },
+  {
+   "name": "Norway",
+   "officialName": "Kingdom of Norway",
+   "nativeNames": {
+    "nno": "Noreg",
+    "nob": "Norge",
+    "smi": "Norgga"
+   },
+   "alpha2": "NO",
+   "alpha3": "NOR",
+   "numeric": "578",
+   "capital": "Oslo",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "NOK"
+   ],
+   "languages": {
+    "nno": "Norwegian Nynorsk",
+    "nob": "Norwegian Bokmål",
+    "smi": "Sami"
+   },
+   "callingCode": "+47",
+   "latlng": [
+    62,
+    10
+   ],
+   "flag": "🇳🇴",
+   "timezones": [
+    "Europe/Oslo"
+   ]
+  },
+  {
+   "name": "Oman",
+   "officialName": "Sultanate of Oman",
+   "nativeNames": {
+    "ara": "عمان"
+   },
+   "alpha2": "OM",
+   "alpha3": "OMN",
+   "numeric": "512",
+   "capital": "Muscat",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "OMR"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+968",
+   "latlng": [
+    21,
+    57
+   ],
+   "flag": "🇴🇲",
+   "timezones": [
+    "Asia/Muscat"
+   ]
+  },
+  {
+   "name": "Pakistan",
+   "officialName": "Islamic Republic of Pakistan",
+   "nativeNames": {
+    "eng": "Pakistan",
+    "urd": "پاكستان"
+   },
+   "alpha2": "PK",
+   "alpha3": "PAK",
+   "numeric": "586",
+   "capital": "Islamabad",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "currencies": [
+    "PKR"
+   ],
+   "languages": {
+    "eng": "English",
+    "urd": "Urdu"
+   },
+   "callingCode": "+92",
+   "latlng": [
+    30,
+    70
+   ],
+   "flag": "🇵🇰",
+   "timezones": [
+    "Asia/Karachi"
+   ]
+  },
+  {
+   "name": "Palau",
+   "officialName": "Republic of Palau",
+   "nativeNames": {
+    "eng": "Palau",
+    "pau": "Belau"
+   },
+   "alpha2": "PW",
+   "alpha3": "PLW",
+   "numeric": "585",
+   "capital": "Ngerulmud",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English",
+    "pau": "Palauan"
+   },
+   "callingCode": "+680",
+   "latlng": [
+    7.5,
+    134.5
+   ],
+   "flag": "🇵🇼",
+   "timezones": [
+    "Pacific/Palau"
+   ]
+  },
+  {
+   "name": "Palestine",
+   "officialName": "State of Palestine",
+   "nativeNames": {
+    "ara": "فلسطين"
+   },
+   "alpha2": "PS",
+   "alpha3": "PSE",
+   "numeric": "275",
+   "capital": "Ramallah",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "EGP",
+    "ILS",
+    "JOD"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+970",
+   "latlng": [
+    31.9,
+    35.2
+   ],
+   "flag": "🇵🇸",
+   "timezones": [
+    "Asia/Gaza",
+    "Asia/Hebron"
+   ]
+  },
+  {
+   "name": "Panama",
+   "officialName": "Republic of Panama",
+   "nativeNames": {
+    "spa": "Panamá"
+   },
+   "alpha2": "PA",
+   "alpha3": "PAN",
+   "numeric": "591",
+   "capital": "Panama City",
+   "region": "Americas",
+   "subregion": "Central America",
+   "currencies": [
+    "PAB",
+    "USD"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+507",
+   "latlng": [
+    9,
+    -80
+   ],
+   "flag": "🇵🇦",
+   "timezones": [
+    "America/Panama"
+   ]
+  },
+  {
+   "name": "Papua New Guinea",
+   "officialName": "Independent State of Papua New Guinea",
+   "nativeNames": {
+    "eng": "Papua New Guinea",
+    "hmo": "Papua Niu Gini",
+    "tpi": "Papua Niugini"
+   },
+   "alpha2": "PG",
+   "alpha3": "PNG",
+   "numeric": "598",
+   "capital": "Port Moresby",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "currencies": [
+    "PGK"
+   ],
+   "languages": {
+    "eng": "English",
+    "hmo": "Hiri Motu",
+    "tpi": "Tok Pisin"
+   },
+   "callingCode": "+675",
+   "latlng": [
+    -6,
+    147
+   ],
+   "flag": "🇵🇬",
+   "timezones": [
+    "Pacific/Port_Moresby",
+    "Pacific/Bougainville"
+   ]
+  },
+  {
+   "name": "Paraguay",
+   "officialName": "Republic of Paraguay",
+   "nativeNames": {
+    "grn": "Paraguái",
+    "spa": "Paraguay"
+   },
+   "alpha2": "PY",
+   "alpha3": "PRY",
+   "numeric": "600",
+   "capital": "Asunción",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "PYG"
+   ],
+   "languages": {
+    "grn": "Guaraní",
+    "spa": "Spanish"
+   },
+   "callingCode": "+595",
+   "latlng": [
+    -23,
+    -58
+   ],
+   "flag": "🇵🇾",
+   "timezones": [
+    "America/Asuncion"
+   ]
+  },
+  {
+   "name": "Peru",
+   "officialName": "Republic of Peru",
+   "nativeNames": {
+    "aym": "Piruw",
+    "que": "Piruw",
+    "spa": "Perú"
+   },
+   "alpha2": "PE",
+   "alpha3": "PER",
+   "numeric": "604",
+   "capital": "Lima",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "PEN"
+   ],
+   "languages": {
+    "aym": "Aymara",
+    "que": "Quechua",
+    "spa": "Spanish"
+   },
+   "callingCode": "+51",
+   "latlng": [
+    -10,
+    -76
+   ],
+   "flag": "🇵🇪",
+   "timezones": [
+    "America/Lima"
+   ]
+  },
+  {
+   "name": "Philippines",
+   "officialName": "Republic of the Philippines",
+   "nativeNames": {
+    "eng": "Philippines",
+    "fil": "Pilipinas"
+   },
+   "alpha2": "PH",
+   "alpha3": "PHL",
+   "numeric": "608",
+   "capital": "Manila",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "PHP"
+   ],
+   "languages": {
+    "eng": "English",
+    "fil": "Filipino"
+   },
+   "callingCode": "+63",
+   "latlng": [
+    13,
+    122
+   ],
+   "flag": "🇵🇭",
+   "timezones": [
+    "Asia/Manila"
+   ]
+  },
+  {
+   "name": "Pitcairn Islands",
+   "officialName": "Pitcairn Group of Islands",
+   "nativeNames": {
+    "eng": "Pitcairn Islands"
+   },
+   "alpha2": "PN",
+   "alpha3": "PCN",
+   "numeric": "612",
+   "capital": "Adamstown",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "NZD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+64",
+   "latlng": [
+    -25.06666666,
+    -130.1
+   ],
+   "flag": "🇵🇳",
+   "timezones": [
+    "Pacific/Pitcairn"
+   ]
+  },
+  {
+   "name": "Poland",
+   "officialName": "Republic of Poland",
+   "nativeNames": {
+    "pol": "Polska"
+   },
+   "alpha2": "PL",
+   "alpha3": "POL",
+   "numeric": "616",
+   "capital": "Warsaw",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "currencies": [
+    "PLN"
+   ],
+   "languages": {
+    "pol": "Polish"
+   },
+   "callingCode": "+48",
+   "latlng": [
+    52,
+    20
+   ],
+   "flag": "🇵🇱",
+   "timezones": [
+    "Europe/Warsaw"
+   ]
+  },
+  {
+   "name": "Portugal",
+   "officialName": "Portuguese Republic",
+   "nativeNames": {
+    "por": "Portugal"
+   },
+   "alpha2": "PT",
+   "alpha3": "PRT",
+   "numeric": "620",
+   "capital": "Lisbon",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "por": "Portuguese"
+   },
+   "callingCode": "+351",
+   "latlng": [
+    39.5,
+    -8
+   ],
+   "flag": "🇵🇹",
+   "timezones": [
+    "Europe/Lisbon",
+    "Atlantic/Madeira",
+    "Atlantic/Azores"
+   ]
+  },
+  {
+   "name": "Puerto Rico",
+   "officialName": "Commonwealth of Puerto Rico",
+   "nativeNames": {
+    "eng": "Puerto Rico",
+    "spa": "Puerto Rico"
+   },
+   "alpha2": "PR",
+   "alpha3": "PRI",
+   "numeric": "630",
+   "capital": "San Juan",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English",
+    "spa": "Spanish"
+   },
+   "callingCode": "+1787,939",
+   "latlng": [
+    18.25,
+    -66.5
+   ],
+   "flag": "🇵🇷",
+   "timezones": [
+    "America/Puerto_Rico"
+   ]
+  },
+  {
+   "name": "Qatar",
+   "officialName": "State of Qatar",
+   "nativeNames": {
+    "ara": "قطر"
+   },
+   "alpha2": "QA",
+   "alpha3": "QAT",
+   "numeric": "634",
+   "capital": "Doha",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "QAR"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+974",
+   "latlng": [
+    25.5,
+    51.25
+   ],
+   "flag": "🇶🇦",
+   "timezones": [
+    "Asia/Qatar"
+   ]
+  },
+  {
+   "name": "Romania",
+   "officialName": "Romania",
+   "nativeNames": {
+    "ron": "România"
+   },
+   "alpha2": "RO",
+   "alpha3": "ROU",
+   "numeric": "642",
+   "capital": "Bucharest",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "currencies": [
+    "RON"
+   ],
+   "languages": {
+    "ron": "Romanian"
+   },
+   "callingCode": "+40",
+   "latlng": [
+    46,
+    25
+   ],
+   "flag": "🇷🇴",
+   "timezones": [
+    "Europe/Bucharest"
+   ]
+  },
+  {
+   "name": "Russia",
+   "officialName": "Russian Federation",
+   "nativeNames": {
+    "rus": "Россия"
+   },
+   "alpha2": "RU",
+   "alpha3": "RUS",
+   "numeric": "643",
+   "capital": "Moscow",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "currencies": [
+    "RUB"
+   ],
+   "languages": {
+    "rus": "Russian"
+   },
+   "callingCode": "+73,4,5,8,9",
+   "latlng": [
+    60,
+    100
+   ],
+   "flag": "🇷🇺",
+   "timezones": [
+    "Europe/Kaliningrad",
+    "Europe/Moscow",
+    "Europe/Kirov",
+    "Europe/Volgograd",
+    "Europe/Astrakhan",
+    "Europe/Saratov",
+    "Europe/Ulyanovsk",
+    "Europe/Samara",
+    "Asia/Yekaterinburg",
+    "Asia/Omsk",
+    "Asia/Novosibirsk",
+    "Asia/Barnaul",
+    "Asia/Tomsk",
+    "Asia/Novokuznetsk",
+    "Asia/Krasnoyarsk",
+    "Asia/Irkutsk",
+    "Asia/Chita",
+    "Asia/Yakutsk",
+    "Asia/Khandyga",
+    "Asia/Vladivostok",
+    "Asia/Ust-Nera",
+    "Asia/Magadan",
+    "Asia/Sakhalin",
+    "Asia/Srednekolymsk",
+    "Asia/Kamchatka",
+    "Asia/Anadyr"
+   ]
+  },
+  {
+   "name": "Rwanda",
+   "officialName": "Republic of Rwanda",
+   "nativeNames": {
+    "eng": "Rwanda",
+    "fra": "Rwanda",
+    "kin": "Rwanda"
+   },
+   "alpha2": "RW",
+   "alpha3": "RWA",
+   "numeric": "646",
+   "capital": "Kigali",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "RWF"
+   ],
+   "languages": {
+    "eng": "English",
+    "fra": "French",
+    "kin": "Kinyarwanda"
+   },
+   "callingCode": "+250",
+   "latlng": [
+    -2,
+    30
+   ],
+   "flag": "🇷🇼",
+   "timezones": [
+    "Africa/Kigali"
+   ]
+  },
+  {
+   "name": "Réunion",
+   "officialName": "Réunion Island",
+   "nativeNames": {
+    "fra": "La Réunion"
+   },
+   "alpha2": "RE",
+   "alpha3": "REU",
+   "numeric": "638",
+   "capital": "Saint-Denis",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+262",
+   "latlng": [
+    -21.15,
+    55.5
+   ],
+   "flag": "🇷🇪",
+   "timezones": [
+    "Indian/Reunion"
+   ]
+  },
+  {
+   "name": "Saint Barthélemy",
+   "officialName": "Collectivity of Saint Barthélemy",
+   "nativeNames": {
+    "fra": "Saint-Barthélemy"
+   },
+   "alpha2": "BL",
+   "alpha3": "BLM",
+   "numeric": "652",
+   "capital": "Gustavia",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+590",
+   "latlng": [
+    18.5,
+    -63.41666666
+   ],
+   "flag": "🇧🇱",
+   "timezones": [
+    "America/St_Barthelemy"
+   ]
+  },
+  {
+   "name": "Saint Helena, Ascension and Tristan da Cunha",
+   "officialName": "Saint Helena, Ascension and Tristan da Cunha",
+   "nativeNames": {
+    "eng": "Saint Helena, Ascension and Tristan da Cunha"
+   },
+   "alpha2": "SH",
+   "alpha3": "SHN",
+   "numeric": "654",
+   "capital": "Jamestown",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "GBP",
+    "SHP"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+290,47",
+   "latlng": [
+    -15.95,
+    -5.72
+   ],
+   "flag": "🇸🇭",
+   "timezones": [
+    "Atlantic/St_Helena"
+   ]
+  },
+  {
+   "name": "Saint Kitts and Nevis",
+   "officialName": "Federation of Saint Christopher and Nevis",
+   "nativeNames": {
+    "eng": "Saint Kitts and Nevis"
+   },
+   "alpha2": "KN",
+   "alpha3": "KNA",
+   "numeric": "659",
+   "capital": "Basseterre",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1869",
+   "latlng": [
+    17.33333333,
+    -62.75
+   ],
+   "flag": "🇰🇳",
+   "timezones": [
+    "America/St_Kitts"
+   ]
+  },
+  {
+   "name": "Saint Lucia",
+   "officialName": "Saint Lucia",
+   "nativeNames": {
+    "eng": "Saint Lucia"
+   },
+   "alpha2": "LC",
+   "alpha3": "LCA",
+   "numeric": "662",
+   "capital": "Castries",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1758",
+   "latlng": [
+    13.88333333,
+    -60.96666666
+   ],
+   "flag": "🇱🇨",
+   "timezones": [
+    "America/St_Lucia"
+   ]
+  },
+  {
+   "name": "Saint Martin",
+   "officialName": "Saint Martin",
+   "nativeNames": {
+    "fra": "Saint-Martin"
+   },
+   "alpha2": "MF",
+   "alpha3": "MAF",
+   "numeric": "663",
+   "capital": "Marigot",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+590",
+   "latlng": [
+    18.08333333,
+    -63.95
+   ],
+   "flag": "🇲🇫",
+   "timezones": [
+    "America/Marigot"
+   ]
+  },
+  {
+   "name": "Saint Pierre and Miquelon",
+   "officialName": "Saint Pierre and Miquelon",
+   "nativeNames": {
+    "fra": "Saint-Pierre-et-Miquelon"
+   },
+   "alpha2": "PM",
+   "alpha3": "SPM",
+   "numeric": "666",
+   "capital": "Saint-Pierre",
+   "region": "Americas",
+   "subregion": "North America",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+508",
+   "latlng": [
+    46.83333333,
+    -56.33333333
+   ],
+   "flag": "🇵🇲",
+   "timezones": [
+    "America/Miquelon"
+   ]
+  },
+  {
+   "name": "Saint Vincent and the Grenadines",
+   "officialName": "Saint Vincent and the Grenadines",
+   "nativeNames": {
+    "eng": "Saint Vincent and the Grenadines"
+   },
+   "alpha2": "VC",
+   "alpha3": "VCT",
+   "numeric": "670",
+   "capital": "Kingstown",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1784",
+   "latlng": [
+    13.25,
+    -61.2
+   ],
+   "flag": "🇻🇨",
+   "timezones": [
+    "America/St_Vincent"
+   ]
+  },
+  {
+   "name": "Samoa",
+   "officialName": "Independent State of Samoa",
+   "nativeNames": {
+    "eng": "Samoa",
+    "smo": "Sāmoa"
+   },
+   "alpha2": "WS",
+   "alpha3": "WSM",
+   "numeric": "882",
+   "capital": "Apia",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "WST"
+   ],
+   "languages": {
+    "eng": "English",
+    "smo": "Samoan"
+   },
+   "callingCode": "+685",
+   "latlng": [
+    -13.58333333,
+    -172.33333333
+   ],
+   "flag": "🇼🇸",
+   "timezones": [
+    "Pacific/Apia"
+   ]
+  },
+  {
+   "name": "San Marino",
+   "officialName": "Most Serene Republic of San Marino",
+   "nativeNames": {
+    "ita": "San Marino"
+   },
+   "alpha2": "SM",
+   "alpha3": "SMR",
+   "numeric": "674",
+   "capital": "City of San Marino",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "ita": "Italian"
+   },
+   "callingCode": "+378",
+   "latlng": [
+    43.76666666,
+    12.41666666
+   ],
+   "flag": "🇸🇲",
+   "timezones": [
+    "Europe/San_Marino"
+   ]
+  },
+  {
+   "name": "Saudi Arabia",
+   "officialName": "Kingdom of Saudi Arabia",
+   "nativeNames": {
+    "ara": "السعودية"
+   },
+   "alpha2": "SA",
+   "alpha3": "SAU",
+   "numeric": "682",
+   "capital": "Riyadh",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "SAR"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+966",
+   "latlng": [
+    25,
+    45
+   ],
+   "flag": "🇸🇦",
+   "timezones": [
+    "Asia/Riyadh"
+   ]
+  },
+  {
+   "name": "Senegal",
+   "officialName": "Republic of Senegal",
+   "nativeNames": {
+    "fra": "Sénégal"
+   },
+   "alpha2": "SN",
+   "alpha3": "SEN",
+   "numeric": "686",
+   "capital": "Dakar",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "XOF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+221",
+   "latlng": [
+    14,
+    -14
+   ],
+   "flag": "🇸🇳",
+   "timezones": [
+    "Africa/Dakar"
+   ]
+  },
+  {
+   "name": "Serbia",
+   "officialName": "Republic of Serbia",
+   "nativeNames": {
+    "srp": "Србија"
+   },
+   "alpha2": "RS",
+   "alpha3": "SRB",
+   "numeric": "688",
+   "capital": "Belgrade",
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "currencies": [
+    "RSD"
+   ],
+   "languages": {
+    "srp": "Serbian"
+   },
+   "callingCode": "+381",
+   "latlng": [
+    44,
+    21
+   ],
+   "flag": "🇷🇸",
+   "timezones": [
+    "Europe/Belgrade"
+   ]
+  },
+  {
+   "name": "Seychelles",
+   "officialName": "Republic of Seychelles",
+   "nativeNames": {
+    "crs": "Sesel",
+    "eng": "Seychelles",
+    "fra": "Seychelles"
+   },
+   "alpha2": "SC",
+   "alpha3": "SYC",
+   "numeric": "690",
+   "capital": "Victoria",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "SCR"
+   ],
+   "languages": {
+    "crs": "Seychellois Creole",
+    "eng": "English",
+    "fra": "French"
+   },
+   "callingCode": "+248",
+   "latlng": [
+    -4.58333333,
+    55.66666666
+   ],
+   "flag": "🇸🇨",
+   "timezones": [
+    "Indian/Mahe"
+   ]
+  },
+  {
+   "name": "Sierra Leone",
+   "officialName": "Republic of Sierra Leone",
+   "nativeNames": {
+    "eng": "Sierra Leone"
+   },
+   "alpha2": "SL",
+   "alpha3": "SLE",
+   "numeric": "694",
+   "capital": "Freetown",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "SLE"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+232",
+   "latlng": [
+    8.5,
+    -11.5
+   ],
+   "flag": "🇸🇱",
+   "timezones": [
+    "Africa/Freetown"
+   ]
+  },
+  {
+   "name": "Singapore",
+   "officialName": "Republic of Singapore",
+   "nativeNames": {
+    "eng": "Singapore",
+    "msa": "Singapura",
+    "tam": "சிங்கப்பூர்",
+    "zho": "新加坡"
+   },
+   "alpha2": "SG",
+   "alpha3": "SGP",
+   "numeric": "702",
+   "capital": "Singapore",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "SGD"
+   ],
+   "languages": {
+    "eng": "English",
+    "msa": "Malay",
+    "tam": "Tamil",
+    "zho": "Chinese"
+   },
+   "callingCode": "+65",
+   "latlng": [
+    1.36666666,
+    103.8
+   ],
+   "flag": "🇸🇬",
+   "timezones": [
+    "Asia/Singapore"
+   ]
+  },
+  {
+   "name": "Sint Maarten",
+   "officialName": "Sint Maarten",
+   "nativeNames": {
+    "eng": "Sint Maarten",
+    "fra": "Saint-Martin",
+    "nld": "Sint Maarten"
+   },
+   "alpha2": "SX",
+   "alpha3": "SXM",
+   "numeric": "534",
+   "capital": "Philipsburg",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "XCG"
+   ],
+   "languages": {
+    "eng": "English",
+    "fra": "French",
+    "nld": "Dutch"
+   },
+   "callingCode": "+1721",
+   "latlng": [
+    18.033333,
+    -63.05
+   ],
+   "flag": "🇸🇽",
+   "timezones": [
+    "America/Lower_Princes"
+   ]
+  },
+  {
+   "name": "Slovakia",
+   "officialName": "Slovak Republic",
+   "nativeNames": {
+    "slk": "Slovensko"
+   },
+   "alpha2": "SK",
+   "alpha3": "SVK",
+   "numeric": "703",
+   "capital": "Bratislava",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "slk": "Slovak"
+   },
+   "callingCode": "+421",
+   "latlng": [
+    48.66666666,
+    19.5
+   ],
+   "flag": "🇸🇰",
+   "timezones": [
+    "Europe/Bratislava"
+   ]
+  },
+  {
+   "name": "Slovenia",
+   "officialName": "Republic of Slovenia",
+   "nativeNames": {
+    "slv": "Slovenija"
+   },
+   "alpha2": "SI",
+   "alpha3": "SVN",
+   "numeric": "705",
+   "capital": "Ljubljana",
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "slv": "Slovene"
+   },
+   "callingCode": "+386",
+   "latlng": [
+    46.11666666,
+    14.81666666
+   ],
+   "flag": "🇸🇮",
+   "timezones": [
+    "Europe/Ljubljana"
+   ]
+  },
+  {
+   "name": "Solomon Islands",
+   "officialName": "Solomon Islands",
+   "nativeNames": {
+    "eng": "Solomon Islands"
+   },
+   "alpha2": "SB",
+   "alpha3": "SLB",
+   "numeric": "090",
+   "capital": "Honiara",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "currencies": [
+    "SBD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+677",
+   "latlng": [
+    -8,
+    159
+   ],
+   "flag": "🇸🇧",
+   "timezones": [
+    "Pacific/Guadalcanal"
+   ]
+  },
+  {
+   "name": "Somalia",
+   "officialName": "Federal Republic of Somalia",
+   "nativeNames": {
+    "ara": "الصومال",
+    "som": "Soomaaliya"
+   },
+   "alpha2": "SO",
+   "alpha3": "SOM",
+   "numeric": "706",
+   "capital": "Mogadishu",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "SOS"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "som": "Somali"
+   },
+   "callingCode": "+252",
+   "latlng": [
+    10,
+    49
+   ],
+   "flag": "🇸🇴",
+   "timezones": [
+    "Africa/Mogadishu"
+   ]
+  },
+  {
+   "name": "South Africa",
+   "officialName": "Republic of South Africa",
+   "nativeNames": {
+    "afr": "South Africa",
+    "eng": "South Africa",
+    "nbl": "Sewula Afrika",
+    "nso": "Afrika-Borwa",
+    "sot": "Afrika Borwa",
+    "ssw": "Ningizimu Afrika",
+    "tsn": "Aforika Borwa",
+    "tso": "Afrika Dzonga",
+    "ven": "Afurika Tshipembe",
+    "xho": "Mzantsi Afrika",
+    "zul": "Ningizimu Afrika"
+   },
+   "alpha2": "ZA",
+   "alpha3": "ZAF",
+   "numeric": "710",
+   "capital": "Pretoria",
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "currencies": [
+    "ZAR"
+   ],
+   "languages": {
+    "afr": "Afrikaans",
+    "eng": "English",
+    "nbl": "Southern Ndebele",
+    "nso": "Northern Sotho",
+    "sot": "Southern Sotho",
+    "ssw": "Swazi",
+    "tsn": "Tswana",
+    "tso": "Tsonga",
+    "ven": "Venda",
+    "xho": "Xhosa",
+    "zul": "Zulu"
+   },
+   "callingCode": "+27",
+   "latlng": [
+    -29,
+    24
+   ],
+   "flag": "🇿🇦",
+   "timezones": [
+    "Africa/Johannesburg"
+   ]
+  },
+  {
+   "name": "South Georgia",
+   "officialName": "South Georgia and the South Sandwich Islands",
+   "nativeNames": {
+    "eng": "South Georgia"
+   },
+   "alpha2": "GS",
+   "alpha3": "SGS",
+   "numeric": "239",
+   "capital": "King Edward Point",
+   "region": "Antarctic",
+   "subregion": "",
+   "currencies": [
+    "SHP"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+500",
+   "latlng": [
+    -54.5,
+    -37
+   ],
+   "flag": "🇬🇸",
+   "timezones": [
+    "Atlantic/South_Georgia"
+   ]
+  },
+  {
+   "name": "South Korea",
+   "officialName": "Republic of Korea",
+   "nativeNames": {
+    "kor": "한국"
+   },
+   "alpha2": "KR",
+   "alpha3": "KOR",
+   "numeric": "410",
+   "capital": "Seoul",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "currencies": [
+    "KRW"
+   ],
+   "languages": {
+    "kor": "Korean"
+   },
+   "callingCode": "+82",
+   "latlng": [
+    37,
+    127.5
+   ],
+   "flag": "🇰🇷",
+   "timezones": [
+    "Asia/Seoul"
+   ]
+  },
+  {
+   "name": "South Sudan",
+   "officialName": "Republic of South Sudan",
+   "nativeNames": {
+    "eng": "South Sudan"
+   },
+   "alpha2": "SS",
+   "alpha3": "SSD",
+   "numeric": "728",
+   "capital": "Juba",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "SSP"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+211",
+   "latlng": [
+    7,
+    30
+   ],
+   "flag": "🇸🇸",
+   "timezones": [
+    "Africa/Juba"
+   ]
+  },
+  {
+   "name": "Spain",
+   "officialName": "Kingdom of Spain",
+   "nativeNames": {
+    "spa": "España"
+   },
+   "alpha2": "ES",
+   "alpha3": "ESP",
+   "numeric": "724",
+   "capital": "Madrid",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+34",
+   "latlng": [
+    40,
+    -4
+   ],
+   "flag": "🇪🇸",
+   "timezones": [
+    "Europe/Madrid",
+    "Africa/Ceuta",
+    "Atlantic/Canary"
+   ]
+  },
+  {
+   "name": "Sri Lanka",
+   "officialName": "Democratic Socialist Republic of Sri Lanka",
+   "nativeNames": {
+    "sin": "ශ්‍රී ලංකාව",
+    "tam": "இலங்கை"
+   },
+   "alpha2": "LK",
+   "alpha3": "LKA",
+   "numeric": "144",
+   "capital": "Colombo",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "currencies": [
+    "LKR"
+   ],
+   "languages": {
+    "sin": "Sinhala",
+    "tam": "Tamil"
+   },
+   "callingCode": "+94",
+   "latlng": [
+    7,
+    81
+   ],
+   "flag": "🇱🇰",
+   "timezones": [
+    "Asia/Colombo"
+   ]
+  },
+  {
+   "name": "Sudan",
+   "officialName": "Republic of the Sudan",
+   "nativeNames": {
+    "ara": "السودان",
+    "eng": "Sudan"
+   },
+   "alpha2": "SD",
+   "alpha3": "SDN",
+   "numeric": "729",
+   "capital": "Khartoum",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "currencies": [
+    "SDG"
+   ],
+   "languages": {
+    "ara": "Arabic",
+    "eng": "English"
+   },
+   "callingCode": "+249",
+   "latlng": [
+    15,
+    30
+   ],
+   "flag": "🇸🇩",
+   "timezones": [
+    "Africa/Khartoum"
+   ]
+  },
+  {
+   "name": "Suriname",
+   "officialName": "Republic of Suriname",
+   "nativeNames": {
+    "nld": "Suriname"
+   },
+   "alpha2": "SR",
+   "alpha3": "SUR",
+   "numeric": "740",
+   "capital": "Paramaribo",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "SRD"
+   ],
+   "languages": {
+    "nld": "Dutch"
+   },
+   "callingCode": "+597",
+   "latlng": [
+    4,
+    -56
+   ],
+   "flag": "🇸🇷",
+   "timezones": [
+    "America/Paramaribo"
+   ]
+  },
+  {
+   "name": "Svalbard and Jan Mayen",
+   "officialName": "Svalbard og Jan Mayen",
+   "nativeNames": {
+    "nor": "Svalbard og Jan Mayen"
+   },
+   "alpha2": "SJ",
+   "alpha3": "SJM",
+   "numeric": "744",
+   "capital": "Longyearbyen",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "NOK"
+   ],
+   "languages": {
+    "nor": "Norwegian"
+   },
+   "callingCode": "+4779",
+   "latlng": [
+    78,
+    20
+   ],
+   "flag": "🇸🇯",
+   "timezones": [
+    "Arctic/Longyearbyen"
+   ]
+  },
+  {
+   "name": "Sweden",
+   "officialName": "Kingdom of Sweden",
+   "nativeNames": {
+    "swe": "Sverige"
+   },
+   "alpha2": "SE",
+   "alpha3": "SWE",
+   "numeric": "752",
+   "capital": "Stockholm",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "SEK"
+   ],
+   "languages": {
+    "swe": "Swedish"
+   },
+   "callingCode": "+46",
+   "latlng": [
+    62,
+    15
+   ],
+   "flag": "🇸🇪",
+   "timezones": [
+    "Europe/Stockholm"
+   ]
+  },
+  {
+   "name": "Switzerland",
+   "officialName": "Swiss Confederation",
+   "nativeNames": {
+    "fra": "Suisse",
+    "gsw": "Schweiz",
+    "ita": "Svizzera",
+    "roh": "Svizra"
+   },
+   "alpha2": "CH",
+   "alpha3": "CHE",
+   "numeric": "756",
+   "capital": "Bern",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "currencies": [
+    "CHF"
+   ],
+   "languages": {
+    "fra": "French",
+    "gsw": "Swiss German",
+    "ita": "Italian",
+    "roh": "Romansh"
+   },
+   "callingCode": "+41",
+   "latlng": [
+    47,
+    8
+   ],
+   "flag": "🇨🇭",
+   "timezones": [
+    "Europe/Zurich"
+   ]
+  },
+  {
+   "name": "Syria",
+   "officialName": "Syrian Arab Republic",
+   "nativeNames": {
+    "ara": "سوريا"
+   },
+   "alpha2": "SY",
+   "alpha3": "SYR",
+   "numeric": "760",
+   "capital": "Damascus",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "SYP"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+963",
+   "latlng": [
+    35,
+    38
+   ],
+   "flag": "🇸🇾",
+   "timezones": [
+    "Asia/Damascus"
+   ]
+  },
+  {
+   "name": "São Tomé and Príncipe",
+   "officialName": "Democratic Republic of São Tomé and Príncipe",
+   "nativeNames": {
+    "por": "São Tomé e Príncipe"
+   },
+   "alpha2": "ST",
+   "alpha3": "STP",
+   "numeric": "678",
+   "capital": "São Tomé",
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "currencies": [
+    "STN"
+   ],
+   "languages": {
+    "por": "Portuguese"
+   },
+   "callingCode": "+239",
+   "latlng": [
+    1,
+    7
+   ],
+   "flag": "🇸🇹",
+   "timezones": [
+    "Africa/Sao_Tome"
+   ]
+  },
+  {
+   "name": "Taiwan",
+   "officialName": "Republic of China (Taiwan)",
+   "nativeNames": {
+    "zho": "台灣"
+   },
+   "alpha2": "TW",
+   "alpha3": "TWN",
+   "numeric": "158",
+   "capital": "Taipei",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "currencies": [
+    "TWD"
+   ],
+   "languages": {
+    "zho": "Chinese"
+   },
+   "callingCode": "+886",
+   "latlng": [
+    23.5,
+    121
+   ],
+   "flag": "🇹🇼",
+   "timezones": [
+    "Asia/Taipei"
+   ]
+  },
+  {
+   "name": "Tajikistan",
+   "officialName": "Republic of Tajikistan",
+   "nativeNames": {
+    "rus": "Таджикистан",
+    "tgk": "Тоҷикистон"
+   },
+   "alpha2": "TJ",
+   "alpha3": "TJK",
+   "numeric": "762",
+   "capital": "Dushanbe",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "currencies": [
+    "TJS"
+   ],
+   "languages": {
+    "rus": "Russian",
+    "tgk": "Tajik"
+   },
+   "callingCode": "+992",
+   "latlng": [
+    39,
+    71
+   ],
+   "flag": "🇹🇯",
+   "timezones": [
+    "Asia/Dushanbe"
+   ]
+  },
+  {
+   "name": "Tanzania",
+   "officialName": "United Republic of Tanzania",
+   "nativeNames": {
+    "eng": "Tanzania",
+    "swa": "Tanzania"
+   },
+   "alpha2": "TZ",
+   "alpha3": "TZA",
+   "numeric": "834",
+   "capital": "Dodoma",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "TZS"
+   ],
+   "languages": {
+    "eng": "English",
+    "swa": "Swahili"
+   },
+   "callingCode": "+255",
+   "latlng": [
+    -6,
+    35
+   ],
+   "flag": "🇹🇿",
+   "timezones": [
+    "Africa/Dar_es_Salaam"
+   ]
+  },
+  {
+   "name": "Thailand",
+   "officialName": "Kingdom of Thailand",
+   "nativeNames": {
+    "tha": "ประเทศไทย"
+   },
+   "alpha2": "TH",
+   "alpha3": "THA",
+   "numeric": "764",
+   "capital": "Bangkok",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "THB"
+   ],
+   "languages": {
+    "tha": "Thai"
+   },
+   "callingCode": "+66",
+   "latlng": [
+    15,
+    100
+   ],
+   "flag": "🇹🇭",
+   "timezones": [
+    "Asia/Bangkok"
+   ]
+  },
+  {
+   "name": "Timor-Leste",
+   "officialName": "Democratic Republic of Timor-Leste",
+   "nativeNames": {
+    "por": "Timor-Leste",
+    "tet": "Timór-Leste"
+   },
+   "alpha2": "TL",
+   "alpha3": "TLS",
+   "numeric": "626",
+   "capital": "Dili",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "por": "Portuguese",
+    "tet": "Tetum"
+   },
+   "callingCode": "+670",
+   "latlng": [
+    -8.83333333,
+    125.91666666
+   ],
+   "flag": "🇹🇱",
+   "timezones": [
+    "Asia/Dili"
+   ]
+  },
+  {
+   "name": "Togo",
+   "officialName": "Togolese Republic",
+   "nativeNames": {
+    "fra": "Togo"
+   },
+   "alpha2": "TG",
+   "alpha3": "TGO",
+   "numeric": "768",
+   "capital": "Lomé",
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "currencies": [
+    "XOF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+228",
+   "latlng": [
+    8,
+    1.16666666
+   ],
+   "flag": "🇹🇬",
+   "timezones": [
+    "Africa/Lome"
+   ]
+  },
+  {
+   "name": "Tokelau",
+   "officialName": "Tokelau",
+   "nativeNames": {
+    "eng": "Tokelau",
+    "smo": "Tokelau",
+    "tkl": "Tokelau"
+   },
+   "alpha2": "TK",
+   "alpha3": "TKL",
+   "numeric": "772",
+   "capital": "Fakaofo",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "NZD"
+   ],
+   "languages": {
+    "eng": "English",
+    "smo": "Samoan",
+    "tkl": "Tokelauan"
+   },
+   "callingCode": "+690",
+   "latlng": [
+    -9,
+    -172
+   ],
+   "flag": "🇹🇰",
+   "timezones": [
+    "Pacific/Fakaofo"
+   ]
+  },
+  {
+   "name": "Tonga",
+   "officialName": "Kingdom of Tonga",
+   "nativeNames": {
+    "eng": "Tonga",
+    "ton": "Tonga"
+   },
+   "alpha2": "TO",
+   "alpha3": "TON",
+   "numeric": "776",
+   "capital": "Nuku'alofa",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "TOP"
+   ],
+   "languages": {
+    "eng": "English",
+    "ton": "Tongan"
+   },
+   "callingCode": "+676",
+   "latlng": [
+    -20,
+    -175
+   ],
+   "flag": "🇹🇴",
+   "timezones": [
+    "Pacific/Tongatapu"
+   ]
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "officialName": "Republic of Trinidad and Tobago",
+   "nativeNames": {
+    "eng": "Trinidad and Tobago"
+   },
+   "alpha2": "TT",
+   "alpha3": "TTO",
+   "numeric": "780",
+   "capital": "Port of Spain",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "TTD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1868",
+   "latlng": [
+    11,
+    -61
+   ],
+   "flag": "🇹🇹",
+   "timezones": [
+    "America/Port_of_Spain"
+   ]
+  },
+  {
+   "name": "Tunisia",
+   "officialName": "Tunisian Republic",
+   "nativeNames": {
+    "ara": "تونس"
+   },
+   "alpha2": "TN",
+   "alpha3": "TUN",
+   "numeric": "788",
+   "capital": "Tunis",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "currencies": [
+    "TND"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+216",
+   "latlng": [
+    34,
+    9
+   ],
+   "flag": "🇹🇳",
+   "timezones": [
+    "Africa/Tunis"
+   ]
+  },
+  {
+   "name": "Turkmenistan",
+   "officialName": "Turkmenistan",
+   "nativeNames": {
+    "rus": "Туркмения",
+    "tuk": "Türkmenistan"
+   },
+   "alpha2": "TM",
+   "alpha3": "TKM",
+   "numeric": "795",
+   "capital": "Ashgabat",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "currencies": [
+    "TMT"
+   ],
+   "languages": {
+    "rus": "Russian",
+    "tuk": "Turkmen"
+   },
+   "callingCode": "+993",
+   "latlng": [
+    40,
+    60
+   ],
+   "flag": "🇹🇲",
+   "timezones": [
+    "Asia/Ashgabat"
+   ]
+  },
+  {
+   "name": "Turks and Caicos Islands",
+   "officialName": "Turks and Caicos Islands",
+   "nativeNames": {
+    "eng": "Turks and Caicos Islands"
+   },
+   "alpha2": "TC",
+   "alpha3": "TCA",
+   "numeric": "796",
+   "capital": "Cockburn Town",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1649",
+   "latlng": [
+    21.75,
+    -71.58333333
+   ],
+   "flag": "🇹🇨",
+   "timezones": [
+    "America/Grand_Turk"
+   ]
+  },
+  {
+   "name": "Tuvalu",
+   "officialName": "Tuvalu",
+   "nativeNames": {
+    "eng": "Tuvalu",
+    "tvl": "Tuvalu"
+   },
+   "alpha2": "TV",
+   "alpha3": "TUV",
+   "numeric": "798",
+   "capital": "Funafuti",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "AUD",
+    "TVD"
+   ],
+   "languages": {
+    "eng": "English",
+    "tvl": "Tuvaluan"
+   },
+   "callingCode": "+688",
+   "latlng": [
+    -8,
+    178
+   ],
+   "flag": "🇹🇻",
+   "timezones": [
+    "Pacific/Funafuti"
+   ]
+  },
+  {
+   "name": "Türkiye",
+   "officialName": "Republic of Türkiye",
+   "nativeNames": {
+    "tur": "Türkiye"
+   },
+   "alpha2": "TR",
+   "alpha3": "TUR",
+   "numeric": "792",
+   "capital": "Ankara",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "TRY"
+   ],
+   "languages": {
+    "tur": "Turkish"
+   },
+   "callingCode": "+90",
+   "latlng": [
+    39,
+    35
+   ],
+   "flag": "🇹🇷",
+   "timezones": [
+    "Europe/Istanbul"
+   ]
+  },
+  {
+   "name": "Uganda",
+   "officialName": "Republic of Uganda",
+   "nativeNames": {
+    "eng": "Uganda",
+    "swa": "Uganda"
+   },
+   "alpha2": "UG",
+   "alpha3": "UGA",
+   "numeric": "800",
+   "capital": "Kampala",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "UGX"
+   ],
+   "languages": {
+    "eng": "English",
+    "swa": "Swahili"
+   },
+   "callingCode": "+256",
+   "latlng": [
+    1,
+    32
+   ],
+   "flag": "🇺🇬",
+   "timezones": [
+    "Africa/Kampala"
+   ]
+  },
+  {
+   "name": "Ukraine",
+   "officialName": "Ukraine",
+   "nativeNames": {
+    "ukr": "Україна"
+   },
+   "alpha2": "UA",
+   "alpha3": "UKR",
+   "numeric": "804",
+   "capital": "Kyiv",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "currencies": [
+    "UAH"
+   ],
+   "languages": {
+    "ukr": "Ukrainian"
+   },
+   "callingCode": "+380",
+   "latlng": [
+    49,
+    32
+   ],
+   "flag": "🇺🇦",
+   "timezones": [
+    "Europe/Simferopol",
+    "Europe/Kyiv"
+   ]
+  },
+  {
+   "name": "United Arab Emirates",
+   "officialName": "United Arab Emirates",
+   "nativeNames": {
+    "ara": "الإمارات"
+   },
+   "alpha2": "AE",
+   "alpha3": "ARE",
+   "numeric": "784",
+   "capital": "Abu Dhabi",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "AED"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+971",
+   "latlng": [
+    24,
+    54
+   ],
+   "flag": "🇦🇪",
+   "timezones": [
+    "Asia/Dubai"
+   ]
+  },
+  {
+   "name": "United Kingdom",
+   "officialName": "United Kingdom of Great Britain and Northern Ireland",
+   "nativeNames": {
+    "eng": "United Kingdom"
+   },
+   "alpha2": "GB",
+   "alpha3": "GBR",
+   "numeric": "826",
+   "capital": "London",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "GBP"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+44",
+   "latlng": [
+    54,
+    -2
+   ],
+   "flag": "🇬🇧",
+   "timezones": [
+    "Europe/London"
+   ]
+  },
+  {
+   "name": "United States",
+   "officialName": "United States of America",
+   "nativeNames": {
+    "eng": "United States"
+   },
+   "alpha2": "US",
+   "alpha3": "USA",
+   "numeric": "840",
+   "capital": "Washington D.C.",
+   "region": "Americas",
+   "subregion": "North America",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1201,202,203,205,206,207,208,209,210,212,213,214,215,216,217,218,219,220,223,224,225,227,228,229,231,234,239,240,248,251,252,253,254,256,260,262,267,269,270,272,274,276,279,281,283,301,302,303,304,305,307,308,309,310,312,313,314,315,316,317,318,319,320,321,323,325,326,327,330,331,332,334,336,337,339,341,346,347,351,352,360,361,364,380,385,386,401,402,404,405,406,407,408,409,410,412,413,414,415,417,419,423,424,425,430,432,434,435,440,442,443,445,447,448,458,463,464,469,470,475,478,479,480,484,500,501,502,503,504,505,507,508,509,510,512,513,515,516,517,518,520,521,522,523,524,525,526,527,528,529,530,531,532,533,534,535,538,539,540,541,542,543,544,545,546,547,549,550,551,552,553,554,556,557,558,559,561,562,563,564,566,567,569,570,571,572,573,574,575,577,578,580,582,585,586,588,589,601,602,603,605,606,607,608,609,610,612,614,615,616,617,618,619,620,623,626,628,629,630,631,636,640,641,646,650,651,656,657,659,660,661,662,667,669,678,679,680,681,682,689,700,701,702,703,704,706,707,708,710,712,713,714,715,716,717,718,719,720,724,725,726,727,730,731,732,734,737,740,743,747,754,757,760,762,763,765,769,770,771,772,773,774,775,779,781,785,786,801,802,803,804,805,806,808,810,812,813,814,815,816,817,818,820,826,828,830,831,832,838,839,840,843,845,847,848,850,854,856,857,858,859,860,862,863,864,865,870,872,878,901,903,904,906,907,908,909,910,912,913,914,915,916,917,918,919,920,925,928,929,930,931,934,936,937,938,940,941,943,945,947,948,949,951,952,954,956,959,970,971,972,973,975,978,979,980,983,984,985,986,989",
+   "latlng": [
+    38,
+    -97
+   ],
+   "flag": "🇺🇸",
+   "timezones": [
+    "America/New_York",
+    "America/Detroit",
+    "America/Kentucky/Louisville",
+    "America/Kentucky/Monticello",
+    "America/Indiana/Indianapolis",
+    "America/Indiana/Vincennes",
+    "America/Indiana/Winamac",
+    "America/Indiana/Marengo",
+    "America/Indiana/Petersburg",
+    "America/Indiana/Vevay",
+    "America/Chicago",
+    "America/Indiana/Tell_City",
+    "America/Indiana/Knox",
+    "America/Menominee",
+    "America/North_Dakota/Center",
+    "America/North_Dakota/New_Salem",
+    "America/North_Dakota/Beulah",
+    "America/Denver",
+    "America/Boise",
+    "America/Phoenix",
+    "America/Los_Angeles",
+    "America/Anchorage",
+    "America/Juneau",
+    "America/Sitka",
+    "America/Metlakatla",
+    "America/Yakutat",
+    "America/Nome",
+    "America/Adak",
+    "Pacific/Honolulu"
+   ]
+  },
+  {
+   "name": "United States Minor Outlying Islands",
+   "officialName": "United States Minor Outlying Islands",
+   "nativeNames": {
+    "eng": "United States Minor Outlying Islands"
+   },
+   "alpha2": "UM",
+   "alpha3": "UMI",
+   "numeric": "581",
+   "capital": "",
+   "region": "Americas",
+   "subregion": "North America",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+268",
+   "latlng": [
+    19.3,
+    166.633333
+   ],
+   "flag": "🇺🇲",
+   "timezones": [
+    "Pacific/Midway",
+    "Pacific/Wake"
+   ]
+  },
+  {
+   "name": "United States Virgin Islands",
+   "officialName": "Virgin Islands of the United States",
+   "nativeNames": {
+    "eng": "United States Virgin Islands"
+   },
+   "alpha2": "VI",
+   "alpha3": "VIR",
+   "numeric": "850",
+   "capital": "Charlotte Amalie",
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "currencies": [
+    "USD"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+1340",
+   "latlng": [
+    18.35,
+    -64.933333
+   ],
+   "flag": "🇻🇮",
+   "timezones": [
+    "America/St_Thomas"
+   ]
+  },
+  {
+   "name": "Uruguay",
+   "officialName": "Oriental Republic of Uruguay",
+   "nativeNames": {
+    "spa": "Uruguay"
+   },
+   "alpha2": "UY",
+   "alpha3": "URY",
+   "numeric": "858",
+   "capital": "Montevideo",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "UYU"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+598",
+   "latlng": [
+    -33,
+    -56
+   ],
+   "flag": "🇺🇾",
+   "timezones": [
+    "America/Montevideo"
+   ]
+  },
+  {
+   "name": "Uzbekistan",
+   "officialName": "Republic of Uzbekistan",
+   "nativeNames": {
+    "rus": "Узбекистан",
+    "uzb": "O‘zbekiston"
+   },
+   "alpha2": "UZ",
+   "alpha3": "UZB",
+   "numeric": "860",
+   "capital": "Tashkent",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "currencies": [
+    "UZS"
+   ],
+   "languages": {
+    "rus": "Russian",
+    "uzb": "Uzbek"
+   },
+   "callingCode": "+998",
+   "latlng": [
+    41,
+    64
+   ],
+   "flag": "🇺🇿",
+   "timezones": [
+    "Asia/Samarkand",
+    "Asia/Tashkent"
+   ]
+  },
+  {
+   "name": "Vanuatu",
+   "officialName": "Republic of Vanuatu",
+   "nativeNames": {
+    "bis": "Vanuatu",
+    "eng": "Vanuatu",
+    "fra": "Vanuatu"
+   },
+   "alpha2": "VU",
+   "alpha3": "VUT",
+   "numeric": "548",
+   "capital": "Port Vila",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "currencies": [
+    "VUV"
+   ],
+   "languages": {
+    "bis": "Bislama",
+    "eng": "English",
+    "fra": "French"
+   },
+   "callingCode": "+678",
+   "latlng": [
+    -16,
+    167
+   ],
+   "flag": "🇻🇺",
+   "timezones": [
+    "Pacific/Efate"
+   ]
+  },
+  {
+   "name": "Vatican City",
+   "officialName": "Vatican City State",
+   "nativeNames": {
+    "ita": "Vaticano",
+    "lat": "Vaticanæ"
+   },
+   "alpha2": "VA",
+   "alpha3": "VAT",
+   "numeric": "336",
+   "capital": "Vatican City",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "ita": "Italian",
+    "lat": "Latin"
+   },
+   "callingCode": "+3906698,79",
+   "latlng": [
+    41.9,
+    12.45
+   ],
+   "flag": "🇻🇦",
+   "timezones": [
+    "Europe/Vatican"
+   ]
+  },
+  {
+   "name": "Venezuela",
+   "officialName": "Bolivarian Republic of Venezuela",
+   "nativeNames": {
+    "spa": "Venezuela"
+   },
+   "alpha2": "VE",
+   "alpha3": "VEN",
+   "numeric": "862",
+   "capital": "Caracas",
+   "region": "Americas",
+   "subregion": "South America",
+   "currencies": [
+    "VES"
+   ],
+   "languages": {
+    "spa": "Spanish"
+   },
+   "callingCode": "+58",
+   "latlng": [
+    8,
+    -66
+   ],
+   "flag": "🇻🇪",
+   "timezones": [
+    "America/Caracas"
+   ]
+  },
+  {
+   "name": "Vietnam",
+   "officialName": "Socialist Republic of Vietnam",
+   "nativeNames": {
+    "vie": "Việt Nam"
+   },
+   "alpha2": "VN",
+   "alpha3": "VNM",
+   "numeric": "704",
+   "capital": "Hanoi",
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "currencies": [
+    "VND"
+   ],
+   "languages": {
+    "vie": "Vietnamese"
+   },
+   "callingCode": "+84",
+   "latlng": [
+    16.16666666,
+    107.83333333
+   ],
+   "flag": "🇻🇳",
+   "timezones": [
+    "Asia/Ho_Chi_Minh"
+   ]
+  },
+  {
+   "name": "Wallis and Futuna",
+   "officialName": "Territory of the Wallis and Futuna Islands",
+   "nativeNames": {
+    "fra": "Wallis et Futuna"
+   },
+   "alpha2": "WF",
+   "alpha3": "WLF",
+   "numeric": "876",
+   "capital": "Mata-Utu",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "currencies": [
+    "XPF"
+   ],
+   "languages": {
+    "fra": "French"
+   },
+   "callingCode": "+681",
+   "latlng": [
+    -13.3,
+    -176.2
+   ],
+   "flag": "🇼🇫",
+   "timezones": [
+    "Pacific/Wallis"
+   ]
+  },
+  {
+   "name": "Western Sahara",
+   "officialName": "Sahrawi Arab Democratic Republic",
+   "nativeNames": {
+    "ber": "Western Sahara",
+    "mey": "الصحراء الغربية",
+    "spa": "Sahara Occidental"
+   },
+   "alpha2": "EH",
+   "alpha3": "ESH",
+   "numeric": "732",
+   "capital": "El Aaiún",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "currencies": [
+    "DZD",
+    "MAD",
+    "MRU"
+   ],
+   "languages": {
+    "ber": "Berber",
+    "mey": "Hassaniya",
+    "spa": "Spanish"
+   },
+   "callingCode": "+2125288,125289",
+   "latlng": [
+    24.5,
+    -13
+   ],
+   "flag": "🇪🇭",
+   "timezones": [
+    "Africa/El_Aaiun"
+   ]
+  },
+  {
+   "name": "Yemen",
+   "officialName": "Republic of Yemen",
+   "nativeNames": {
+    "ara": "اليمن"
+   },
+   "alpha2": "YE",
+   "alpha3": "YEM",
+   "numeric": "887",
+   "capital": "Sana'a",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "currencies": [
+    "YER"
+   ],
+   "languages": {
+    "ara": "Arabic"
+   },
+   "callingCode": "+967",
+   "latlng": [
+    15,
+    48
+   ],
+   "flag": "🇾🇪",
+   "timezones": [
+    "Asia/Aden"
+   ]
+  },
+  {
+   "name": "Zambia",
+   "officialName": "Republic of Zambia",
+   "nativeNames": {
+    "eng": "Zambia"
+   },
+   "alpha2": "ZM",
+   "alpha3": "ZMB",
+   "numeric": "894",
+   "capital": "Lusaka",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "ZMW"
+   ],
+   "languages": {
+    "eng": "English"
+   },
+   "callingCode": "+260",
+   "latlng": [
+    -15,
+    30
+   ],
+   "flag": "🇿🇲",
+   "timezones": [
+    "Africa/Lusaka"
+   ]
+  },
+  {
+   "name": "Zimbabwe",
+   "officialName": "Republic of Zimbabwe",
+   "nativeNames": {
+    "bwg": "Zimbabwe",
+    "eng": "Zimbabwe",
+    "kck": "Zimbabwe",
+    "khi": "Zimbabwe",
+    "ndc": "Zimbabwe",
+    "nde": "Zimbabwe",
+    "nya": "Zimbabwe",
+    "sna": "Zimbabwe",
+    "sot": "Zimbabwe",
+    "toi": "Zimbabwe",
+    "tsn": "Zimbabwe",
+    "tso": "Zimbabwe",
+    "ven": "Zimbabwe",
+    "xho": "Zimbabwe",
+    "zib": "Zimbabwe"
+   },
+   "alpha2": "ZW",
+   "alpha3": "ZWE",
+   "numeric": "716",
+   "capital": "Harare",
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "currencies": [
+    "BWP",
+    "CNY",
+    "EUR",
+    "GBP",
+    "INR",
+    "JPY",
+    "USD",
+    "ZAR",
+    "ZWG"
+   ],
+   "languages": {
+    "bwg": "Chibarwe",
+    "eng": "English",
+    "kck": "Kalanga",
+    "khi": "Khoisan",
+    "ndc": "Ndau",
+    "nde": "Northern Ndebele",
+    "nya": "Chewa",
+    "sna": "Shona",
+    "sot": "Sotho",
+    "toi": "Tonga",
+    "tsn": "Tswana",
+    "tso": "Tsonga",
+    "ven": "Venda",
+    "xho": "Xhosa",
+    "zib": "Zimbabwean Sign Language"
+   },
+   "callingCode": "+263",
+   "latlng": [
+    -20,
+    30
+   ],
+   "flag": "🇿🇼",
+   "timezones": [
+    "Africa/Harare"
+   ]
+  },
+  {
+   "name": "Åland Islands",
+   "officialName": "Åland Islands",
+   "nativeNames": {
+    "swe": "Åland"
+   },
+   "alpha2": "AX",
+   "alpha3": "ALA",
+   "numeric": "248",
+   "capital": "Mariehamn",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "currencies": [
+    "EUR"
+   ],
+   "languages": {
+    "swe": "Swedish"
+   },
+   "callingCode": "+35818",
+   "latlng": [
+    60.116667,
+    19.9
+   ],
+   "flag": "🇦🇽",
+   "timezones": [
+    "Europe/Mariehamn"
+   ]
+  }
+ ]
+}

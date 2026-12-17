@@ -1,0 +1,19 @@
+{
+ "kind": "wordlists",
+ "lists": [
+  {
+   "file": "wordlist-en.txt",
+   "language": "en",
+   "count": 49545,
+   "source": "SCOWL en_US hunspell dictionary via LibreOffice dictionaries (permissive SCOWL license, attribution in README.md)",
+   "use": "text actions: random word, word-of-the-day, spelling/contains checks"
+  },
+  {
+   "file": "wordlist-fa.txt",
+   "language": "fa",
+   "count": 100909,
+   "source": "Lilak Persian spell-checking dictionary via LibreOffice dictionaries (Apache-2.0)",
+   "use": "Persian text actions: random word, word-of-the-day, spelling/contains checks"
+  }
+ ]
+}

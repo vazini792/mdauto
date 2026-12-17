@@ -1,0 +1,2273 @@
+{
+ "kind": "languages",
+ "source": "glibc i18n locale definitions (locale data, no copyright claimed)",
+ "count": 205,
+ "languages": [
+  {
+   "code": "aa",
+   "name": "Afar",
+   "territories": [
+    "Djibouti",
+    "Eritrea",
+    "Ethiopia"
+   ],
+   "locales": [
+    "aa_DJ",
+    "aa_ER",
+    "aa_ET"
+   ]
+  },
+  {
+   "code": "ab",
+   "name": "Abkhazian",
+   "territories": [
+    "Georgia"
+   ],
+   "locales": [
+    "ab_GE"
+   ]
+  },
+  {
+   "code": "af",
+   "name": "Afrikaans",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "af_ZA"
+   ]
+  },
+  {
+   "code": "agr",
+   "name": "Aguaruna",
+   "territories": [
+    "Peru"
+   ],
+   "locales": [
+    "agr_PE"
+   ]
+  },
+  {
+   "code": "ak",
+   "name": "Akan",
+   "territories": [
+    "Ghana"
+   ],
+   "locales": [
+    "ak_GH"
+   ]
+  },
+  {
+   "code": "am",
+   "name": "Amharic",
+   "territories": [
+    "Ethiopia"
+   ],
+   "locales": [
+    "am_ET"
+   ]
+  },
+  {
+   "code": "an",
+   "name": "Aragonese",
+   "territories": [
+    "Spain"
+   ],
+   "locales": [
+    "an_ES"
+   ]
+  },
+  {
+   "code": "anp",
+   "name": "Angika",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "anp_IN"
+   ]
+  },
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "territories": [
+    "United Arab Emirates",
+    "Bahrain",
+    "Algeria",
+    "Egypt",
+    "India",
+    "Iraq",
+    "Jordan",
+    "Kuwait",
+    "Lebanon",
+    "Libya",
+    "Morocco",
+    "Oman",
+    "Qatar",
+    "Saudi Arabia",
+    "Sudan",
+    "South Sudan",
+    "Syria",
+    "Tunisia",
+    "Yemen"
+   ],
+   "locales": [
+    "ar_AE",
+    "ar_BH",
+    "ar_DZ",
+    "ar_EG",
+    "ar_IN",
+    "ar_IQ",
+    "ar_JO",
+    "ar_KW",
+    "ar_LB",
+    "ar_LY",
+    "ar_MA",
+    "ar_OM",
+    "ar_QA",
+    "ar_SA",
+    "ar_SD",
+    "ar_SS",
+    "ar_SY",
+    "ar_TN",
+    "ar_YE"
+   ]
+  },
+  {
+   "code": "as",
+   "name": "Assamese",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "as_IN"
+   ]
+  },
+  {
+   "code": "ast",
+   "name": "Asturian",
+   "territories": [
+    "Spain"
+   ],
+   "locales": [
+    "ast_ES"
+   ]
+  },
+  {
+   "code": "ayc",
+   "name": "Aymara",
+   "territories": [
+    "Peru"
+   ],
+   "locales": [
+    "ayc_PE"
+   ]
+  },
+  {
+   "code": "az",
+   "name": "Azerbaijani",
+   "territories": [
+    "Azerbaijan",
+    "Iran"
+   ],
+   "locales": [
+    "az_AZ",
+    "az_IR"
+   ]
+  },
+  {
+   "code": "be",
+   "name": "Belarusian",
+   "territories": [
+    "Belarus"
+   ],
+   "locales": [
+    "be_BY"
+   ]
+  },
+  {
+   "code": "bem",
+   "name": "Bemba",
+   "territories": [
+    "Zambia"
+   ],
+   "locales": [
+    "bem_ZM"
+   ]
+  },
+  {
+   "code": "ber",
+   "name": "Berber",
+   "territories": [
+    "Algeria",
+    "Morocco"
+   ],
+   "locales": [
+    "ber_DZ",
+    "ber_MA"
+   ]
+  },
+  {
+   "code": "bg",
+   "name": "Bulgarian",
+   "territories": [
+    "Bulgaria"
+   ],
+   "locales": [
+    "bg_BG"
+   ]
+  },
+  {
+   "code": "bhb",
+   "name": "Bhili",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "bhb_IN"
+   ]
+  },
+  {
+   "code": "bho",
+   "name": "Bhojpuri",
+   "territories": [
+    "India",
+    "Nepal"
+   ],
+   "locales": [
+    "bho_IN",
+    "bho_NP"
+   ]
+  },
+  {
+   "code": "bi",
+   "name": "Bislama",
+   "territories": [
+    "Vanuatu"
+   ],
+   "locales": [
+    "bi_VU"
+   ]
+  },
+  {
+   "code": "bn",
+   "name": "Bangla",
+   "territories": [
+    "Bangladesh",
+    "India"
+   ],
+   "locales": [
+    "bn_BD",
+    "bn_IN"
+   ]
+  },
+  {
+   "code": "bo",
+   "name": "Tibetan",
+   "territories": [
+    "China",
+    "India"
+   ],
+   "locales": [
+    "bo_CN",
+    "bo_IN"
+   ]
+  },
+  {
+   "code": "br",
+   "name": "Breton",
+   "territories": [
+    "France"
+   ],
+   "locales": [
+    "br_FR"
+   ]
+  },
+  {
+   "code": "brx",
+   "name": "Bodo",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "brx_IN"
+   ]
+  },
+  {
+   "code": "bs",
+   "name": "Bosnian",
+   "territories": [
+    "Bosnia & Herzegovina"
+   ],
+   "locales": [
+    "bs_BA"
+   ]
+  },
+  {
+   "code": "byn",
+   "name": "Blin",
+   "territories": [
+    "Eritrea"
+   ],
+   "locales": [
+    "byn_ER"
+   ]
+  },
+  {
+   "code": "ca",
+   "name": "Catalan",
+   "territories": [
+    "Andorra",
+    "Spain",
+    "France",
+    "Italy"
+   ],
+   "locales": [
+    "ca_AD",
+    "ca_ES",
+    "ca_FR",
+    "ca_IT"
+   ]
+  },
+  {
+   "code": "ce",
+   "name": "Chechen",
+   "territories": [
+    "Russia"
+   ],
+   "locales": [
+    "ce_RU"
+   ]
+  },
+  {
+   "code": "chr",
+   "name": "Cherokee",
+   "territories": [
+    "United States"
+   ],
+   "locales": [
+    "chr_US"
+   ]
+  },
+  {
+   "code": "ckb",
+   "name": "Central Kurdish",
+   "territories": [
+    "Iraq"
+   ],
+   "locales": [
+    "ckb_IQ"
+   ]
+  },
+  {
+   "code": "cmn",
+   "name": "Mandarin Chinese",
+   "territories": [
+    "Taiwan"
+   ],
+   "locales": [
+    "cmn_TW"
+   ]
+  },
+  {
+   "code": "crh",
+   "name": "Crimean Tatar",
+   "territories": [
+    "Russian Federation",
+    "Ukraine"
+   ],
+   "locales": [
+    "crh_RU",
+    "crh_UA"
+   ]
+  },
+  {
+   "code": "cs",
+   "name": "Czech",
+   "territories": [
+    "Czech Republic"
+   ],
+   "locales": [
+    "cs_CZ"
+   ]
+  },
+  {
+   "code": "csb",
+   "name": "Kashubian",
+   "territories": [
+    "Poland"
+   ],
+   "locales": [
+    "csb_PL"
+   ]
+  },
+  {
+   "code": "cv",
+   "name": "Chuvash",
+   "territories": [
+    "Russia"
+   ],
+   "locales": [
+    "cv_RU"
+   ]
+  },
+  {
+   "code": "cy",
+   "name": "Welsh",
+   "territories": [
+    "United Kingdom"
+   ],
+   "locales": [
+    "cy_GB"
+   ]
+  },
+  {
+   "code": "da",
+   "name": "Danish",
+   "territories": [
+    "Denmark"
+   ],
+   "locales": [
+    "da_DK"
+   ]
+  },
+  {
+   "code": "de",
+   "name": "Austrian German",
+   "territories": [
+    "Austria",
+    "Belgium",
+    "Switzerland",
+    "Germany",
+    "Italy",
+    "Liechtenstein",
+    "Luxembourg"
+   ],
+   "locales": [
+    "de_AT",
+    "de_BE",
+    "de_CH",
+    "de_DE",
+    "de_IT",
+    "de_LI",
+    "de_LU"
+   ]
+  },
+  {
+   "code": "doi",
+   "name": "Dogri",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "doi_IN"
+   ]
+  },
+  {
+   "code": "dsb",
+   "name": "Lower Sorbian",
+   "territories": [
+    "Germany"
+   ],
+   "locales": [
+    "dsb_DE"
+   ]
+  },
+  {
+   "code": "dv",
+   "name": "Divehi",
+   "territories": [
+    "Maldives"
+   ],
+   "locales": [
+    "dv_MV"
+   ]
+  },
+  {
+   "code": "dz",
+   "name": "Dzongkha",
+   "territories": [
+    "Bhutan"
+   ],
+   "locales": [
+    "dz_BT"
+   ]
+  },
+  {
+   "code": "el",
+   "name": "Greek",
+   "territories": [
+    "Cyprus",
+    "Greece"
+   ],
+   "locales": [
+    "el_CY",
+    "el_GR"
+   ]
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "territories": [
+    "Antigua & Barbuda",
+    "Australia",
+    "Botswana",
+    "Canada",
+    "Denmark",
+    "United Kingdom",
+    "Hong Kong SAR China",
+    "Ireland",
+    "Israel",
+    "India",
+    "Nigeria",
+    "New Zealand",
+    "Philippines",
+    "Seychelles",
+    "Singapore",
+    "United States",
+    "South Africa",
+    "Zambia",
+    "Zimbabwe"
+   ],
+   "locales": [
+    "en_AG",
+    "en_AU",
+    "en_BW",
+    "en_CA",
+    "en_DK",
+    "en_GB",
+    "en_HK",
+    "en_IE",
+    "en_IL",
+    "en_IN",
+    "en_NG",
+    "en_NZ",
+    "en_PH",
+    "en_SC",
+    "en_SG",
+    "en_US",
+    "en_ZA",
+    "en_ZM",
+    "en_ZW"
+   ]
+  },
+  {
+   "code": "eo",
+   "name": "Esperanto",
+   "territories": [
+    "USA"
+   ],
+   "locales": [
+    "eo_US"
+   ]
+  },
+  {
+   "code": "es",
+   "name": "Spanish",
+   "territories": [
+    "Argentina",
+    "Bolivia",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "Spain",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Peru",
+    "Puerto Rico",
+    "Paraguay",
+    "El Salvador",
+    "United States",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "locales": [
+    "es_AR",
+    "es_BO",
+    "es_CL",
+    "es_CO",
+    "es_CR",
+    "es_CU",
+    "es_DO",
+    "es_EC",
+    "es_ES",
+    "es_GT",
+    "es_HN",
+    "es_MX",
+    "es_NI",
+    "es_PA",
+    "es_PE",
+    "es_PR",
+    "es_PY",
+    "es_SV",
+    "es_US",
+    "es_UY",
+    "es_VE"
+   ]
+  },
+  {
+   "code": "et",
+   "name": "Estonian",
+   "territories": [
+    "Estonia"
+   ],
+   "locales": [
+    "et_EE"
+   ]
+  },
+  {
+   "code": "eu",
+   "name": "Basque",
+   "territories": [
+    "Spain",
+    "France"
+   ],
+   "locales": [
+    "eu_ES",
+    "eu_FR"
+   ]
+  },
+  {
+   "code": "fa",
+   "name": "Persian",
+   "territories": [
+    "Iran"
+   ],
+   "locales": [
+    "fa_IR"
+   ]
+  },
+  {
+   "code": "ff",
+   "name": "Fulah",
+   "territories": [
+    "Senegal"
+   ],
+   "locales": [
+    "ff_SN"
+   ]
+  },
+  {
+   "code": "fi",
+   "name": "Finnish",
+   "territories": [
+    "Finland"
+   ],
+   "locales": [
+    "fi_FI"
+   ]
+  },
+  {
+   "code": "fil",
+   "name": "Filipino",
+   "territories": [
+    "Philippines"
+   ],
+   "locales": [
+    "fil_PH"
+   ]
+  },
+  {
+   "code": "fo",
+   "name": "Faroese",
+   "territories": [
+    "Faroe Islands"
+   ],
+   "locales": [
+    "fo_FO"
+   ]
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "territories": [
+    "Belgium",
+    "Canada",
+    "Switzerland",
+    "France",
+    "Luxembourg"
+   ],
+   "locales": [
+    "fr_BE",
+    "fr_CA",
+    "fr_CH",
+    "fr_FR",
+    "fr_LU"
+   ]
+  },
+  {
+   "code": "fur",
+   "name": "Friulian",
+   "territories": [
+    "Italy"
+   ],
+   "locales": [
+    "fur_IT"
+   ]
+  },
+  {
+   "code": "fy",
+   "name": "Western Frisian",
+   "territories": [
+    "Germany",
+    "Netherlands"
+   ],
+   "locales": [
+    "fy_DE",
+    "fy_NL"
+   ]
+  },
+  {
+   "code": "ga",
+   "name": "Irish",
+   "territories": [
+    "Ireland"
+   ],
+   "locales": [
+    "ga_IE"
+   ]
+  },
+  {
+   "code": "gbm",
+   "name": "Garhwali",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "gbm_IN"
+   ]
+  },
+  {
+   "code": "gd",
+   "name": "Scottish Gaelic",
+   "territories": [
+    "United Kingdom"
+   ],
+   "locales": [
+    "gd_GB"
+   ]
+  },
+  {
+   "code": "gez",
+   "name": "Geez",
+   "territories": [
+    "Eritrea",
+    "Ethiopia"
+   ],
+   "locales": [
+    "gez_ER",
+    "gez_ET"
+   ]
+  },
+  {
+   "code": "gl",
+   "name": "Galician",
+   "territories": [
+    "Spain"
+   ],
+   "locales": [
+    "gl_ES"
+   ]
+  },
+  {
+   "code": "gu",
+   "name": "Gujarati",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "gu_IN"
+   ]
+  },
+  {
+   "code": "gv",
+   "name": "Manx",
+   "territories": [
+    "United Kingdom"
+   ],
+   "locales": [
+    "gv_GB"
+   ]
+  },
+  {
+   "code": "ha",
+   "name": "Hausa",
+   "territories": [
+    "Nigeria"
+   ],
+   "locales": [
+    "ha_NG"
+   ]
+  },
+  {
+   "code": "hak",
+   "name": "Hakka Chinese",
+   "territories": [
+    "Taiwan"
+   ],
+   "locales": [
+    "hak_TW"
+   ]
+  },
+  {
+   "code": "he",
+   "name": "Hebrew",
+   "territories": [
+    "Israel"
+   ],
+   "locales": [
+    "he_IL"
+   ]
+  },
+  {
+   "code": "hi",
+   "name": "Hindi",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "hi_IN"
+   ]
+  },
+  {
+   "code": "hif",
+   "name": "Fiji Hindi",
+   "territories": [
+    "Fiji"
+   ],
+   "locales": [
+    "hif_FJ"
+   ]
+  },
+  {
+   "code": "hne",
+   "name": "Chhattisgarhi",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "hne_IN"
+   ]
+  },
+  {
+   "code": "hr",
+   "name": "Croatian",
+   "territories": [
+    "Croatia"
+   ],
+   "locales": [
+    "hr_HR"
+   ]
+  },
+  {
+   "code": "hsb",
+   "name": "Upper Sorbian",
+   "territories": [
+    "Germany"
+   ],
+   "locales": [
+    "hsb_DE"
+   ]
+  },
+  {
+   "code": "ht",
+   "name": "Haitian Creole",
+   "territories": [
+    "Haiti"
+   ],
+   "locales": [
+    "ht_HT"
+   ]
+  },
+  {
+   "code": "hu",
+   "name": "Hungarian",
+   "territories": [
+    "Hungary"
+   ],
+   "locales": [
+    "hu_HU"
+   ]
+  },
+  {
+   "code": "hy",
+   "name": "Armenian",
+   "territories": [
+    "Armenia"
+   ],
+   "locales": [
+    "hy_AM"
+   ]
+  },
+  {
+   "code": "ia",
+   "name": "Interlingua",
+   "territories": [
+    "France"
+   ],
+   "locales": [
+    "ia_FR"
+   ]
+  },
+  {
+   "code": "id",
+   "name": "Indonesian",
+   "territories": [
+    "Indonesia"
+   ],
+   "locales": [
+    "id_ID"
+   ]
+  },
+  {
+   "code": "ig",
+   "name": "Igbo",
+   "territories": [
+    "Nigeria"
+   ],
+   "locales": [
+    "ig_NG"
+   ]
+  },
+  {
+   "code": "ik",
+   "name": "Inupiaq",
+   "territories": [
+    "Canada"
+   ],
+   "locales": [
+    "ik_CA"
+   ]
+  },
+  {
+   "code": "is",
+   "name": "Icelandic",
+   "territories": [
+    "Iceland"
+   ],
+   "locales": [
+    "is_IS"
+   ]
+  },
+  {
+   "code": "it",
+   "name": "Italian",
+   "territories": [
+    "Switzerland",
+    "Italy"
+   ],
+   "locales": [
+    "it_CH",
+    "it_IT"
+   ]
+  },
+  {
+   "code": "iu",
+   "name": "Inuktitut",
+   "territories": [
+    "Canada"
+   ],
+   "locales": [
+    "iu_CA"
+   ]
+  },
+  {
+   "code": "ja",
+   "name": "Japanese",
+   "territories": [
+    "Japan"
+   ],
+   "locales": [
+    "ja_JP"
+   ]
+  },
+  {
+   "code": "ka",
+   "name": "Georgian",
+   "territories": [
+    "Georgia"
+   ],
+   "locales": [
+    "ka_GE"
+   ]
+  },
+  {
+   "code": "kab",
+   "name": "Kabyle",
+   "territories": [
+    "Algeria"
+   ],
+   "locales": [
+    "kab_DZ"
+   ]
+  },
+  {
+   "code": "kk",
+   "name": "Kazakh",
+   "territories": [
+    "Kazakhstan"
+   ],
+   "locales": [
+    "kk_KZ"
+   ]
+  },
+  {
+   "code": "kl",
+   "name": "Kalaallisut",
+   "territories": [
+    "Greenland"
+   ],
+   "locales": [
+    "kl_GL"
+   ]
+  },
+  {
+   "code": "km",
+   "name": "Khmer",
+   "territories": [
+    "Cambodia"
+   ],
+   "locales": [
+    "km_KH"
+   ]
+  },
+  {
+   "code": "kn",
+   "name": "Kannada",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "kn_IN"
+   ]
+  },
+  {
+   "code": "ko",
+   "name": "Korean",
+   "territories": [
+    "South Korea"
+   ],
+   "locales": [
+    "ko_KR"
+   ]
+  },
+  {
+   "code": "kok",
+   "name": "Konkani",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "kok_IN"
+   ]
+  },
+  {
+   "code": "ks",
+   "name": "Kashmiri",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "ks_IN"
+   ]
+  },
+  {
+   "code": "ku",
+   "name": "Kurdish",
+   "territories": [
+    "Türkiye"
+   ],
+   "locales": [
+    "ku_TR"
+   ]
+  },
+  {
+   "code": "kv",
+   "name": "Komi",
+   "territories": [
+    "Russia"
+   ],
+   "locales": [
+    "kv_RU"
+   ]
+  },
+  {
+   "code": "kw",
+   "name": "Cornish",
+   "territories": [
+    "United Kingdom"
+   ],
+   "locales": [
+    "kw_GB"
+   ]
+  },
+  {
+   "code": "ky",
+   "name": "Kyrgyz",
+   "territories": [
+    "Kyrgyzstan"
+   ],
+   "locales": [
+    "ky_KG"
+   ]
+  },
+  {
+   "code": "lb",
+   "name": "Luxembourgish",
+   "territories": [
+    "Luxembourg"
+   ],
+   "locales": [
+    "lb_LU"
+   ]
+  },
+  {
+   "code": "lg",
+   "name": "Ganda",
+   "territories": [
+    "Uganda"
+   ],
+   "locales": [
+    "lg_UG"
+   ]
+  },
+  {
+   "code": "li",
+   "name": "Limburgish",
+   "territories": [
+    "Belgium",
+    "Netherlands"
+   ],
+   "locales": [
+    "li_BE",
+    "li_NL"
+   ]
+  },
+  {
+   "code": "lij",
+   "name": "Ligurian",
+   "territories": [
+    "Italy"
+   ],
+   "locales": [
+    "lij_IT"
+   ]
+  },
+  {
+   "code": "ln",
+   "name": "Lingala",
+   "territories": [
+    "Democratic Republic of the Congo"
+   ],
+   "locales": [
+    "ln_CD"
+   ]
+  },
+  {
+   "code": "lo",
+   "name": "Lao",
+   "territories": [
+    "Laos"
+   ],
+   "locales": [
+    "lo_LA"
+   ]
+  },
+  {
+   "code": "lt",
+   "name": "Lithuanian",
+   "territories": [
+    "Lithuania"
+   ],
+   "locales": [
+    "lt_LT"
+   ]
+  },
+  {
+   "code": "lv",
+   "name": "Latvian",
+   "territories": [
+    "Latvia"
+   ],
+   "locales": [
+    "lv_LV"
+   ]
+  },
+  {
+   "code": "lzh",
+   "name": "Literary Chinese",
+   "territories": [
+    "Taiwan"
+   ],
+   "locales": [
+    "lzh_TW"
+   ]
+  },
+  {
+   "code": "mag",
+   "name": "Magahi",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "mag_IN"
+   ]
+  },
+  {
+   "code": "mai",
+   "name": "Maithili",
+   "territories": [
+    "India",
+    "Nepal"
+   ],
+   "locales": [
+    "mai_IN",
+    "mai_NP"
+   ]
+  },
+  {
+   "code": "mfe",
+   "name": "Morisyen",
+   "territories": [
+    "Mauritius"
+   ],
+   "locales": [
+    "mfe_MU"
+   ]
+  },
+  {
+   "code": "mg",
+   "name": "Malagasy",
+   "territories": [
+    "Madagascar"
+   ],
+   "locales": [
+    "mg_MG"
+   ]
+  },
+  {
+   "code": "mhr",
+   "name": "Meadow Mari",
+   "territories": [
+    "Russia"
+   ],
+   "locales": [
+    "mhr_RU"
+   ]
+  },
+  {
+   "code": "mi",
+   "name": "Maori",
+   "territories": [
+    "New Zealand"
+   ],
+   "locales": [
+    "mi_NZ"
+   ]
+  },
+  {
+   "code": "miq",
+   "name": "Miskito",
+   "territories": [
+    "Nicaragua"
+   ],
+   "locales": [
+    "miq_NI"
+   ]
+  },
+  {
+   "code": "mjw",
+   "name": "Karbi",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "mjw_IN"
+   ]
+  },
+  {
+   "code": "mk",
+   "name": "Macedonian",
+   "territories": [
+    "Macedonia"
+   ],
+   "locales": [
+    "mk_MK"
+   ]
+  },
+  {
+   "code": "ml",
+   "name": "Malayalam",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "ml_IN"
+   ]
+  },
+  {
+   "code": "mn",
+   "name": "Mongolian",
+   "territories": [
+    "Mongolia"
+   ],
+   "locales": [
+    "mn_MN"
+   ]
+  },
+  {
+   "code": "mni",
+   "name": "Manipuri",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "mni_IN"
+   ]
+  },
+  {
+   "code": "mnw",
+   "name": "Mon",
+   "territories": [
+    "Myanmar"
+   ],
+   "locales": [
+    "mnw_MM"
+   ]
+  },
+  {
+   "code": "mr",
+   "name": "Marathi",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "mr_IN"
+   ]
+  },
+  {
+   "code": "ms",
+   "name": "Malay",
+   "territories": [
+    "Malaysia"
+   ],
+   "locales": [
+    "ms_MY"
+   ]
+  },
+  {
+   "code": "mt",
+   "name": "Maltese",
+   "territories": [
+    "malta"
+   ],
+   "locales": [
+    "mt_MT"
+   ]
+  },
+  {
+   "code": "my",
+   "name": "Burmese",
+   "territories": [
+    "Myanmar (Burma)"
+   ],
+   "locales": [
+    "my_MM"
+   ]
+  },
+  {
+   "code": "nan",
+   "name": "Min Nan Chinese",
+   "territories": [
+    "Taiwan"
+   ],
+   "locales": [
+    "nan_TW"
+   ]
+  },
+  {
+   "code": "nb",
+   "name": "Norwegian Bokmål",
+   "territories": [
+    "Norway"
+   ],
+   "locales": [
+    "nb_NO"
+   ]
+  },
+  {
+   "code": "nds",
+   "name": "Low German",
+   "territories": [
+    "Germany",
+    "Netherlands"
+   ],
+   "locales": [
+    "nds_DE",
+    "nds_NL"
+   ]
+  },
+  {
+   "code": "ne",
+   "name": "Nepali",
+   "territories": [
+    "Nepal"
+   ],
+   "locales": [
+    "ne_NP"
+   ]
+  },
+  {
+   "code": "nhn",
+   "name": "Central Nahuatl",
+   "territories": [
+    "Mexico"
+   ],
+   "locales": [
+    "nhn_MX"
+   ]
+  },
+  {
+   "code": "niu",
+   "name": "Niuean",
+   "territories": [
+    "Niue",
+    "New Zealand"
+   ],
+   "locales": [
+    "niu_NU",
+    "niu_NZ"
+   ]
+  },
+  {
+   "code": "nl",
+   "name": "Dutch",
+   "territories": [
+    "Aruba",
+    "Belgium",
+    "Netherlands"
+   ],
+   "locales": [
+    "nl_AW",
+    "nl_BE",
+    "nl_NL"
+   ]
+  },
+  {
+   "code": "nn",
+   "name": "Norwegian Nynorsk",
+   "territories": [
+    "Norway"
+   ],
+   "locales": [
+    "nn_NO"
+   ]
+  },
+  {
+   "code": "nr",
+   "name": "South Ndebele",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "nr_ZA"
+   ]
+  },
+  {
+   "code": "nso",
+   "name": "Northern Sotho",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "nso_ZA"
+   ]
+  },
+  {
+   "code": "oc",
+   "name": "Occitan",
+   "territories": [
+    "France"
+   ],
+   "locales": [
+    "oc_FR"
+   ]
+  },
+  {
+   "code": "om",
+   "name": "Oromo",
+   "territories": [
+    "Ethiopia",
+    "Kenya"
+   ],
+   "locales": [
+    "om_ET",
+    "om_KE"
+   ]
+  },
+  {
+   "code": "or",
+   "name": "Odia",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "or_IN"
+   ]
+  },
+  {
+   "code": "os",
+   "name": "Ossetic",
+   "territories": [
+    "Russia"
+   ],
+   "locales": [
+    "os_RU"
+   ]
+  },
+  {
+   "code": "pa",
+   "name": "Punjabi",
+   "territories": [
+    "India",
+    "Pakistan"
+   ],
+   "locales": [
+    "pa_IN",
+    "pa_PK"
+   ]
+  },
+  {
+   "code": "pap",
+   "name": "Papiamento",
+   "territories": [
+    "Aruba",
+    "Curaçao"
+   ],
+   "locales": [
+    "pap_AW",
+    "pap_CW"
+   ]
+  },
+  {
+   "code": "pl",
+   "name": "Polish",
+   "territories": [
+    "Poland"
+   ],
+   "locales": [
+    "pl_PL"
+   ]
+  },
+  {
+   "code": "ps",
+   "name": "Pashto",
+   "territories": [
+    "Afghanistan"
+   ],
+   "locales": [
+    "ps_AF"
+   ]
+  },
+  {
+   "code": "pt",
+   "name": "Brazilian Portuguese",
+   "territories": [
+    "Brazil",
+    "Portugal"
+   ],
+   "locales": [
+    "pt_BR",
+    "pt_PT"
+   ]
+  },
+  {
+   "code": "quz",
+   "name": "Cusco Quechua",
+   "territories": [
+    "Peru"
+   ],
+   "locales": [
+    "quz_PE"
+   ]
+  },
+  {
+   "code": "raj",
+   "name": "Rajasthani",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "raj_IN"
+   ]
+  },
+  {
+   "code": "rif",
+   "name": "Tarifit",
+   "territories": [
+    "Morocco"
+   ],
+   "locales": [
+    "rif_MA"
+   ]
+  },
+  {
+   "code": "ro",
+   "name": "Romanian",
+   "territories": [
+    "Romania"
+   ],
+   "locales": [
+    "ro_RO"
+   ]
+  },
+  {
+   "code": "ru",
+   "name": "Russian",
+   "territories": [
+    "Russia",
+    "Ukraine"
+   ],
+   "locales": [
+    "ru_RU",
+    "ru_UA"
+   ]
+  },
+  {
+   "code": "rw",
+   "name": "Kinyarwanda",
+   "territories": [
+    "Rwanda"
+   ],
+   "locales": [
+    "rw_RW"
+   ]
+  },
+  {
+   "code": "sa",
+   "name": "Sanskrit",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "sa_IN"
+   ]
+  },
+  {
+   "code": "sah",
+   "name": "Sakha",
+   "territories": [
+    "Russian Federation"
+   ],
+   "locales": [
+    "sah_RU"
+   ]
+  },
+  {
+   "code": "sat",
+   "name": "Santali",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "sat_IN"
+   ]
+  },
+  {
+   "code": "sc",
+   "name": "Sardinian",
+   "territories": [
+    "Italy"
+   ],
+   "locales": [
+    "sc_IT"
+   ]
+  },
+  {
+   "code": "sd",
+   "name": "Sindhi",
+   "territories": [
+    "India",
+    "Pakistan"
+   ],
+   "locales": [
+    "sd_IN",
+    "sd_PK"
+   ]
+  },
+  {
+   "code": "se",
+   "name": "Northern Sami",
+   "territories": [
+    "Norway"
+   ],
+   "locales": [
+    "se_NO"
+   ]
+  },
+  {
+   "code": "sgs",
+   "name": "Samogitian",
+   "territories": [
+    "Lithuania"
+   ],
+   "locales": [
+    "sgs_LT"
+   ]
+  },
+  {
+   "code": "shn",
+   "name": "Shan",
+   "territories": [
+    "Myanmar"
+   ],
+   "locales": [
+    "shn_MM"
+   ]
+  },
+  {
+   "code": "shs",
+   "name": "Shuswap",
+   "territories": [
+    "Canada"
+   ],
+   "locales": [
+    "shs_CA"
+   ]
+  },
+  {
+   "code": "si",
+   "name": "Sinhala",
+   "territories": [
+    "Sri Lanka"
+   ],
+   "locales": [
+    "si_LK"
+   ]
+  },
+  {
+   "code": "sid",
+   "name": "Sidamo",
+   "territories": [
+    "Ethiopia"
+   ],
+   "locales": [
+    "sid_ET"
+   ]
+  },
+  {
+   "code": "sk",
+   "name": "Slovak",
+   "territories": [
+    "Slovakia"
+   ],
+   "locales": [
+    "sk_SK"
+   ]
+  },
+  {
+   "code": "sl",
+   "name": "Slovenian",
+   "territories": [
+    "Slovenia"
+   ],
+   "locales": [
+    "sl_SI"
+   ]
+  },
+  {
+   "code": "sm",
+   "name": "Samoan",
+   "territories": [
+    "Samoa"
+   ],
+   "locales": [
+    "sm_WS"
+   ]
+  },
+  {
+   "code": "so",
+   "name": "Somali",
+   "territories": [
+    "Djibouti",
+    "Ethiopia",
+    "Kenya",
+    "Somalia"
+   ],
+   "locales": [
+    "so_DJ",
+    "so_ET",
+    "so_KE",
+    "so_SO"
+   ]
+  },
+  {
+   "code": "sq",
+   "name": "Albanian",
+   "territories": [
+    "Albania",
+    "Macedonia"
+   ],
+   "locales": [
+    "sq_AL",
+    "sq_MK"
+   ]
+  },
+  {
+   "code": "sr",
+   "name": "Serbian",
+   "territories": [
+    "Montenegro",
+    "Serbia"
+   ],
+   "locales": [
+    "sr_ME",
+    "sr_RS"
+   ]
+  },
+  {
+   "code": "ss",
+   "name": "Swati",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "ss_ZA"
+   ]
+  },
+  {
+   "code": "ssy",
+   "name": "Saho",
+   "territories": [
+    "Eritrea"
+   ],
+   "locales": [
+    "ssy_ER"
+   ]
+  },
+  {
+   "code": "st",
+   "name": "Southern Sotho",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "st_ZA"
+   ]
+  },
+  {
+   "code": "su",
+   "name": "Sundanese",
+   "territories": [
+    "Indonesia"
+   ],
+   "locales": [
+    "su_ID"
+   ]
+  },
+  {
+   "code": "sv",
+   "name": "Swedish",
+   "territories": [
+    "Finland",
+    "Sweden"
+   ],
+   "locales": [
+    "sv_FI",
+    "sv_SE"
+   ]
+  },
+  {
+   "code": "sw",
+   "name": "Swahili",
+   "territories": [
+    "Kenya",
+    "Tanzania"
+   ],
+   "locales": [
+    "sw_KE",
+    "sw_TZ"
+   ]
+  },
+  {
+   "code": "szl",
+   "name": "Silesian",
+   "territories": [
+    "Poland"
+   ],
+   "locales": [
+    "szl_PL"
+   ]
+  },
+  {
+   "code": "ta",
+   "name": "Tamil",
+   "territories": [
+    "India",
+    "Sri Lanka"
+   ],
+   "locales": [
+    "ta_IN",
+    "ta_LK"
+   ]
+  },
+  {
+   "code": "tcy",
+   "name": "Tulu",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "tcy_IN"
+   ]
+  },
+  {
+   "code": "te",
+   "name": "Telugu",
+   "territories": [
+    "India"
+   ],
+   "locales": [
+    "te_IN"
+   ]
+  },
+  {
+   "code": "tg",
+   "name": "Tajik",
+   "territories": [
+    "Tajikistan"
+   ],
+   "locales": [
+    "tg_TJ"
+   ]
+  },
+  {
+   "code": "th",
+   "name": "Thai",
+   "territories": [
+    "Thailand"
+   ],
+   "locales": [
+    "th_TH"
+   ]
+  },
+  {
+   "code": "the",
+   "name": "Chitwania Tharu",
+   "territories": [
+    "Nepal"
+   ],
+   "locales": [
+    "the_NP"
+   ]
+  },
+  {
+   "code": "ti",
+   "name": "Tigrinya",
+   "territories": [
+    "Eritrea",
+    "Ethiopia"
+   ],
+   "locales": [
+    "ti_ER",
+    "ti_ET"
+   ]
+  },
+  {
+   "code": "tig",
+   "name": "Tigre",
+   "territories": [
+    "Eritrea"
+   ],
+   "locales": [
+    "tig_ER"
+   ]
+  },
+  {
+   "code": "tk",
+   "name": "Turkmen",
+   "territories": [
+    "Turkmenistan"
+   ],
+   "locales": [
+    "tk_TM"
+   ]
+  },
+  {
+   "code": "tl",
+   "name": "Tagalog",
+   "territories": [
+    "Philippines"
+   ],
+   "locales": [
+    "tl_PH"
+   ]
+  },
+  {
+   "code": "tn",
+   "name": "Tswana",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "tn_ZA"
+   ]
+  },
+  {
+   "code": "to",
+   "name": "Tongan",
+   "territories": [
+    "Tonga"
+   ],
+   "locales": [
+    "to_TO"
+   ]
+  },
+  {
+   "code": "tpi",
+   "name": "Tok Pisin",
+   "territories": [
+    "Papua New Guinea"
+   ],
+   "locales": [
+    "tpi_PG"
+   ]
+  },
+  {
+   "code": "tr",
+   "name": "Turkish",
+   "territories": [
+    "Cyprus",
+    "Türkiye"
+   ],
+   "locales": [
+    "tr_CY",
+    "tr_TR"
+   ]
+  },
+  {
+   "code": "ts",
+   "name": "Tsonga",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "ts_ZA"
+   ]
+  },
+  {
+   "code": "tt",
+   "name": "Tatar",
+   "territories": [
+    "Russia"
+   ],
+   "locales": [
+    "tt_RU"
+   ]
+  },
+  {
+   "code": "ug",
+   "name": "Uyghur",
+   "territories": [
+    "China"
+   ],
+   "locales": [
+    "ug_CN"
+   ]
+  },
+  {
+   "code": "uk",
+   "name": "Ukrainian",
+   "territories": [
+    "Ukraine"
+   ],
+   "locales": [
+    "uk_UA"
+   ]
+  },
+  {
+   "code": "unm",
+   "name": "Unami Delaware",
+   "territories": [
+    "United States"
+   ],
+   "locales": [
+    "unm_US"
+   ]
+  },
+  {
+   "code": "ur",
+   "name": "Urdu",
+   "territories": [
+    "India",
+    "Pakistan"
+   ],
+   "locales": [
+    "ur_IN",
+    "ur_PK"
+   ]
+  },
+  {
+   "code": "uz",
+   "name": "Uzbek",
+   "territories": [
+    "Uzbekistan"
+   ],
+   "locales": [
+    "uz_UZ"
+   ]
+  },
+  {
+   "code": "ve",
+   "name": "Venda",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "ve_ZA"
+   ]
+  },
+  {
+   "code": "vi",
+   "name": "Vietnamese",
+   "territories": [
+    "Vietnam"
+   ],
+   "locales": [
+    "vi_VN"
+   ]
+  },
+  {
+   "code": "wa",
+   "name": "Walloon",
+   "territories": [
+    "Belgium"
+   ],
+   "locales": [
+    "wa_BE"
+   ]
+  },
+  {
+   "code": "wae",
+   "name": "Walser",
+   "territories": [
+    "Switzerland"
+   ],
+   "locales": [
+    "wae_CH"
+   ]
+  },
+  {
+   "code": "wal",
+   "name": "Wolaytta",
+   "territories": [
+    "Ethiopia"
+   ],
+   "locales": [
+    "wal_ET"
+   ]
+  },
+  {
+   "code": "wo",
+   "name": "Wolof",
+   "territories": [
+    "Senegal"
+   ],
+   "locales": [
+    "wo_SN"
+   ]
+  },
+  {
+   "code": "xh",
+   "name": "Xhosa",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "xh_ZA"
+   ]
+  },
+  {
+   "code": "yi",
+   "name": "Yiddish",
+   "territories": [
+    "United States"
+   ],
+   "locales": [
+    "yi_US"
+   ]
+  },
+  {
+   "code": "yo",
+   "name": "Yoruba",
+   "territories": [
+    "Nigeria"
+   ],
+   "locales": [
+    "yo_NG"
+   ]
+  },
+  {
+   "code": "yue",
+   "name": "Cantonese",
+   "territories": [
+    "Hong Kong SAR China"
+   ],
+   "locales": [
+    "yue_HK"
+   ]
+  },
+  {
+   "code": "yuw",
+   "name": "Yau",
+   "territories": [
+    "Papua New Guinea"
+   ],
+   "locales": [
+    "yuw_PG"
+   ]
+  },
+  {
+   "code": "zgh",
+   "name": "Moroccan Tamazight",
+   "territories": [
+    "Morocco"
+   ],
+   "locales": [
+    "zgh_MA"
+   ]
+  },
+  {
+   "code": "zh",
+   "name": "Chinese",
+   "territories": [
+    "China",
+    "Hong Kong SAR China",
+    "Singapore",
+    "Taiwan"
+   ],
+   "locales": [
+    "zh_CN",
+    "zh_HK",
+    "zh_SG",
+    "zh_TW"
+   ]
+  },
+  {
+   "code": "zu",
+   "name": "Zulu",
+   "territories": [
+    "South Africa"
+   ],
+   "locales": [
+    "zu_ZA"
+   ]
+  }
+ ]
+}

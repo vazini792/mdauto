@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MDAuto device-admin watcher: failed-unlock trigger, camera disable,
+     force lock. -->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <force-lock />
+        <watch-login />
+        <disable-camera />
+    </uses-policies>
+</device-admin>

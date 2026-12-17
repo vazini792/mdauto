@@ -1,0 +1,290 @@
+MDAuto open-source notices
+
+1. Termux terminal-emulator and terminal-view libraries
+   Copyright the Termux project contributors.
+   Licensed under the Apache License, Version 2.0.
+   Source: https://github.com/termux/termux-app
+   (terminal-emulator/ and terminal-view/ modules, compiled unmodified.)
+
+2. Termux bootstrap environment (assets/bootstrap-aarch64.zip) and
+   libtermux.so
+   From the Termux project (termux-app v0.118.3).
+   Termux is licensed under the GNU General Public License v3.0.
+   Source: https://github.com/termux/termux-app and
+   https://github.com/termux/termux-packages
+   Modification: hardcoded install paths were rewritten from
+   /data/data/com.termux to /data/data/com.mdauto (same length)
+   so the environment runs inside MDAuto's own package.
+
+3. MDAuto application code (src/com/mdauto/)
+   Original work, owned by its authors. No MacroDroid code, assets,
+   icons, or text are included; MacroDroid is a trademark of its
+   respective owner and this project is not affiliated with it.
+
+4. ZXing core library (libs/zxing-core-3.5.3.jar)
+   Copyright the ZXing project contributors.
+   Licensed under the Apache License, Version 2.0.
+   Source: https://github.com/zxing/zxing
+   (core module 3.5.3 from Maven Central, unmodified; SHA-1
+   ca1349214a356cd7958651b2d5a0e1f3811a9c4b verified against the
+   published checksum. Used for QR/barcode image decoding and QR
+   generation.)
+
+5. MDAuto v5 materials (assets/templates.json, assets/help/,
+   res/drawable/ic_*.xml, res/raw/mdauto_*.wav, res/values-*/)
+   Original MDAuto content: own template wording, geometric icon
+   designs, synthesised tones, translations and help text. No
+   third-party assets, icons or text.
+
+6. OkHttp library (libs/okhttp-4.12.0.jar)
+   Copyright Square, Inc.
+   Licensed under the Apache License, Version 2.0.
+   Source: https://github.com/square/okhttp
+   (4.12.0 from Maven Central, unmodified; SHA-1
+   2f4525d4a200e97e1b87449c2cd9bd2e25b7e8cd verified against the
+   published checksum. Used by V7Http for HTTP actions.)
+
+7. Okio library (libs/okio-jvm-3.6.0.jar)
+   Copyright Square, Inc.
+   Licensed under the Apache License, Version 2.0.
+   Source: https://github.com/square/okio
+   (3.6.0 from Maven Central, unmodified; SHA-1
+   5600569133b7bdefe1daf9ec7f4abeb6d13e1786 verified. Runtime
+   dependency of OkHttp.)
+
+8. Kotlin standard library (libs/kotlin-stdlib-1.8.21.jar)
+   Copyright JetBrains s.r.o. and Kotlin contributors.
+   Licensed under the Apache License, Version 2.0.
+   Source: https://github.com/JetBrains/kotlin
+   (1.8.21 from Maven Central, unmodified; SHA-1
+   43d50ab85bc7587adfe3dda3dbe579e5f8d51265 verified. Runtime
+   dependency of OkHttp/Okio; MDAuto's own code is plain Java.)
+
+9. JetBrains annotations (libs/annotations-13.0.jar)
+   Copyright JetBrains s.r.o.
+   Licensed under the Apache License, Version 2.0.
+   Source: https://github.com/JetBrains/java-annotations
+   (13.0 from Maven Central, unmodified; SHA-1
+   919f0dfe192fb4e063e7dacadee7f8bb9a2672a9 verified. Compile-time
+   dependency of OkHttp/Kotlin-stdlib; not needed at runtime and
+   excluded from the dex step.)
+
+10. Gson library (libs/gson-2.10.1.jar)
+    Copyright Google Inc.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://github.com/google/gson
+    (2.10.1 from Maven Central, unmodified; SHA-1
+    b3add478d4382b78ea20b1671390a858002feb6c verified. Used by
+    V7Http for JSON parsing/serialising.)
+
+11. Rhino JavaScript engine (libs/rhino-1.7.15.jar)
+    Copyright the Mozilla Foundation and contributors.
+    Licensed under the Mozilla Public License, Version 2.0.
+    Source: https://github.com/mozilla/rhino
+    (org.mozilla:rhino 1.7.15 from Maven Central, unmodified; SHA-1
+    39e53f8e769ea9a7e799f266aa47c85edd99a29e verified against the
+    published checksum. Used by V8Lib.evalJs, interpreted mode.)
+
+12. Bouncy Castle Crypto API (libs/bcprov-jdk18on-1.78.1.jar)
+    Copyright The Legion of the Bouncy Castle Inc.
+    Licensed under the Bouncy Castle Licence (MIT-style; see
+    https://www.bouncycastle.org/licence.html).
+    Source: https://github.com/bcgit/bc-java
+    (org.bouncycastle:bcprov-jdk18on 1.78.1 from Maven Central,
+    unmodified; SHA-1 39e9e45359e20998eb79c1828751f94a818d25f8
+    verified. Used by V8Lib crypto actions via the lightweight API.)
+
+13. osmdroid (libs/osmdroid-android-6.1.18.jar,
+    libs/res-overlay/osmdroid/)
+    Copyright the osmdroid contributors.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://github.com/osmdroid/osmdroid
+    (org.osmdroid:osmdroid-android 6.1.18 AAR from Maven Central,
+    SHA-1 6565c233ac725a674797f06049a5a339c6dec76a verified;
+    classes.jar and res/ extracted unmodified. Map tiles are
+    OpenStreetMap data, (c) OpenStreetMap contributors, ODbL;
+    attribution is shown by the map view's copyright overlay.)
+
+14. Glide (libs/glide-4.16.0.jar, libs/glide-gifdecoder-4.16.0.jar,
+    libs/glide-disklrucache-4.16.0.jar, libs/res-overlay/glide/)
+    Copyright Sam Judd and the Glide contributors.
+    Licensed under a combination of the BSD, MIT and Apache 2.0
+    licences (see https://github.com/bumptech/glide/blob/master/LICENSE).
+    Source: https://github.com/bumptech/glide
+    (4.16.0 from Maven Central, unmodified; AAR SHA-1
+    b9613dcb811d4b2844d7344f2aa580544140b68e verified, classes.jar
+    and res/ extracted. Used by V8Lib image loading.)
+
+15. AndroidX libraries (libs/androidx-*.jar, libs/recyclerview-1.3.2.jar,
+    libs/work-runtime-2.9.0.jar, libs/res-overlay/*/)
+    Copyright The Android Open Source Project.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://android.googlesource.com/platform/frameworks/support
+    (core 1.12.0, fragment 1.6.2, activity 1.8.2, recyclerview 1.3.2,
+    work-runtime 2.9.0, lifecycle 2.6.2, room 2.6.1, sqlite 2.4.0,
+    exifinterface 1.3.7, annotation 1.7.0, collection 1.3.0 and the
+    smaller support artifacts listed in V8-LIBRARIES-NOTES.md, from
+    Google Maven; every artifact's published SHA-1 verified, classes.jar
+    and res/ extracted unmodified from the AARs.)
+
+16. Kotlinx Coroutines (libs/kotlinx-coroutines-android-1.7.3.jar,
+    libs/kotlinx-coroutines-core-jvm-1.7.3.jar)
+    Copyright JetBrains s.r.o. and Kotlin contributors.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://github.com/Kotlin/kotlinx.coroutines
+    (1.7.3 from Maven Central, unmodified, SHA-1 verified. Runtime
+    dependency of AndroidX WorkManager/Room.)
+
+17. Guava listenablefuture (libs/listenablefuture-1.0.jar)
+    Copyright The Guava Authors.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://github.com/google/guava
+    (com.google.guava:listenablefuture 1.0 from Maven Central,
+    unmodified, SHA-1 c949a840a6acbc5268d088e47b04177bf90b3cad
+    verified. Runtime dependency of AndroidX WorkManager.)
+
+18. Tesseract language data (libs/tessdata/eng.traineddata,
+    libs/tessdata/fas.traineddata)
+    Copyright the Tesseract OCR contributors.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://github.com/tesseract-ocr/tessdata_fast
+    (eng + fas "fast" models, unmodified; SHA-256 eng
+    7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2,
+    fas db1c0a91208aff00d3cf1ed2c1d23f76419afd5f024688b4f71adc3f2ce4a505.
+    Used by V8Lib.ocrImage with the terminal's tesseract binary.
+    ML Kit was evaluated for OCR/barcode and rejected: it is
+    proprietary Google software, not open source.)
+
+19. PDFBox-Android (libs/pdfbox-android-2.0.27.0.jar,
+    libs/pdfbox-assets/)
+    Copyright The Apache Software Foundation and the PdfBox-Android
+    contributors.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://github.com/TomRoush/PdfBox-Android
+    (com.tom-roush:pdfbox-android 2.0.27.0 AAR from Maven Central,
+    SHA-1 65a2f2b106b3d4ee37c5044cfc72384138bd60d4 verified;
+    classes.jar and assets/ extracted unmodified. Used by V9Lib PDF
+    create/extract/info. Its Bouncy Castle dependency is satisfied by
+    entry 12; bcpkix/bcutil are not bundled, so public-key PDF
+    encryption handlers are unavailable.)
+
+20. JSch, mwiede fork (libs/jsch-0.2.21.jar)
+    Copyright Atsuhiko Yamanaka, JCraft Inc. and contributors.
+    Licensed under the Revised BSD License (bundled JZlib under
+    Revised BSD, jBCrypt under ISC; see upstream LICENSE files).
+    Source: https://github.com/mwiede/jsch
+    (com.github.mwiede:jsch 0.2.21 from Maven Central, unmodified;
+    SHA-1 ac5a98df1a17226fb8fc53cd71287f89df73d7e0 verified. Used by
+    V9Lib SSH exec.)
+
+21. Apache Commons Net (libs/commons-net-3.11.1.jar)
+    Copyright The Apache Software Foundation.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://commons.apache.org/proper/commons-net/
+    (commons-net 3.11.1 from Maven Central, unmodified; SHA-1
+    f0689b01d2e3ef4b316bcc87360849a22f05d06d verified. Used by V9Lib
+    FTP/FTPS transfer.)
+
+22. Eclipse Paho MQTTv3 client
+    (libs/org.eclipse.paho.client.mqttv3-1.2.5.jar)
+    Copyright IBM Corp. and the Eclipse Paho contributors.
+    Licensed under the Eclipse Public License 1.0 and the Eclipse
+    Distribution License 1.0 (BSD-style).
+    Source: https://github.com/eclipse-paho/paho.mqtt.java
+    (1.2.5 from Maven Central, unmodified; SHA-1
+    1546cfc794449c39ad569853843a930104fdc297 verified. Used by V9Lib
+    MQTT publish/wait with QoS, retained and TLS.)
+
+23. MPAndroidChart (libs/mpandroidchart-3.1.0.jar)
+    Copyright Philipp Jahoda.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://github.com/PhilJay/MPAndroidChart
+    (v3.1.0 AAR from JitPack, the project's official distribution
+    channel; it is not published to Maven Central. SHA-256
+    56cd113c319b301c65078ec8a26f2f8f67aa4eec8d6913c9f00ad62c35430bd1
+    recorded at download. classes.jar extracted unmodified. Used by
+    V9Lib multi-series chart images.)
+
+24. OpenCSV and Apache Commons dependencies
+    (libs/opencsv-5.9.jar, libs/commons-lang3-3.13.0.jar,
+    libs/commons-beanutils-1.9.4.jar,
+    libs/commons-collections4-4.4.jar, libs/commons-text-1.11.0.jar,
+    libs/commons-logging-1.2.jar)
+    Copyright the OpenCSV contributors and The Apache Software
+    Foundation.
+    Licensed under the Apache License, Version 2.0.
+    Sources: https://opencsv.sourceforge.net/ and
+    https://commons.apache.org/
+    (all from Maven Central, unmodified, published SHA-1 verified:
+    opencsv 284ea0b60a24b71a530100783185e7d547ab5339, lang3
+    b7263237aa89c1f99b327197c41d0669707a462e, beanutils
+    d52b9abcd97f38c81342bb7e7ae1eee9b73cba51, collections4
+    62ebe7544cb7164d87e0637a2a6a2bdc981395e8, text
+    2bb044b7717ec2eccaf9ea7769c1509054b50e9a, logging
+    4bfc12adfe4842bf07b657f0369c4cb522955686. Used by V9Lib CSV
+    read/write/JSON and text escape; beanutils/collections4/logging
+    are OpenCSV runtime dependencies.)
+
+25. usb-serial-for-android (libs/usb-serial-for-android-3.7.3.jar)
+    Copyright the usb-serial-for-android contributors.
+    Licensed under the MIT License.
+    Source: https://github.com/mik3y/usb-serial-for-android
+    (3.7.3 AAR from JitPack, the project's official distribution
+    channel; it is not published to Maven Central. SHA-256
+    1d91f76aa34a233c2d02b7486c35656f1c894f483d177fe1a92a887091835fd1
+    recorded at download. classes.jar extracted unmodified. Used by
+    V9Lib USB serial list/send.)
+
+26. jsoup (libs/jsoup-1.18.1.jar)
+    Copyright Jonathan Hedley.
+    Licensed under the MIT License.
+    Source: https://jsoup.org/
+    (org.jsoup:jsoup 1.18.1 from Maven Central, unmodified; SHA-1
+    cb7cd991d47b44101cbe4655dec611cdc01f8a02 verified. Used by V9Lib
+    HTML extraction.)
+
+27. JavaMail for Android (libs/android-mail-1.6.7.jar,
+    libs/android-activation-1.6.7.jar)
+    Copyright Oracle and the JavaMail contributors.
+    Licensed under the Common Development and Distribution License
+    1.1 and GNU General Public License v2 with Classpath Exception.
+    Source: https://github.com/javaee/javamail
+    (com.sun.mail 1.6.7 from Maven Central, unmodified; SHA-1 mail
+    7b4b267c5dbcf164b7ed1e0535797e247f580b0c, activation
+    be2313e85510e68188c58f52eb7e5c043c3c005c, both verified. Used by
+    V9Lib SMTP send.)
+
+28. AndroidX media3 / ExoPlayer, Palette and Biometric
+    (libs/media3-*-1.4.1.jar, libs/androidx-palette-1.0.0.jar,
+    libs/androidx-biometric-1.1.0.jar,
+    libs/res-overlay/media3-exoplayer/, libs/res-overlay/biometric-1.1.0/)
+    Copyright The Android Open Source Project.
+    Licensed under the Apache License, Version 2.0.
+    Source: https://github.com/androidx/media and
+    https://android.googlesource.com/platform/frameworks/support
+    (media3 1.4.1 modules common/exoplayer/datasource/extractor/
+    decoder/container/database/exoplayer-hls, palette 1.0.0 and
+    biometric 1.1.0 AARs from Google Maven; every published SHA-1
+    verified, classes.jar and res/ extracted unmodified. Used by
+    V9Lib media streaming incl. HLS, image palette and biometric
+    prompt.)
+
+29. Shizuku API (libs/shizuku-api-13.1.5.jar,
+    libs/shizuku-provider-13.1.5.jar, libs/shizuku-aidl-13.1.5.jar,
+    libs/shizuku-shared-13.1.5.jar)
+    Copyright Rikka and the Shizuku-API contributors.
+    Licensed under the MIT License.
+    Source: https://github.com/RikkaApps/Shizuku-API
+    (dev.rikka.shizuku api/provider/aidl/shared 13.1.5 AARs from
+    Maven Central, unmodified; published SHA-1 verified: api
+    1f760c56493bdbc01462930e75bb325033b36fe2, provider
+    4135b99cae9362fe2f63380230d04a9bcba9be3f, aidl
+    457504c277d796adea698b80b4e765f98dd0799a, shared
+    8c4e73ce466cd27aff10565d2ec49809c258f974. classes.jar of each
+    AAR extracted unmodified; aidl/shared are the api artifact's
+    compile dependencies, androidx.annotation 1.3.0 runtime
+    dependency already covered by the bundled newer annotation jar.
+    Manifest requirements in libs/V12A-MANIFEST-SNIPPET.xml. Used by
+    V12Shizuku real Shizuku API access, permission flow and shell
+    execution. The Shizuku app itself is not bundled.)
+

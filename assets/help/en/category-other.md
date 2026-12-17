@@ -1,0 +1,166 @@
+# Other
+
+MDAuto category guide: 0 triggers, 0 actions, 78 constraints. Parameters follow the editor hints; {variables} work in text parameters.
+
+## Constraints
+
+- **Time between** (`time_range`) — Constraint — blocks the macro unless this holds: Time between. Configure it with: HH:MM-HH:MM, e.g. 22:00-07:00 (overnight ok).
+- **Battery at least %** (`battery_gte`) — Add this constraint to allow the macro only when: Battery at least %. Parameter: Percent, e.g. 50.
+- **Battery at most %** (`battery_lte`) — Constraint — blocks the macro unless this holds: Battery at most %. Configure it with: Percent, e.g. 50.
+- **Wi-Fi connected** (`wifi_connected`) — The macro runs only if this is true at trigger time: Wi-Fi connected. Setup: No parameter needed.
+- **Wi-Fi not connected** (`wifi_disconnected`) — Add this constraint to allow the macro only when: Wi-Fi not connected. Parameter: No parameter needed.
+- **Screen on** (`screen_on`) — Add this constraint to allow the macro only when: Screen on. Parameter: No parameter needed.
+- **Screen off** (`screen_off`) — The macro runs only if this is true at trigger time: Screen off. Setup: No parameter needed.
+- **Charging** (`charging`) — Constraint — blocks the macro unless this holds: Charging. Configure it with: No parameter needed.
+- **Not charging** (`not_charging`) — Constraint — blocks the macro unless this holds: Not charging. Configure it with: No parameter needed.
+- **Variable compares** (`var_compare`) — The macro runs only if this is true at trigger time: Variable compares. Setup: name|op|value, op: == != contains > < >= <=.
+- **Day of week** (`day_of_week`) — The macro runs only if this is true at trigger time: Day of week. Setup: Days, e.g. Mon,Tue,Wed,Thu,Fri.
+- **Device locked** (`device_locked`) — Constraint — blocks the macro unless this holds: Device locked. Configure it with: No parameter needed.
+- **Device unlocked** (`device_unlocked`) — The macro runs only if this is true at trigger time: Device unlocked. Setup: No parameter needed.
+- **Bluetooth connected** (`bt_connected`) — Add this constraint to allow the macro only when: Bluetooth connected. Parameter: Optional: device name contains.
+- **Headphones connected** (`headphones_connected`) — The macro runs only if this is true at trigger time: Headphones connected. Setup: No parameter needed.
+- **Airplane mode** (`airplane_mode`) — Constraint — blocks the macro unless this holds: Airplane mode. Configure it with: No parameter needed.
+- **Mobile data** (`mobile_data`) — The macro runs only if this is true at trigger time: Mobile data. Setup: No parameter needed.
+- **Roaming** (`roaming`) — Add this constraint to allow the macro only when: Roaming. Parameter: No parameter needed.
+- **VPN active** (`vpn_active`) — The macro runs only if this is true at trigger time: VPN active. Setup: No parameter needed.
+- **NFC on** (`nfc_on`) — The macro runs only if this is true at trigger time: NFC on. Setup: No parameter needed.
+- **GPS/location on** (`gps_on`) — Constraint — blocks the macro unless this holds: GPS/location on. Configure it with: No parameter needed.
+- **App installed** (`app_installed`) — Add this constraint to allow the macro only when: App installed. Parameter: Package name.
+- **App enabled** (`app_enabled`) — The macro runs only if this is true at trigger time: App enabled. Setup: Package name.
+- **In call** (`in_call`) — Add this constraint to allow the macro only when: In call. Parameter: No parameter needed.
+- **Music active** (`music_active`) — Constraint — blocks the macro unless this holds: Music active. Configure it with: No parameter needed.
+- **Media volume at least %** (`volume_gte`) — Add this constraint to allow the macro only when: Media volume at least %. Parameter: Percent 0-100.
+- **Media volume at most %** (`volume_lte`) — Constraint — blocks the macro unless this holds: Media volume at most %. Configure it with: Percent 0-100.
+- **Brightness gte** (`brightness_gte`) — Add this constraint to allow the macro only when: Brightness gte. Parameter: Percent 0-100.
+- **Brightness at most %** (`brightness_lte`) — Constraint — blocks the macro unless this holds: Brightness at most %. Configure it with: Percent 0-100.
+- **Do Not Disturb on** (`dnd_on`) — Add this constraint to allow the macro only when: Do Not Disturb on. Parameter: Optional: priority, silence, alarms, or any.
+- **Dark theme** (`dark_theme`) — The macro runs only if this is true at trigger time: Dark theme. Setup: No parameter needed.
+- **Auto rotate** (`auto_rotate`) — The macro runs only if this is true at trigger time: Auto rotate. Setup: No parameter needed.
+- **Torch on** (`torch_on`) — Add this constraint to allow the macro only when: Torch on. Parameter: No parameter needed.
+- **Battery temp at least °C** (`battery_temp_gte`) — Constraint — blocks the macro unless this holds: Battery temp at least °C. Configure it with: Degrees Celsius.
+- **Battery saver** (`battery_saver`) — Add this constraint to allow the macro only when: Battery saver. Parameter: No parameter needed.
+- **Compare value** (`compare_value`) — Add this constraint to allow the macro only when: Compare value. Parameter: left|op|right; {var} works on both sides.
+- **Foreground app** (`foreground_app`) — Add this constraint to allow the macro only when: Foreground app. Parameter: Package name contains (needs Usage access).
+- **Calendar busy** (`calendar_busy`) — Constraint — blocks the macro unless this holds: Calendar busy. Configure it with: Optional: title contains.
+- **Time since boot at least minutes** (`time_since_boot_gte`) — Constraint — blocks the macro unless this holds: Time since boot at least minutes. Configure it with: Minutes.
+- **Macro enabled** (`macro_enabled`) — Add this constraint to allow the macro only when: Macro enabled. Parameter: Macro name or id.
+- **System setting** (`system_setting`) — Add this constraint to allow the macro only when: System setting. Parameter: table:key=value or table:key|op|value (table: system, secure, global; op: == != contains > <).
+- **Accessibility on** (`accessibility_on`) — Add this constraint to allow the macro only when: Accessibility on. Parameter: No parameter needed.
+- **Day of month** (`day_of_month`) — Add this constraint to allow the macro only when: Day of month. Parameter: Day(s) 1-31, comma-separated.
+- **Month** (`month`) — Constraint — blocks the macro unless this holds: Month. Configure it with: Month(s) 1-12, comma-separated.
+- **Daytime** (`daytime`) — Add this constraint to allow the macro only when: Daytime. Parameter: day or night.
+- **Wi-Fi SSID matches** (`ssid_match`) — Add this constraint to allow the macro only when: Wi-Fi SSID matches. Parameter: SSID contains (needs location permission).
+- **IP address matches** (`ip_match`) — The macro runs only if this is true at trigger time: IP address matches. Setup: IP address or prefix contains.
+- **Bluetooth not connected** (`bt_disconnected`) — Constraint — blocks the macro unless this holds: Bluetooth not connected. Configure it with: Optional: device name contains.
+- **Headphones not connected** (`headphones_disconnected`) — Add this constraint to allow the macro only when: Headphones not connected. Parameter: No parameter needed.
+- **Airplane mode off** (`airplane_off`) — The macro runs only if this is true at trigger time: Airplane mode off. Setup: No parameter needed.
+- **Mobile data off** (`mobile_data_off`) — Add this constraint to allow the macro only when: Mobile data off. Parameter: No parameter needed.
+- **Data connection available** (`data_available`) — The macro runs only if this is true at trigger time: Data connection available. Setup: No parameter needed.
+- **No data connection** (`data_unavailable`) — Add this constraint to allow the macro only when: No data connection. Parameter: No parameter needed.
+- **Not roaming** (`not_roaming`) — Add this constraint to allow the macro only when: Not roaming. Parameter: No parameter needed.
+- **Data roaming setting on** (`roaming_setting`) — Add this constraint to allow the macro only when: Data roaming setting on. Parameter: No parameter needed.
+- **Data roaming setting off** (`roaming_setting_off`) — Constraint — blocks the macro unless this holds: Data roaming setting off. Configure it with: No parameter needed.
+- **VPN not active** (`vpn_inactive`) — Add this constraint to allow the macro only when: VPN not active. Parameter: No parameter needed.
+- **NFC off** (`nfc_off`) — Constraint — blocks the macro unless this holds: NFC off. Configure it with: No parameter needed.
+- **GPS/location off** (`gps_off`) — Add this constraint to allow the macro only when: GPS/location off. Parameter: No parameter needed.
+- **App not installed** (`app_not_installed`) — Add this constraint to allow the macro only when: App not installed. Parameter: Package name.
+- **App disabled** (`app_disabled`) — Constraint — blocks the macro unless this holds: App disabled. Configure it with: Package name.
+- **Not in a call** (`not_in_call`) — Add this constraint to allow the macro only when: Not in a call. Parameter: No parameter needed.
+- **Music not playing** (`music_inactive`) — The macro runs only if this is true at trigger time: Music not playing. Setup: No parameter needed.
+- **Media volume equals %** (`volume_eq`) — Constraint — blocks the macro unless this holds: Media volume equals %. Configure it with: Percent 0-100.
+- **Brightness equals %** (`brightness_eq`) — Constraint — blocks the macro unless this holds: Brightness equals %. Configure it with: Percent 0-100.
+- **Auto-brightness on** (`auto_brightness`) — The macro runs only if this is true at trigger time: Auto-brightness on. Setup: Optional: off.
+- **Do Not Disturb off** (`dnd_off`) — The macro runs only if this is true at trigger time: Do Not Disturb off. Setup: No parameter needed.
+- **Light theme on** (`light_theme`) — Constraint — blocks the macro unless this holds: Light theme on. Configure it with: No parameter needed.
+- **Auto-rotate off** (`auto_rotate_off`) — Add this constraint to allow the macro only when: Auto-rotate off. Parameter: No parameter needed.
+- **Torch off** (`torch_off`) — The macro runs only if this is true at trigger time: Torch off. Setup: No parameter needed.
+- **Battery temp at most °C** (`battery_temp_lte`) — The macro runs only if this is true at trigger time: Battery temp at most °C. Setup: Degrees Celsius.
+- **Battery temp equals °C** (`battery_temp_eq`) — The macro runs only if this is true at trigger time: Battery temp equals °C. Setup: Degrees Celsius.
+- **Battery saver off** (`battery_saver_off`) — Constraint — blocks the macro unless this holds: Battery saver off. Configure it with: No parameter needed.
+- **No calendar event now** (`calendar_free`) — Constraint — blocks the macro unless this holds: No calendar event now. Configure it with: Optional: title contains.
+- **Time since boot at most minutes** (`time_since_boot_lte`) — The macro runs only if this is true at trigger time: Time since boot at most minutes. Setup: Minutes.
+- **Macro disabled** (`macro_disabled`) — The macro runs only if this is true at trigger time: Macro disabled. Setup: Macro name or id.
+- **Accessibility service off** (`accessibility_off`) — The macro runs only if this is true at trigger time: Accessibility service off. Setup: No parameter needed.
+- **Ringer mode is** (`ringer_mode_is`) — Add this constraint to allow the macro only when: Ringer mode is. Parameter: normal, vibrate, silent, or vibrate_or_silent.
+
+<!-- v8 item pages -->
+## Item help pages
+
+- [Time between](items/constraint_time_range.md) (`constraint_time_range`)
+- [Battery at least %](items/constraint_battery_gte.md) (`constraint_battery_gte`)
+- [Battery at most %](items/constraint_battery_lte.md) (`constraint_battery_lte`)
+- [Wi-Fi connected](items/constraint_wifi_connected.md) (`constraint_wifi_connected`)
+- [Wi-Fi not connected](items/constraint_wifi_disconnected.md) (`constraint_wifi_disconnected`)
+- [Screen on](items/constraint_screen_on.md) (`constraint_screen_on`)
+- [Screen off](items/constraint_screen_off.md) (`constraint_screen_off`)
+- [Charging](items/constraint_charging.md) (`constraint_charging`)
+- [Not charging](items/constraint_not_charging.md) (`constraint_not_charging`)
+- [Variable compares](items/constraint_var_compare.md) (`constraint_var_compare`)
+- [Day of week](items/constraint_day_of_week.md) (`constraint_day_of_week`)
+- [Device locked](items/constraint_device_locked.md) (`constraint_device_locked`)
+- [Device unlocked](items/constraint_device_unlocked.md) (`constraint_device_unlocked`)
+- [Bluetooth connected](items/constraint_bt_connected.md) (`constraint_bt_connected`)
+- [Headphones connected](items/constraint_headphones_connected.md) (`constraint_headphones_connected`)
+- [Airplane mode](items/constraint_airplane_mode.md) (`constraint_airplane_mode`)
+- [Mobile data](items/constraint_mobile_data.md) (`constraint_mobile_data`)
+- [Roaming](items/constraint_roaming.md) (`constraint_roaming`)
+- [VPN active](items/constraint_vpn_active.md) (`constraint_vpn_active`)
+- [NFC on](items/constraint_nfc_on.md) (`constraint_nfc_on`)
+- [GPS/location on](items/constraint_gps_on.md) (`constraint_gps_on`)
+- [App installed](items/constraint_app_installed.md) (`constraint_app_installed`)
+- [App enabled](items/constraint_app_enabled.md) (`constraint_app_enabled`)
+- [In call](items/constraint_in_call.md) (`constraint_in_call`)
+- [Music active](items/constraint_music_active.md) (`constraint_music_active`)
+- [Media volume at least %](items/constraint_volume_gte.md) (`constraint_volume_gte`)
+- [Media volume at most %](items/constraint_volume_lte.md) (`constraint_volume_lte`)
+- [Brightness gte](items/constraint_brightness_gte.md) (`constraint_brightness_gte`)
+- [Brightness at most %](items/constraint_brightness_lte.md) (`constraint_brightness_lte`)
+- [Do Not Disturb on](items/constraint_dnd_on.md) (`constraint_dnd_on`)
+- [Dark theme](items/constraint_dark_theme.md) (`constraint_dark_theme`)
+- [Auto rotate](items/constraint_auto_rotate.md) (`constraint_auto_rotate`)
+- [Torch on](items/constraint_torch_on.md) (`constraint_torch_on`)
+- [Battery temp at least °C](items/constraint_battery_temp_gte.md) (`constraint_battery_temp_gte`)
+- [Battery saver](items/constraint_battery_saver.md) (`constraint_battery_saver`)
+- [Compare value](items/constraint_compare_value.md) (`constraint_compare_value`)
+- [Foreground app](items/constraint_foreground_app.md) (`constraint_foreground_app`)
+- [Calendar busy](items/constraint_calendar_busy.md) (`constraint_calendar_busy`)
+- [Time since boot at least minutes](items/constraint_time_since_boot_gte.md) (`constraint_time_since_boot_gte`)
+- [Macro enabled](items/constraint_macro_enabled.md) (`constraint_macro_enabled`)
+- [System setting](items/constraint_system_setting.md) (`constraint_system_setting`)
+- [Accessibility on](items/constraint_accessibility_on.md) (`constraint_accessibility_on`)
+- [Day of month](items/constraint_day_of_month.md) (`constraint_day_of_month`)
+- [Month](items/constraint_month.md) (`constraint_month`)
+- [Daytime](items/constraint_daytime.md) (`constraint_daytime`)
+- [Wi-Fi SSID matches](items/constraint_ssid_match.md) (`constraint_ssid_match`)
+- [IP address matches](items/constraint_ip_match.md) (`constraint_ip_match`)
+- [Bluetooth not connected](items/constraint_bt_disconnected.md) (`constraint_bt_disconnected`)
+- [Headphones not connected](items/constraint_headphones_disconnected.md) (`constraint_headphones_disconnected`)
+- [Airplane mode off](items/constraint_airplane_off.md) (`constraint_airplane_off`)
+- [Mobile data off](items/constraint_mobile_data_off.md) (`constraint_mobile_data_off`)
+- [Data connection available](items/constraint_data_available.md) (`constraint_data_available`)
+- [No data connection](items/constraint_data_unavailable.md) (`constraint_data_unavailable`)
+- [Not roaming](items/constraint_not_roaming.md) (`constraint_not_roaming`)
+- [Data roaming setting on](items/constraint_roaming_setting.md) (`constraint_roaming_setting`)
+- [Data roaming setting off](items/constraint_roaming_setting_off.md) (`constraint_roaming_setting_off`)
+- [VPN not active](items/constraint_vpn_inactive.md) (`constraint_vpn_inactive`)
+- [NFC off](items/constraint_nfc_off.md) (`constraint_nfc_off`)
+- [GPS/location off](items/constraint_gps_off.md) (`constraint_gps_off`)
+- [App not installed](items/constraint_app_not_installed.md) (`constraint_app_not_installed`)
+- [App disabled](items/constraint_app_disabled.md) (`constraint_app_disabled`)
+- [Not in a call](items/constraint_not_in_call.md) (`constraint_not_in_call`)
+- [Music not playing](items/constraint_music_inactive.md) (`constraint_music_inactive`)
+- [Media volume equals %](items/constraint_volume_eq.md) (`constraint_volume_eq`)
+- [Brightness equals %](items/constraint_brightness_eq.md) (`constraint_brightness_eq`)
+- [Auto-brightness on](items/constraint_auto_brightness.md) (`constraint_auto_brightness`)
+- [Do Not Disturb off](items/constraint_dnd_off.md) (`constraint_dnd_off`)
+- [Light theme on](items/constraint_light_theme.md) (`constraint_light_theme`)
+- [Auto-rotate off](items/constraint_auto_rotate_off.md) (`constraint_auto_rotate_off`)
+- [Torch off](items/constraint_torch_off.md) (`constraint_torch_off`)
+- [Battery temp at most °C](items/constraint_battery_temp_lte.md) (`constraint_battery_temp_lte`)
+- [Battery temp equals °C](items/constraint_battery_temp_eq.md) (`constraint_battery_temp_eq`)
+- [Battery saver off](items/constraint_battery_saver_off.md) (`constraint_battery_saver_off`)
+- [No calendar event now](items/constraint_calendar_free.md) (`constraint_calendar_free`)
+- [Time since boot at most minutes](items/constraint_time_since_boot_lte.md) (`constraint_time_since_boot_lte`)
+- [Macro disabled](items/constraint_macro_disabled.md) (`constraint_macro_disabled`)
+- [Accessibility service off](items/constraint_accessibility_off.md) (`constraint_accessibility_off`)
+- [Ringer mode is](items/constraint_ringer_mode_is.md) (`constraint_ringer_mode_is`)

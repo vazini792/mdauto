@@ -1,0 +1,102 @@
+# Device settings
+
+MDAuto category guide: 0 triggers, 46 actions, 0 constraints. Parameters follow the editor hints; {variables} work in text parameters.
+
+## Actions
+
+- **Wi-Fi on/off** (`wifi_toggle`) — Action — when the macro reaches this step it does: Wi-Fi on/off. Configure it with: on or off.
+- **Bluetooth on/off** (`bluetooth_toggle`) — Runs this step in order: Bluetooth on/off. Setup: on or off.
+- **Screen brightness %** (`brightness`) — Action — when the macro reaches this step it does: Screen brightness %. Configure it with: Percent 0-100.
+- **Screen timeout** (`screen_timeout`) — Action — when the macro reaches this step it does: Screen timeout. Configure it with: Seconds until screen off, e.g. 120.
+- **Lock screen** (`lock_screen`) — Add this action to make the macro do: Lock screen. Parameter: No parameter needed.
+- **Set wallpaper** (`set_wallpaper`) — Runs this step in order: Set wallpaper. Setup: Image file path (relative = Download/MDAuto) or https URL.
+- **Do Not Disturb on/off** (`dnd`) — Action — when the macro reaches this step it does: Do Not Disturb on/off. Configure it with: on or off.
+- **Auto sync** (`auto_sync`) — Runs this step in order: Auto sync. Setup: on, off, or toggle.
+- **Screen wake** (`screen_wake`) — Action — when the macro reaches this step it does: Screen wake. Configure it with: Seconds to keep screen on, e.g. 10; off releases.
+- **Dim screen** (`dim_screen`) — Add this action to make the macro do: Dim screen. Parameter: Dim overlay percent 0-100, or off (needs overlay permission).
+- **Expand notifications** (`expand_notifications`) — Action — when the macro reaches this step it does: Expand notifications. Configure it with: No parameter needed (needs Accessibility).
+- **Kill background** (`kill_background`) — Action — when the macro reaches this step it does: Kill background. Configure it with: Optional: package name; empty = all user apps.
+- **App notification settings** (`app_notification_settings`) — Runs this step in order: App notification settings. Setup: Package name; add |on or |off to try changing it (may need Shizuku/root/ADB), empty state opens settings.
+- **Set alarm** (`set_alarm`) — Action — when the macro reaches this step it does: Set alarm. Configure it with: HH:MM, e.g. 07:30; or dismiss. Second field: Optional: label; add |days=Mon,Tue for repeating.
+- **Stopwatch** (`stopwatch`) — Add this action to make the macro do: Stopwatch. Parameter: start, pause, reset, reset_start, or variable name to read elapsed ms.
+- **Sync now** (`sync_now`) — Action — when the macro reaches this step it does: Sync now. Configure it with: Optional: sync authority, e.g. com.android.calendar.
+- **Tile state** (`tile_state`) — Add this action to make the macro do: Tile state. Parameter: Macro name/id for quick-settings tile; optional |on, |off, |inactive, |label=Text.
+- **Widget refresh** (`widget_refresh`) — Add this action to make the macro do: Widget refresh. Parameter: Optional: macro name/id for widget.
+- **Create shortcut** (`create_shortcut`) — Action — when the macro reaches this step it does: Create shortcut. Configure it with: Macro name or id.
+- **Set airplane mode** (`set_airplane_mode`) — Add this action to make the macro do: Set airplane mode. Parameter: on or off (needs ADB/Shizuku/root grant).
+- **Set mobile data** (`set_mobile_data`) — Action — when the macro reaches this step it does: Set mobile data. Configure it with: on or off (needs Shizuku/root).
+- **Set location on/off/mode** (`set_gps_mode`) — Action — when the macro reaches this step it does: Set location on/off/mode. Configure it with: on, off, high, battery, device (needs ADB/Shizuku/root grant).
+- **Set NFC on/off** (`set_nfc`) — Runs this step in order: Set NFC on/off. Setup: on or off (needs Shizuku/root; else opens settings).
+- **Set hotspot on/off** (`set_hotspot`) — Runs this step in order: Set hotspot on/off. Setup: on, off, or local (local-only hotspot is public API). Second field: Optional: SSID|password for local hotspot.
+- **Set Bluetooth tethering** (`set_bluetooth_tethering`) — Add this action to make the macro do: Set Bluetooth tethering. Parameter: on or off (needs Shizuku/root).
+- **Set USB tethering** (`set_usb_tethering`) — Action — when the macro reaches this step it does: Set USB tethering. Configure it with: on or off (needs Shizuku/root).
+- **Ambient display set** (`ambient_display_set`) — Runs this step in order: Ambient display set. Setup: on or off (secure setting; may need ADB/Shizuku/root).
+- **Set dark theme** (`dark_theme_set`) — Action — when the macro reaches this step it does: Set dark theme. Configure it with: on, off, or auto (system-wide may need ADB/Shizuku/root).
+- **Disable/enable app** (`disable_app`) — Runs this step in order: Disable/enable app. Setup: Package name|disable or |enable (needs Shizuku/root/device-owner).
+- **PIN unlock (accessibility)** (`pin_unlock`) — Runs this step in order: PIN unlock (accessibility). Setup: PIN digits (only while lock screen shows; needs watcher accessibility).
+- **Reboot device** (`reboot_device`) — Add this action to make the macro do: Reboot device. Parameter: Optional: recovery or bootloader (needs root/device-owner).
+- **Set battery saver** (`battery_saver_set`) — Runs this step in order: Set battery saver. Setup: on or off (secure setting; may need ADB/Shizuku/root).
+- **Set car mode** (`car_mode_set`) — Add this action to make the macro do: Set car mode. Parameter: on or off.
+- **Start screensaver** (`daydream_start`) — Action — when the macro reaches this step it does: Start screensaver. Configure it with: No parameter needed (opens screensaver settings if direct start blocked).
+- **Set keyboard/IME** (`set_keyboard`) — Action — when the macro reaches this step it does: Set keyboard/IME. Configure it with: IME id, or picker (silent switch needs ADB/Shizuku/root).
+- **Set language/locale** (`set_language`) — Runs this step in order: Set language/locale. Setup: Language tag, e.g. fa-IR (per-app; system needs privileged access). Second field: Optional: system for system locale attempt.
+- **Set digital assistant** (`set_assistant`) — Runs this step in order: Set digital assistant. Setup: Package/component, or request (role request dialog).
+- **Set display density** (`display_density_set`) — Add this action to make the macro do: Set display density. Parameter: DPI number, or reset (needs Shizuku/root/ADB).
+- **Set font scale** (`font_scale_set`) — Add this action to make the macro do: Set font scale. Parameter: Scale, e.g. 1.15 (needs Modify system settings).
+- **Invert colours** (`invert_colors_set`) — Add this action to make the macro do: Invert colours. Parameter: on or off (secure setting; may need ADB/Shizuku/root).
+- **Write secure/system setting** (`secure_setting_write`) — Action — when the macro reaches this step it does: Write secure/system setting. Configure it with: table:key=value, e.g. global:zen_mode=1 (WRITE_SECURE_SETTINGS via ADB/Shizuku/root).
+- **Toggle accessibility service** (`accessibility_service_toggle`) — Add this action to make the macro do: Toggle accessibility service. Parameter: Component|on or |off (needs ADB/Shizuku/root grant).
+- **Samsung Routines** (`samsung_routine`) — Runs this step in order: Samsung Routines. Setup: Routine name/id (Samsung devices only; best-effort intent).
+- **Disable/enable camera (admin)** (`disable_camera`) — Add this action to make the macro do: Disable/enable camera (admin). Parameter: on = disable camera, off = enable (needs device-admin watcher).
+- **Clear app data (privileged)** (`clear_app_data_privileged`) — Action — when the macro reaches this step it does: Clear app data (privileged). Configure it with: Package name (needs Shizuku/root/device-owner).
+- **Force-stop app (privileged)** (`force_stop_app`) — Action — when the macro reaches this step it does: Force-stop app (privileged). Configure it with: Package name (needs Shizuku/root).
+
+<!-- v8 item pages -->
+## Item help pages
+
+- [Wi-Fi on/off](items/action_wifi_toggle.md) (`action_wifi_toggle`)
+- [Bluetooth on/off](items/action_bluetooth_toggle.md) (`action_bluetooth_toggle`)
+- [Screen brightness %](items/action_brightness.md) (`action_brightness`)
+- [Screen timeout](items/action_screen_timeout.md) (`action_screen_timeout`)
+- [Lock screen](items/action_lock_screen.md) (`action_lock_screen`)
+- [Set wallpaper](items/action_set_wallpaper.md) (`action_set_wallpaper`)
+- [Do Not Disturb on/off](items/action_dnd.md) (`action_dnd`)
+- [Auto sync](items/action_auto_sync.md) (`action_auto_sync`)
+- [Screen wake](items/action_screen_wake.md) (`action_screen_wake`)
+- [Dim screen](items/action_dim_screen.md) (`action_dim_screen`)
+- [Expand notifications](items/action_expand_notifications.md) (`action_expand_notifications`)
+- [Kill background](items/action_kill_background.md) (`action_kill_background`)
+- [App notification settings](items/action_app_notification_settings.md) (`action_app_notification_settings`)
+- [Set alarm](items/action_set_alarm.md) (`action_set_alarm`)
+- [Stopwatch](items/action_stopwatch.md) (`action_stopwatch`)
+- [Sync now](items/action_sync_now.md) (`action_sync_now`)
+- [Tile state](items/action_tile_state.md) (`action_tile_state`)
+- [Widget refresh](items/action_widget_refresh.md) (`action_widget_refresh`)
+- [Create shortcut](items/action_create_shortcut.md) (`action_create_shortcut`)
+- [Set airplane mode](items/action_set_airplane_mode.md) (`action_set_airplane_mode`)
+- [Set mobile data](items/action_set_mobile_data.md) (`action_set_mobile_data`)
+- [Set location on/off/mode](items/action_set_gps_mode.md) (`action_set_gps_mode`)
+- [Set NFC on/off](items/action_set_nfc.md) (`action_set_nfc`)
+- [Set hotspot on/off](items/action_set_hotspot.md) (`action_set_hotspot`)
+- [Set Bluetooth tethering](items/action_set_bluetooth_tethering.md) (`action_set_bluetooth_tethering`)
+- [Set USB tethering](items/action_set_usb_tethering.md) (`action_set_usb_tethering`)
+- [Ambient display set](items/action_ambient_display_set.md) (`action_ambient_display_set`)
+- [Set dark theme](items/action_dark_theme_set.md) (`action_dark_theme_set`)
+- [Disable/enable app](items/action_disable_app.md) (`action_disable_app`)
+- [PIN unlock (accessibility)](items/action_pin_unlock.md) (`action_pin_unlock`)
+- [Reboot device](items/action_reboot_device.md) (`action_reboot_device`)
+- [Set battery saver](items/action_battery_saver_set.md) (`action_battery_saver_set`)
+- [Set car mode](items/action_car_mode_set.md) (`action_car_mode_set`)
+- [Start screensaver](items/action_daydream_start.md) (`action_daydream_start`)
+- [Set keyboard/IME](items/action_set_keyboard.md) (`action_set_keyboard`)
+- [Set language/locale](items/action_set_language.md) (`action_set_language`)
+- [Set digital assistant](items/action_set_assistant.md) (`action_set_assistant`)
+- [Set display density](items/action_display_density_set.md) (`action_display_density_set`)
+- [Set font scale](items/action_font_scale_set.md) (`action_font_scale_set`)
+- [Invert colours](items/action_invert_colors_set.md) (`action_invert_colors_set`)
+- [Write secure/system setting](items/action_secure_setting_write.md) (`action_secure_setting_write`)
+- [Toggle accessibility service](items/action_accessibility_service_toggle.md) (`action_accessibility_service_toggle`)
+- [Samsung Routines](items/action_samsung_routine.md) (`action_samsung_routine`)
+- [Disable/enable camera (admin)](items/action_disable_camera.md) (`action_disable_camera`)
+- [Clear app data (privileged)](items/action_clear_app_data_privileged.md) (`action_clear_app_data_privileged`)
+- [Force-stop app (privileged)](items/action_force_stop_app.md) (`action_force_stop_app`)

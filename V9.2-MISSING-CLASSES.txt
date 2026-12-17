@@ -1,0 +1,497 @@
+MDAuto v9.1 - Referenced-but-missing classes audit (for v9.2)
+========================================================================
+APK: /home/hatch/workspace/your_files/MDAuto-v9.1.apk
+Framework jar subtracted: /home/hatch/workspace/macrodroid-termux-merge/tools/android-35/android.jar
+Method: parsed each dex header string_ids / type_ids / class_defs tables
+  referenced = all type_ids descriptors (array brackets stripped, primitives dropped)
+  defined    = all class_defs class_idx descriptors, union across dexes
+  missing    = referenced - defined - android.jar classes - java.*
+  Note: type_ids covers field/method/proto/signature/annotation type refs.
+  It does NOT cover class names only present as string constants (reflection),
+  nor does it prove a missing type is reached at runtime: optional/guarded
+  dependencies and annotation-only refs can appear here. Conversely every
+  entry below will throw NoClassDefFoundError / verification failure if the
+  referencing code path is actually executed/verified on device.
+
+Per-dex counts:
+  dex                  bytes   strings  type_ids  ref classes   defined
+  classes.dex        6680724     52904      6325         6071      4837
+  classes2.dex       2604336     21737      1961         1858      1151
+  classes3.dex       4711136     43409      3981         3815      3033
+  classes4.dex       3070992     26576      2761         2631      1872
+  classes5.dex      11686820     88737      8545         8193      7005
+  classes6.dex       5972072     47883      6360         6124      4749
+
+Totals (union across dexes):
+  Defined classes:                       22647
+  Referenced class types:                24606
+  Referenced but not defined:            1959
+    of which in android.jar:             1722
+    of which java.* (excluded per task): 744  (47 of those not in android.jar; assumed runtime/desugar)
+  MISSING (not defined/framework/java):  190
+  Classes defined in >1 dex (duplicates): 0
+  Known crash class present in missing list: androidx.arch.core.internal.SafeIterableMap -> YES
+    referenced from dex(es): classes2.dex, classes3.dex, classes4.dex
+
+Top-level rollup of missing:
+     88  javax.*
+     46  org.*
+     27  androidx.*
+     15  com.* (other)
+      9  dalvik.*
+      3  sun.*
+      2  kotlin.*
+
+Groups by package prefix (all, largest first):
+     75  javax.swing.*
+     20  org.bouncycastle.*
+     13  com.sun.*
+      9  dalvik.annotation.*
+      8  androidx.appcompat.*
+      8  javax.naming.*
+      7  org.ietf.*
+      5  androidx.arch.core.*
+      5  androidx.paging.*
+      3  androidx.core.*
+      3  org.apache.log4j.*
+      3  org.apache.logging.*
+      3  org.conscrypt.*
+      3  org.newsclub.*
+      3  org.openjsse.*
+      3  sun.misc.*
+      2  androidx.emoji2.*
+      2  com.gemalto.*
+      2  javax.script.*
+      2  javax.servlet.*
+      2  kotlin.annotations.*
+      2  org.apache.log.*
+      1  androidx.interpolator.*
+      1  androidx.lifecycle.*
+      1  androidx.room.*
+      1  androidx.viewpager.*
+      1  javax.lang.*
+      1  org.apache.avalon.*
+      1  org.jspecify.*
+
+========================================================================
+STARTUP-PATH HIGHLIGHTS (18 missing in these prefixes)
+========================================================================
+Prefixes checked: androidx.startup.*, androidx.work.*, androidx.room.*, androidx.lifecycle.*, androidx.arch.*, androidx.biometric.*, androidx.media3.*, androidx.appcompat.*, androidx.fragment.*, androidx.core.*
+
+[androidx.startup.*]  0 missing
+
+[androidx.work.*]  0 missing
+
+[androidx.room.*]  1 missing
+  androidx.room.CoroutinesRoom    (ref in: classes4.dex)
+
+[androidx.lifecycle.*]  1 missing
+  androidx.lifecycle.ProcessLifecycleInitializer    (ref in: classes2.dex)
+
+[androidx.arch.*]  5 missing
+  androidx.arch.core.executor.ArchTaskExecutor    (ref in: classes2.dex,classes3.dex)
+  androidx.arch.core.internal.FastSafeIterableMap    (ref in: classes2.dex)
+  androidx.arch.core.internal.SafeIterableMap    (ref in: classes2.dex,classes3.dex,classes4.dex)
+  androidx.arch.core.internal.SafeIterableMap$IteratorWithAdditions    (ref in: classes2.dex,classes4.dex)
+  androidx.arch.core.util.Function    (ref in: classes2.dex,classes4.dex)
+
+[androidx.biometric.*]  0 missing
+
+[androidx.media3.*]  0 missing
+
+[androidx.appcompat.*]  8 missing
+  androidx.appcompat.content.res.AppCompatResources    (ref in: classes.dex,classes4.dex)
+  androidx.appcompat.graphics.drawable.DrawableWrapperCompat    (ref in: classes.dex)
+  androidx.appcompat.widget.DrawableUtils    (ref in: classes.dex)
+  androidx.appcompat.widget.ResourceManagerInternal    (ref in: classes.dex)
+  androidx.appcompat.widget.ResourceManagerInternal$ResourceManagerHooks    (ref in: classes.dex)
+  androidx.appcompat.widget.TintContextWrapper    (ref in: classes.dex)
+  androidx.appcompat.widget.TintInfo    (ref in: classes.dex)
+  androidx.appcompat.widget.VectorEnabledTintResources    (ref in: classes.dex)
+
+[androidx.fragment.*]  0 missing
+
+[androidx.core.*]  3 missing
+  androidx.core.os.BundleKt    (ref in: classes2.dex)
+  androidx.core.view.ViewGroupKt    (ref in: classes.dex)
+  androidx.core.view.ViewKt    (ref in: classes.dex)
+
+========================================================================
+FULL MISSING LIST, GROUPED BY PACKAGE PREFIX (190 classes)
+========================================================================
+
+[androidx.appcompat.*]  8
+  androidx.appcompat.content.res.AppCompatResources    (ref in: classes.dex,classes4.dex)
+  androidx.appcompat.graphics.drawable.DrawableWrapperCompat    (ref in: classes.dex)
+  androidx.appcompat.widget.DrawableUtils    (ref in: classes.dex)
+  androidx.appcompat.widget.ResourceManagerInternal    (ref in: classes.dex)
+  androidx.appcompat.widget.ResourceManagerInternal$ResourceManagerHooks    (ref in: classes.dex)
+  androidx.appcompat.widget.TintContextWrapper    (ref in: classes.dex)
+  androidx.appcompat.widget.TintInfo    (ref in: classes.dex)
+  androidx.appcompat.widget.VectorEnabledTintResources    (ref in: classes.dex)
+
+[androidx.arch.core.*]  5
+  androidx.arch.core.executor.ArchTaskExecutor    (ref in: classes2.dex,classes3.dex)
+  androidx.arch.core.internal.FastSafeIterableMap    (ref in: classes2.dex)
+  androidx.arch.core.internal.SafeIterableMap    (ref in: classes2.dex,classes3.dex,classes4.dex)
+  androidx.arch.core.internal.SafeIterableMap$IteratorWithAdditions    (ref in: classes2.dex,classes4.dex)
+  androidx.arch.core.util.Function    (ref in: classes2.dex,classes4.dex)
+
+[androidx.core.*]  3
+  androidx.core.os.BundleKt    (ref in: classes2.dex)
+  androidx.core.view.ViewGroupKt    (ref in: classes.dex)
+  androidx.core.view.ViewKt    (ref in: classes.dex)
+
+[androidx.emoji2.*]  2
+  androidx.emoji2.text.flatbuffer.MetadataItem    (ref in: classes2.dex)
+  androidx.emoji2.text.flatbuffer.MetadataList    (ref in: classes2.dex)
+
+[androidx.interpolator.*]  1
+  androidx.interpolator.view.animation.FastOutLinearInInterpolator    (ref in: classes.dex)
+
+[androidx.lifecycle.*]  1
+  androidx.lifecycle.ProcessLifecycleInitializer    (ref in: classes2.dex)
+
+[androidx.paging.*]  5
+  androidx.paging.PositionalDataSource    (ref in: classes3.dex)
+  androidx.paging.PositionalDataSource$LoadInitialCallback    (ref in: classes3.dex)
+  androidx.paging.PositionalDataSource$LoadInitialParams    (ref in: classes3.dex)
+  androidx.paging.PositionalDataSource$LoadRangeCallback    (ref in: classes3.dex)
+  androidx.paging.PositionalDataSource$LoadRangeParams    (ref in: classes3.dex)
+
+[androidx.room.*]  1
+  androidx.room.CoroutinesRoom    (ref in: classes4.dex)
+
+[androidx.viewpager.*]  1
+  androidx.viewpager.widget.PagerAdapter    (ref in: classes2.dex)
+
+[com.gemalto.*]  2
+  com.gemalto.jp2.JP2Decoder    (ref in: classes5.dex)
+  com.gemalto.jp2.JP2Encoder    (ref in: classes5.dex)
+
+[com.sun.*]  13
+  com.sun.jna.Memory    (ref in: classes.dex)
+  com.sun.jna.Pointer    (ref in: classes.dex)
+  com.sun.jna.platform.win32.BaseTSD$ULONG_PTR    (ref in: classes.dex)
+  com.sun.jna.platform.win32.Kernel32    (ref in: classes.dex)
+  com.sun.jna.platform.win32.User32    (ref in: classes.dex)
+  com.sun.jna.platform.win32.WinBase    (ref in: classes.dex)
+  com.sun.jna.platform.win32.WinBase$SECURITY_ATTRIBUTES    (ref in: classes.dex)
+  com.sun.jna.platform.win32.WinDef$HWND    (ref in: classes.dex)
+  com.sun.jna.platform.win32.WinDef$LPARAM    (ref in: classes.dex)
+  com.sun.jna.platform.win32.WinDef$LRESULT    (ref in: classes.dex)
+  com.sun.jna.platform.win32.WinDef$WPARAM    (ref in: classes.dex)
+  com.sun.jna.platform.win32.WinNT$HANDLE    (ref in: classes.dex)
+  com.sun.jna.platform.win32.WinUser$COPYDATASTRUCT    (ref in: classes.dex)
+
+[dalvik.annotation.*]  9
+  dalvik.annotation.AnnotationDefault    (ref in: classes.dex,classes3.dex,classes4.dex,classes5.dex,classes6.dex)
+  dalvik.annotation.EnclosingClass    (ref in: classes.dex,classes2.dex,classes3.dex,classes4.dex,classes5.dex,classes6.dex)
+  dalvik.annotation.EnclosingMethod    (ref in: classes.dex,classes2.dex,classes3.dex,classes4.dex,classes5.dex,classes6.dex)
+  dalvik.annotation.InnerClass    (ref in: classes.dex,classes2.dex,classes3.dex,classes4.dex,classes5.dex,classes6.dex)
+  dalvik.annotation.MemberClasses    (ref in: classes.dex,classes2.dex,classes3.dex,classes4.dex,classes5.dex,classes6.dex)
+  dalvik.annotation.MethodParameters    (ref in: classes.dex,classes4.dex,classes5.dex)
+  dalvik.annotation.Signature    (ref in: classes.dex,classes2.dex,classes3.dex,classes4.dex,classes5.dex,classes6.dex)
+  dalvik.annotation.SourceDebugExtension    (ref in: classes.dex,classes2.dex,classes3.dex,classes4.dex,classes5.dex)
+  dalvik.annotation.Throws    (ref in: classes.dex,classes2.dex,classes3.dex,classes4.dex,classes5.dex,classes6.dex)
+
+[javax.lang.*]  1
+  javax.lang.model.element.Modifier    (ref in: classes.dex)
+
+[javax.naming.*]  8
+  javax.naming.NamingEnumeration    (ref in: classes6.dex)
+  javax.naming.NamingException    (ref in: classes6.dex)
+  javax.naming.directory.Attribute    (ref in: classes6.dex)
+  javax.naming.directory.Attributes    (ref in: classes6.dex)
+  javax.naming.directory.DirContext    (ref in: classes6.dex)
+  javax.naming.directory.InitialDirContext    (ref in: classes6.dex)
+  javax.naming.directory.SearchControls    (ref in: classes6.dex)
+  javax.naming.directory.SearchResult    (ref in: classes6.dex)
+
+[javax.script.*]  2
+  javax.script.ScriptEngine    (ref in: classes5.dex)
+  javax.script.ScriptEngineManager    (ref in: classes5.dex)
+
+[javax.servlet.*]  2
+  javax.servlet.ServletContextEvent    (ref in: classes5.dex)
+  javax.servlet.ServletContextListener    (ref in: classes5.dex)
+
+[javax.swing.*]  75
+  javax.swing.AbstractButton    (ref in: classes6.dex)
+  javax.swing.BorderFactory    (ref in: classes6.dex)
+  javax.swing.Box    (ref in: classes6.dex)
+  javax.swing.BoxLayout    (ref in: classes6.dex)
+  javax.swing.ButtonGroup    (ref in: classes6.dex)
+  javax.swing.CellEditor    (ref in: classes6.dex)
+  javax.swing.DefaultListModel    (ref in: classes6.dex)
+  javax.swing.DefaultListSelectionModel    (ref in: classes6.dex)
+  javax.swing.DesktopManager    (ref in: classes6.dex)
+  javax.swing.Icon    (ref in: classes6.dex)
+  javax.swing.JButton    (ref in: classes6.dex)
+  javax.swing.JCheckBoxMenuItem    (ref in: classes6.dex)
+  javax.swing.JComboBox    (ref in: classes6.dex)
+  javax.swing.JComponent    (ref in: classes6.dex)
+  javax.swing.JDesktopPane    (ref in: classes6.dex)
+  javax.swing.JDialog    (ref in: classes6.dex)
+  javax.swing.JFileChooser    (ref in: classes6.dex)
+  javax.swing.JFrame    (ref in: classes6.dex)
+  javax.swing.JInternalFrame    (ref in: classes6.dex)
+  javax.swing.JLabel    (ref in: classes6.dex)
+  javax.swing.JList    (ref in: classes6.dex)
+  javax.swing.JMenu    (ref in: classes6.dex)
+  javax.swing.JMenuBar    (ref in: classes6.dex)
+  javax.swing.JMenuItem    (ref in: classes6.dex)
+  javax.swing.JOptionPane    (ref in: classes6.dex)
+  javax.swing.JPanel    (ref in: classes6.dex)
+  javax.swing.JPopupMenu    (ref in: classes6.dex)
+  javax.swing.JRadioButtonMenuItem    (ref in: classes6.dex)
+  javax.swing.JRootPane    (ref in: classes6.dex)
+  javax.swing.JScrollPane    (ref in: classes6.dex)
+  javax.swing.JSplitPane    (ref in: classes6.dex)
+  javax.swing.JTabbedPane    (ref in: classes6.dex)
+  javax.swing.JTable    (ref in: classes6.dex)
+  javax.swing.JTextArea    (ref in: classes6.dex)
+  javax.swing.JToolBar    (ref in: classes6.dex)
+  javax.swing.JTree    (ref in: classes6.dex)
+  javax.swing.JViewport    (ref in: classes6.dex)
+  javax.swing.KeyStroke    (ref in: classes6.dex)
+  javax.swing.ListModel    (ref in: classes6.dex)
+  javax.swing.ListSelectionModel    (ref in: classes6.dex)
+  javax.swing.LookAndFeel    (ref in: classes6.dex)
+  javax.swing.SwingUtilities    (ref in: classes6.dex)
+  javax.swing.UIManager    (ref in: classes6.dex)
+  javax.swing.border.Border    (ref in: classes6.dex)
+  javax.swing.event.CellEditorListener    (ref in: classes6.dex)
+  javax.swing.event.ChangeEvent    (ref in: classes6.dex)
+  javax.swing.event.DocumentEvent    (ref in: classes6.dex)
+  javax.swing.event.DocumentListener    (ref in: classes6.dex)
+  javax.swing.event.EventListenerList    (ref in: classes6.dex)
+  javax.swing.event.InternalFrameAdapter    (ref in: classes6.dex)
+  javax.swing.event.InternalFrameEvent    (ref in: classes6.dex)
+  javax.swing.event.InternalFrameListener    (ref in: classes6.dex)
+  javax.swing.event.ListSelectionEvent    (ref in: classes6.dex)
+  javax.swing.event.ListSelectionListener    (ref in: classes6.dex)
+  javax.swing.event.PopupMenuEvent    (ref in: classes6.dex)
+  javax.swing.event.PopupMenuListener    (ref in: classes6.dex)
+  javax.swing.event.TreeExpansionEvent    (ref in: classes6.dex)
+  javax.swing.event.TreeExpansionListener    (ref in: classes6.dex)
+  javax.swing.event.TreeModelEvent    (ref in: classes6.dex)
+  javax.swing.event.TreeModelListener    (ref in: classes6.dex)
+  javax.swing.filechooser.FileFilter    (ref in: classes6.dex)
+  javax.swing.table.AbstractTableModel    (ref in: classes6.dex)
+  javax.swing.table.TableCellEditor    (ref in: classes6.dex)
+  javax.swing.table.TableCellRenderer    (ref in: classes6.dex)
+  javax.swing.table.TableModel    (ref in: classes6.dex)
+  javax.swing.text.BadLocationException    (ref in: classes6.dex)
+  javax.swing.text.Caret    (ref in: classes6.dex)
+  javax.swing.text.Document    (ref in: classes6.dex)
+  javax.swing.text.Segment    (ref in: classes6.dex)
+  javax.swing.tree.DefaultTreeCellRenderer    (ref in: classes6.dex)
+  javax.swing.tree.DefaultTreeSelectionModel    (ref in: classes6.dex)
+  javax.swing.tree.TreeCellRenderer    (ref in: classes6.dex)
+  javax.swing.tree.TreeModel    (ref in: classes6.dex)
+  javax.swing.tree.TreePath    (ref in: classes6.dex)
+  javax.swing.tree.TreeSelectionModel    (ref in: classes6.dex)
+
+[kotlin.annotations.*]  2
+  kotlin.annotations.jvm.MigrationStatus    (ref in: classes3.dex)
+  kotlin.annotations.jvm.UnderMigration    (ref in: classes3.dex)
+
+[org.apache.avalon.*]  1
+  org.apache.avalon.framework.logger.Logger    (ref in: classes5.dex)
+
+[org.apache.log.*]  2
+  org.apache.log.Hierarchy    (ref in: classes5.dex)
+  org.apache.log.Logger    (ref in: classes5.dex)
+
+[org.apache.log4j.*]  3
+  org.apache.log4j.Level    (ref in: classes5.dex)
+  org.apache.log4j.Logger    (ref in: classes5.dex)
+  org.apache.log4j.Priority    (ref in: classes5.dex)
+
+[org.apache.logging.*]  3
+  org.apache.logging.log4j.Level    (ref in: classes.dex)
+  org.apache.logging.log4j.LogManager    (ref in: classes.dex)
+  org.apache.logging.log4j.Logger    (ref in: classes.dex)
+
+[org.bouncycastle.*]  20
+  org.bouncycastle.asn1.cms.ContentInfo    (ref in: classes5.dex)
+  org.bouncycastle.asn1.cms.EncryptedContentInfo    (ref in: classes5.dex)
+  org.bouncycastle.asn1.cms.EnvelopedData    (ref in: classes5.dex)
+  org.bouncycastle.asn1.cms.IssuerAndSerialNumber    (ref in: classes5.dex)
+  org.bouncycastle.asn1.cms.KeyTransRecipientInfo    (ref in: classes5.dex)
+  org.bouncycastle.asn1.cms.OriginatorInfo    (ref in: classes5.dex)
+  org.bouncycastle.asn1.cms.RecipientIdentifier    (ref in: classes5.dex)
+  org.bouncycastle.asn1.cms.RecipientInfo    (ref in: classes5.dex)
+  org.bouncycastle.cert.X509CertificateHolder    (ref in: classes5.dex)
+  org.bouncycastle.cms.CMSEnvelopedData    (ref in: classes5.dex)
+  org.bouncycastle.cms.CMSException    (ref in: classes5.dex)
+  org.bouncycastle.cms.KeyTransRecipientId    (ref in: classes5.dex)
+  org.bouncycastle.cms.Recipient    (ref in: classes5.dex)
+  org.bouncycastle.cms.RecipientId    (ref in: classes5.dex)
+  org.bouncycastle.cms.RecipientInformation    (ref in: classes5.dex)
+  org.bouncycastle.cms.RecipientInformationStore    (ref in: classes5.dex)
+  org.bouncycastle.cms.jcajce.JceKeyTransEnvelopedRecipient    (ref in: classes5.dex)
+  org.bouncycastle.jsse.BCSSLParameters    (ref in: classes5.dex)
+  org.bouncycastle.jsse.BCSSLSocket    (ref in: classes5.dex)
+  org.bouncycastle.jsse.provider.BouncyCastleJsseProvider    (ref in: classes5.dex)
+
+[org.conscrypt.*]  3
+  org.conscrypt.Conscrypt    (ref in: classes5.dex)
+  org.conscrypt.Conscrypt$Version    (ref in: classes5.dex)
+  org.conscrypt.ConscryptHostnameVerifier    (ref in: classes5.dex)
+
+[org.ietf.*]  7
+  org.ietf.jgss.GSSContext    (ref in: classes.dex)
+  org.ietf.jgss.GSSCredential    (ref in: classes.dex)
+  org.ietf.jgss.GSSException    (ref in: classes.dex)
+  org.ietf.jgss.GSSManager    (ref in: classes.dex)
+  org.ietf.jgss.GSSName    (ref in: classes.dex)
+  org.ietf.jgss.MessageProp    (ref in: classes.dex)
+  org.ietf.jgss.Oid    (ref in: classes.dex)
+
+[org.jspecify.*]  1
+  org.jspecify.annotations.NullMarked    (ref in: classes6.dex)
+
+[org.newsclub.*]  3
+  org.newsclub.net.unix.AFUNIXServerSocketChannel    (ref in: classes.dex)
+  org.newsclub.net.unix.AFUNIXSocketAddress    (ref in: classes.dex)
+  org.newsclub.net.unix.AFUNIXSocketChannel    (ref in: classes.dex)
+
+[org.openjsse.*]  3
+  org.openjsse.javax.net.ssl.SSLParameters    (ref in: classes5.dex)
+  org.openjsse.javax.net.ssl.SSLSocket    (ref in: classes5.dex)
+  org.openjsse.net.ssl.OpenJSSE    (ref in: classes5.dex)
+
+[sun.misc.*]  3
+  sun.misc.Signal    (ref in: classes5.dex)
+  sun.misc.SignalHandler    (ref in: classes5.dex)
+  sun.misc.Unsafe    (ref in: classes.dex,classes4.dex)
+
+End of list.
+
+========================================================================
+APPENDIX A: java.* EXCLUDED PER TASK BUT NOT IN android.jar (47)
+========================================================================
+Headline missing count above (190) subtracts ALL java.* as instructed.
+These 47 are nevertheless not in the android-35 framework jar, and
+java.awt/java.beans/java.lang.instrument do not exist on Android, so
+they are real missing classes if their code paths execute (same desktop
+libraries that reference javax.swing in classes6.dex). Effective total
+not-defined / not-in-framework = 190 + 47 = 237.
+
+[java.awt.*]  37
+  java.awt.AWTEvent    (ref in: classes6.dex)
+  java.awt.ActiveEvent    (ref in: classes6.dex)
+  java.awt.BorderLayout    (ref in: classes6.dex)
+  java.awt.Color    (ref in: classes6.dex)
+  java.awt.Component    (ref in: classes6.dex)
+  java.awt.Container    (ref in: classes6.dex)
+  java.awt.Dimension    (ref in: classes6.dex)
+  java.awt.EventQueue    (ref in: classes6.dex)
+  java.awt.Font    (ref in: classes6.dex)
+  java.awt.FontMetrics    (ref in: classes6.dex)
+  java.awt.Frame    (ref in: classes6.dex)
+  java.awt.Graphics    (ref in: classes6.dex)
+  java.awt.GridBagConstraints    (ref in: classes6.dex)
+  java.awt.GridBagLayout    (ref in: classes6.dex)
+  java.awt.GridLayout    (ref in: classes6.dex)
+  java.awt.Insets    (ref in: classes6.dex)
+  java.awt.LayoutManager    (ref in: classes6.dex)
+  java.awt.MenuComponent    (ref in: classes6.dex)
+  java.awt.Point    (ref in: classes6.dex)
+  java.awt.Polygon    (ref in: classes6.dex)
+  java.awt.Rectangle    (ref in: classes6.dex)
+  java.awt.Toolkit    (ref in: classes6.dex)
+  java.awt.event.ActionEvent    (ref in: classes6.dex)
+  java.awt.event.ActionListener    (ref in: classes6.dex)
+  java.awt.event.ComponentEvent    (ref in: classes6.dex)
+  java.awt.event.ComponentListener    (ref in: classes6.dex)
+  java.awt.event.ContainerEvent    (ref in: classes6.dex)
+  java.awt.event.ContainerListener    (ref in: classes6.dex)
+  java.awt.event.KeyAdapter    (ref in: classes6.dex)
+  java.awt.event.KeyEvent    (ref in: classes6.dex)
+  java.awt.event.KeyListener    (ref in: classes6.dex)
+  java.awt.event.MouseAdapter    (ref in: classes6.dex)
+  java.awt.event.MouseEvent    (ref in: classes6.dex)
+  java.awt.event.MouseListener    (ref in: classes6.dex)
+  java.awt.event.WindowAdapter    (ref in: classes6.dex)
+  java.awt.event.WindowEvent    (ref in: classes6.dex)
+  java.awt.event.WindowListener    (ref in: classes6.dex)
+
+[java.beans.*]  6
+  java.beans.BeanDescriptor    (ref in: classes6.dex)
+  java.beans.BeanInfo    (ref in: classes5.dex,classes6.dex)
+  java.beans.IndexedPropertyDescriptor    (ref in: classes5.dex)
+  java.beans.IntrospectionException    (ref in: classes5.dex,classes6.dex)
+  java.beans.Introspector    (ref in: classes5.dex,classes6.dex)
+  java.beans.PropertyDescriptor    (ref in: classes5.dex,classes6.dex)
+
+[java.lang.*]  4
+  java.lang.instrument.ClassFileTransformer    (ref in: classes5.dex)
+  java.lang.instrument.Instrumentation    (ref in: classes5.dex)
+  java.lang.invoke.MethodHandleProxies    (ref in: classes5.dex)
+  java.lang.reflect.AnnotatedType    (ref in: classes.dex)
+
+========================================================================
+APPENDIX B: INTERPRETATION / LIKELY SEVERITY
+========================================================================
+1. STARTUP-CRITICAL (fix first, 18 in highlighted prefixes + 9 other androidx):
+   - androidx.arch.core.* (5): SafeIterableMap, its IteratorWithAdditions,
+     FastSafeIterableMap, ArchTaskExecutor, util.Function. This is the known
+     crash: AndroidManifest registers androidx.startup.InitializationProvider
+     with androidx.work.WorkManagerInitializer (verified via aapt2), and
+     WorkManager/LiveData/Room code in classes2/3/4 references these.
+     The arch.core common/runtime artifacts are only partially present.
+   - androidx.appcompat.* (8): AppCompatResources, ResourceManagerInternal(+hooks),
+     TintContextWrapper, TintInfo, VectorEnabledTintResources, DrawableUtils,
+     DrawableWrapperCompat - appcompat-resources internals missing while other
+     appcompat classes are present; likely crash on first AppCompatActivity/
+     drawable inflation even after arch.core is fixed.
+   - androidx.core.*-ktx (3): BundleKt, ViewKt, ViewGroupKt (Kotlin extensions
+     missing while Java androidx.core is present).
+   - androidx.lifecycle.ProcessLifecycleInitializer (1): referenced in code
+     (classes2.dex) but NOT registered in AndroidManifest (checked), so not
+     itself a manifest-startup crash; still missing if invoked.
+   - androidx.room.CoroutinesRoom (1, classes4.dex): room-ktx helper missing.
+   - Other androidx (9): paging.PositionalDataSource(+4 nested),
+     emoji2.text.flatbuffer.MetadataItem/MetadataList,
+     interpolator FastOutLinearInInterpolator, viewpager PagerAdapter.
+   - Clean (0 missing): androidx.startup, androidx.work, androidx.biometric,
+     androidx.media3, androidx.fragment - no type-table refs to absent classes
+     in those packages themselves; their crashes come via arch.core/appcompat.
+   - No android.* class is referenced that is absent from android-35 jar.
+
+2. LIKELY BENIGN / RUNTIME-PROVIDED / ANNOTATION-ONLY (verify, don't bundle blindly):
+   - dalvik.annotation.* (9): ART runtime annotations, present on device.
+   - org.conscrypt.* (3): Android's built-in TLS provider (hidden API),
+     normally reached reflectively/guarded.
+   - org.jspecify.annotations.NullMarked (1), kotlin.annotations.jvm.* (2):
+     annotation-only refs; absence is normally harmless.
+   - sun.misc.Unsafe (1 of sun.misc 3): present in Android libcore (hidden);
+     sun.misc.Signal/SignalHandler need on-device verification.
+
+3. DESKTOP / OPTIONAL-DEPENDENCY REFS (crash only if that feature path runs):
+   - javax.swing.* (75, classes6.dex) + java.awt/java.beans (43, Appendix A):
+     desktop GUI code bundled inside a library (PDF/print related); dead on
+     Android unless invoked.
+   - javax.naming.* (8), javax.script.* (2), javax.servlet.* (2),
+     javax.lang.model.element.Modifier (1): JNDI/scripting/servlet optional paths.
+   - com.sun.jna.* (13): JNA core (Memory, Pointer) plus win32 platform classes
+     are absent entirely - any feature actually using JNA will crash; win32
+     refs alone would be OS-guarded.
+   - org.bouncycastle.* (20): CMS/SMIME + JSSE provider classes absent while
+     other BouncyCastle classes are present (partial artifact); PDF signing /
+     enveloped-data paths will crash if used.
+   - org.ietf.jgss.* (7): Kerberos/GSS optional path (SSH/SASL).
+   - Logging bridges (9): org.apache.logging.log4j (3), org.apache.log4j (3),
+     org.apache.log (2), org.apache.avalon (1) - usually guarded by classpath
+     detection in commons-logging/SLF4J-style code.
+   - org.newsclub.net.unix.* (3): junixsocket absent; unix-socket feature path.
+   - org.openjsse.* (3), com.gemalto.jp2.* (2): optional TLS / JPEG2000 paths.
+
+Bottom line for v9.2: adding the complete arch.core, appcompat-resources,
+core-ktx, lifecycle-process, room-ktx, paging, emoji2, interpolator and
+viewpager artifacts (27 androidx classes) addresses every AndroidX gap;
+the remaining 163 headline entries are desktop/optional/runtime refs that
+should be triaged per-feature, not bundled wholesale.

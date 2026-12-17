@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MDAuto original launcher icon variant (own geometric design). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M0,0 L108,0 L108,108 L0,108 Z" android:fillColor="#3D1220"/>
+    <path android:pathData="M54,90 C30,72 18,56 18,40 C18,27 27,18 39,18 C46,18 52,22 54,28 C56,22 62,18 69,18 C81,18 90,27 90,40 C90,56 78,72 54,90 Z" android:fillColor="#E76F9B"/>
+</vector>

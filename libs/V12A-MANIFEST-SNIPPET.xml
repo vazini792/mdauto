@@ -1,0 +1,102 @@
+<!-- MDAuto v12 part A manifest additions (integrator: merge into
+     AndroidManifest.xml; manual aapt2 build does no library manifest
+     merging, so every entry the Shizuku AARs would contribute is
+     listed here explicitly).
+
+     Shizuku (official API 13.1.5 requirements):
+       - uses-permission moe.shizuku.manager.permission.API_V23 and
+         meta-data moe.shizuku.client.V3_SUPPORT come from the
+         provider AAR manifest.
+       - The ShizukuProvider declaration itself is NOT in the AAR;
+         official docs require the app to declare it with
+         authorities "${applicationId}.shizuku" — aapt2 does not
+         expand ${applicationId}, so the literal com.mdauto.shizuku
+         is written below. exported=true + INTERACT_ACROSS_USERS_FULL
+         is the documented guard (only the system/Shizuku server,
+         running as shell/root, can deliver the binder).
+     Plugin host: signature internal permission (pattern from audit),
+     REQUEST_QUERY receiver exported (spec requires plugins to reach
+     it; it only triggers a re-query/log, no privileged action).
+     Wear: socket service + action receiver, both not exported.
+     Already declared in the current manifest (do not duplicate):
+     INTERNET, FOREGROUND_SERVICE, POST_NOTIFICATIONS,
+     BLUETOOTH / BLUETOOTH_ADMIN (maxSdk 30), BLUETOOTH_CONNECT,
+     BLUETOOTH_SCAN, BLUETOOTH_ADVERTISE, QUERY_ALL_PACKAGES,
+     uses-feature android.hardware.bluetooth (required=false). -->
+
+<!-- ===== top level (outside <application>) ===== -->
+<uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+
+<permission
+    android:name="com.mdauto.com.twofortyfouram.locale.sdk.host.permission.internal"
+    android:protectionLevel="signature" />
+<uses-permission
+    android:name="com.mdauto.com.twofortyfouram.locale.sdk.host.permission.internal" />
+
+<!-- Package visibility for Shizuku + plugin discovery if
+     QUERY_ALL_PACKAGES is ever dropped. <queries> is a direct
+     child of <manifest>. -->
+<queries>
+    <package android:name="moe.shizuku.privileged.api" />
+    <intent>
+        <action android:name="com.twofortyfouram.locale.intent.action.EDIT_SETTING" />
+    </intent>
+    <intent>
+        <action android:name="com.twofortyfouram.locale.intent.action.EDIT_CONDITION" />
+    </intent>
+</queries>
+
+<uses-feature android:name="android.hardware.wifi" android:required="false" />
+
+<!-- ===== inside <application> ===== -->
+<meta-data
+    android:name="moe.shizuku.client.V3_SUPPORT"
+    android:value="true" />
+
+<provider
+    android:name="rikka.shizuku.ShizukuProvider"
+    android:authorities="com.mdauto.shizuku"
+    android:enabled="true"
+    android:exported="true"
+    android:multiprocess="false"
+    android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+
+<activity
+    android:name="com.mdauto.V12Shizuku$StatusActivity"
+    android:exported="false"
+    android:excludeFromRecents="true"
+    android:noHistory="true"
+    android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+<receiver
+    android:name="com.mdauto.V12PluginWear$RequestQueryReceiver"
+    android:exported="true">
+    <intent-filter>
+        <action android:name="com.twofortyfouram.locale.intent.action.REQUEST_QUERY" />
+    </intent-filter>
+</receiver>
+
+<receiver
+    android:name="com.mdauto.V12PluginWear$WearActionReceiver"
+    android:exported="false">
+    <intent-filter>
+        <action android:name="com.mdauto.WEAR_ACTION" />
+    </intent-filter>
+</receiver>
+
+<!-- foregroundServiceType is API 29+; aapt2 links it against
+     android-35 and older runtimes ignore it. Needed if targetSdk
+     is ever raised (with FOREGROUND_SERVICE_DATA_SYNC, already
+     declared). -->
+<service
+    android:name="com.mdauto.V12PluginWear$WearSocketService"
+    android:exported="false"
+    android:foregroundServiceType="dataSync" />
+
+<!-- Honest Wear limit: no Play Services / Wearable Data Layer is
+     bundled, so there is deliberately no
+     com.google.android.gms.wearable.* service here. A real Wear OS
+     companion (watch app, complications, tiles, Data Layer sync)
+     requires a separate Wear OS APK; phone-side support is
+     WearableExtender notifications + the WearSocketService
+     Wi-Fi/Bluetooth command channel in V12PluginWear. -->

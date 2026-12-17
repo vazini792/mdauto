@@ -1,0 +1,53 @@
+<!-- MDAuto v12 module D manifest additions (integrator: merge into
+     AndroidManifest.xml; do not duplicate entries already declared).
+
+     Honest scope: most of these are signature/privileged or vendor
+     permissions. Declaring them does NOT grant anything on a normal
+     device; it only (a) makes the privileged ladder (root / Shizuku /
+     helper) able to use them where the platform allows, (b) enables
+     the normal-permission integrations (WireGuard / Amnezia tunnel
+     control, Samsung Routines read, Shizuku API) once the matching
+     feature code lands, and (c) documents intent for the permission
+     wizard. Ads / billing / license / GMS / vendor-biometric
+     permissions stay deliberately absent.
+
+     Already declared in the current manifest (79 uses-permission),
+     so NOT repeated here: the runtime permissions the v12 wizard
+     now requests (ANSWER_PHONE_CALLS, WRITE_CALL_LOG,
+     READ_PHONE_NUMBERS, BLUETOOTH_ADVERTISE, NEARBY_WIFI_DEVICES,
+     GET_ACCOUNTS, BODY_SENSORS, ACTIVITY_RECOGNITION,
+     POST_NOTIFICATIONS, READ_MEDIA_*), DUMP, WRITE_GLOBAL_SETTINGS,
+     WRITE_SECURE_SETTINGS, READ_LOGS, REQUEST_DELETE_PACKAGES,
+     USE_FULL_SCREEN_INTENT, MANAGE_EXTERNAL_STORAGE,
+     EXPAND_STATUS_BAR. -->
+
+<!-- Privileged declarations (root/Shizuku/helper paths only) -->
+<uses-permission android:name="android.permission.FORCE_STOP_PACKAGES" />
+<uses-permission android:name="android.permission.MODIFY_PHONE_STATE" />
+<uses-permission android:name="android.permission.CHANGE_CONFIGURATION" />
+<uses-permission android:name="android.permission.STATUS_BAR_SERVICE" />
+<uses-permission android:name="android.permission.SET_VOLUME_KEY_LONG_PRESS_LISTENER" />
+<uses-permission android:name="android.permission.UPDATE_DEVICE_STATS" />
+<uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS" />
+
+<!-- Newer-Android normal/special declarations (feature-detect) -->
+<uses-permission android:name="android.permission.QUERY_ADVANCED_PROTECTION_MODE" />
+<uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+<uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE" />
+
+<!-- Root-manager convention (no Android grant; prompt at su use) -->
+<uses-permission android:name="android.permission.ACCESS_SUPERUSER" />
+
+<!-- Vendor / companion integrations (normal, opt-in on target) -->
+<uses-permission android:name="com.wireguard.android.permission.CONTROL_TUNNELS" />
+<uses-permission android:name="org.amnezia.awg.permission.CONTROL_TUNNELS" />
+<uses-permission android:name="com.samsung.android.app.routines.permission.READ_ROUTINE_INFO" />
+<uses-permission android:name="android.permission.QUICKBOOT_POWERON" />
+
+<!-- Shizuku API: declaration only in v12-D. The real integration
+     (official Shizuku API library + ShizukuProvider + binder check +
+     requestPermission flow) is a separate module; declaring the
+     permission alone changes nothing and must not be presented as
+     Shizuku support. Uncomment together with that module:
+<uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+-->

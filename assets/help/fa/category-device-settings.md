@@ -1,0 +1,102 @@
+# تنظیمات دستگاه
+
+راهنمای دسته MDAuto: 0 تریگر، 46 اکشن، 0 محدودیت. پارامترها طبق راهنمای ویرایشگرند و {متغیر} در پارامترهای متنی کار می‌کند.
+
+## اکشن‌ها
+
+- **وای‌فای روشن/خاموش** (`wifi_toggle`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: وای‌فای روشن/خاموش. با این تنظیمش کنید: روشن یا خاموش.
+- **بلوتوث روشن/خاموش** (`bluetooth_toggle`) — این گام را به‌ترتیب اجرا می‌کند: بلوتوث روشن/خاموش. تنظیم: روشن یا خاموش.
+- **صفحه روشنایی %** (`brightness`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: صفحه روشنایی %. با این تنظیمش کنید: درصد 0-100.
+- **صفحه مهلت** (`screen_timeout`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: صفحه مهلت. با این تنظیمش کنید: ثانیه until صفحه خاموش, مثلاً 120.
+- **قفل‌کردن صفحه** (`lock_screen`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: قفل‌کردن صفحه. پارامتر: پارامتر لازم نیست.
+- **تنظیم والپیپر** (`set_wallpaper`) — این گام را به‌ترتیب اجرا می‌کند: تنظیم والپیپر. تنظیم: تصویر فایل مسیر (relative = Download/MDAuto) یا https نشانی.
+- **مزاحم نشوید روشن/خاموش** (`dnd`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: مزاحم نشوید روشن/خاموش. با این تنظیمش کنید: روشن یا خاموش.
+- **خودکار همگام‌سازی** (`auto_sync`) — این گام را به‌ترتیب اجرا می‌کند: خودکار همگام‌سازی. تنظیم: روشن, خاموش, یا تغییر.
+- **صفحه بیدار** (`screen_wake`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: صفحه بیدار. با این تنظیمش کنید: ثانیه به keep صفحه روشن, مثلاً 10; خاموش releases.
+- **کم‌نور صفحه** (`dim_screen`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: کم‌نور صفحه. پارامتر: کم‌نور لایه درصد 0-100, یا خاموش (نیاز به لایه permission).
+- **بازکردن اعلان‌ها** (`expand_notifications`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: بازکردن اعلان‌ها. با این تنظیمش کنید: پارامتر لازم نیست (نیاز به دسترس‌پذیری).
+- **بستن پس‌زمینه** (`kill_background`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: بستن پس‌زمینه. با این تنظیمش کنید: اختیاری: نام پکیج; خالی = همه user برنامه‌ها.
+- **برنامه اعلان تنظیمات** (`app_notification_settings`) — این گام را به‌ترتیب اجرا می‌کند: برنامه اعلان تنظیمات. تنظیم: نام پکیج; افزودن |روشن یا |خاموش به try changing it (may need Shizuku/روت/ADB), خالی state بازکردنها تنظیمات.
+- **تنظیم هشدار** (`set_alarm`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: تنظیم هشدار. با این تنظیمش کنید: HH:MM, مثلاً 07:30; یا بستن. فیلد دوم: اختیاری: برچسب; افزودن |روزها=Mon,Tue برای تکرار.
+- **کرنومتر** (`stopwatch`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: کرنومتر. پارامتر: شروع, مکث, reset, reset_شروع, یا نام متغیر به خواندن elapsed ms.
+- **همگام‌سازی اکنون** (`sync_now`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: همگام‌سازی اکنون. با این تنظیمش کنید: اختیاری: همگام‌سازی authority, مثلاً com.اندروید.تقویم.
+- **کاشی state** (`tile_state`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: کاشی state. پارامتر: ماکرو نام/id برای تنظیمات سریع کاشی; اختیاری |روشن, |خاموش, |inactive, |برچسب=متن.
+- **ویجت تازه‌سازی** (`widget_refresh`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: ویجت تازه‌سازی. پارامتر: اختیاری: ماکرو نام/id برای ویجت.
+- **ساختن میانبر** (`create_shortcut`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: ساختن میانبر. با این تنظیمش کنید: ماکرو نام یا id.
+- **تنظیم حالت پرواز** (`set_airplane_mode`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: تنظیم حالت پرواز. پارامتر: روشن یا خاموش (نیاز به ADB/Shizuku/روت grant).
+- **تنظیم داده موبایل** (`set_mobile_data`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: تنظیم داده موبایل. با این تنظیمش کنید: روشن یا خاموش (نیاز به Shizuku/روت).
+- **تنظیم مکان‌یابی** (`set_gps_mode`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: تنظیم مکان‌یابی. با این تنظیمش کنید: روشن, خاموش, high, باتری, دستگاه (نیاز به ADB/Shizuku/روت grant).
+- **تنظیم NFC** (`set_nfc`) — این گام را به‌ترتیب اجرا می‌کند: تنظیم NFC. تنظیم: روشن یا خاموش (نیاز به Shizuku/روت; وگرنه بازکردنها تنظیمات).
+- **تنظیم هات‌اسپات** (`set_hotspot`) — این گام را به‌ترتیب اجرا می‌کند: تنظیم هات‌اسپات. تنظیم: روشن, خاموش, یا local (local-only هات‌اسپات است public API). فیلد دوم: اختیاری: SSID|password برای local هات‌اسپات.
+- **تنظیم اشتراک بلوتوث** (`set_bluetooth_tethering`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: تنظیم اشتراک بلوتوث. پارامتر: روشن یا خاموش (نیاز به Shizuku/روت).
+- **تنظیم اشتراک USB** (`set_usb_tethering`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: تنظیم اشتراک USB. با این تنظیمش کنید: روشن یا خاموش (نیاز به Shizuku/روت).
+- **تنظیم نمایش محیطی** (`ambient_display_set`) — این گام را به‌ترتیب اجرا می‌کند: تنظیم نمایش محیطی. تنظیم: روشن یا خاموش (امن تنظیم; may need ADB/Shizuku/روت).
+- **تنظیم تم تیره** (`dark_theme_set`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: تنظیم تم تیره. با این تنظیمش کنید: روشن, خاموش, یا خودکار (system-wide may need ADB/Shizuku/روت).
+- **غیرفعال/فعال کردن برنامه** (`disable_app`) — این گام را به‌ترتیب اجرا می‌کند: غیرفعال/فعال کردن برنامه. تنظیم: نام پکیج|غیرفعال‌کردن یا |فعال‌کردن (نیاز به Shizuku/روت/device-owner).
+- **باز کردن قفل با PIN** (`pin_unlock`) — این گام را به‌ترتیب اجرا می‌کند: باز کردن قفل با PIN. تنظیم: PIN digits (فقط while قفل‌کردن صفحه نمایشها; نیاز به watcher دسترس‌پذیری).
+- **راه‌اندازی مجدد دستگاه** (`reboot_device`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: راه‌اندازی مجدد دستگاه. پارامتر: اختیاری: recovery یا bootloader (نیاز به روت/device-owner).
+- **تنظیم ذخیره باتری** (`battery_saver_set`) — این گام را به‌ترتیب اجرا می‌کند: تنظیم ذخیره باتری. تنظیم: روشن یا خاموش (امن تنظیم; may need ADB/Shizuku/روت).
+- **تنظیم حالت خودرو** (`car_mode_set`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: تنظیم حالت خودرو. پارامتر: روشن یا خاموش.
+- **شروع محافظ صفحه** (`daydream_start`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: شروع محافظ صفحه. با این تنظیمش کنید: پارامتر لازم نیست (بازکردنها محافظ‌صفحه تنظیمات اگر direct شروع بلوک).
+- **تنظیم صفحه‌کلید** (`set_keyboard`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: تنظیم صفحه‌کلید. با این تنظیمش کنید: IME id, یا picker (بی‌صدا switch نیاز به ADB/Shizuku/روت).
+- **تنظیم زبان** (`set_language`) — این گام را به‌ترتیب اجرا می‌کند: تنظیم زبان. تنظیم: Language برچسب, مثلاً fa-IR (per-app; سیستم نیاز به ممتاز access). فیلد دوم: اختیاری: سیستم برای سیستم locale تلاش.
+- **تنظیم دستیار دیجیتال** (`set_assistant`) — این گام را به‌ترتیب اجرا می‌کند: تنظیم دستیار دیجیتال. تنظیم: Package/component, یا درخواست (role درخواست گفتگو).
+- **تنظیم تراکم نمایشگر** (`display_density_set`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: تنظیم تراکم نمایشگر. پارامتر: DPI شماره, یا reset (نیاز به Shizuku/روت/ADB).
+- **تنظیم اندازه قلم** (`font_scale_set`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: تنظیم اندازه قلم. پارامتر: Scale, مثلاً 1.15 (نیاز به Modify سیستم تنظیمات).
+- **معکوس کردن رنگ‌ها** (`invert_colors_set`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: معکوس کردن رنگ‌ها. پارامتر: روشن یا خاموش (امن تنظیم; may need ADB/Shizuku/روت).
+- **نوشتن تنظیم امن/سیستم** (`secure_setting_write`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: نوشتن تنظیم امن/سیستم. با این تنظیمش کنید: table:کلید=مقدار, مثلاً سراسری:zen_حالت=1 (نوشتن_امن_تنظیمات ازطریق ADB/Shizuku/روت).
+- **روشن/خاموش سرویس دسترس‌پذیری** (`accessibility_service_toggle`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: روشن/خاموش سرویس دسترس‌پذیری. پارامتر: Component|روشن یا |خاموش (نیاز به ADB/Shizuku/روت grant).
+- **روتین سامسونگ** (`samsung_routine`) — این گام را به‌ترتیب اجرا می‌کند: روتین سامسونگ. تنظیم: Routine نام/id (Samsung دستگاهها فقط; best-effort اینتنت).
+- **غیرفعال/فعال دوربین (مدیر)** (`disable_camera`) — این اکشن را اضافه کنید تا ماکرو این کار را بکند: غیرفعال/فعال دوربین (مدیر). پارامتر: روشن = غیرفعال‌کردن دوربین, خاموش = فعال‌کردن (نیاز به device-admin watcher).
+- **پاک کردن داده برنامه (ویژه)** (`clear_app_data_privileged`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: پاک کردن داده برنامه (ویژه). با این تنظیمش کنید: نام پکیج (نیاز به Shizuku/روت/device-owner).
+- **توقف اجباری برنامه** (`force_stop_app`) — اکشن — وقتی ماکرو به این گام می‌رسد این کار را می‌کند: توقف اجباری برنامه. با این تنظیمش کنید: نام پکیج (نیاز به Shizuku/روت).
+
+<!-- v8 item pages -->
+## صفحه راهنمای موردها
+
+- [وای‌فای روشن/خاموش](items/action_wifi_toggle.md) (`action_wifi_toggle`)
+- [بلوتوث روشن/خاموش](items/action_bluetooth_toggle.md) (`action_bluetooth_toggle`)
+- [صفحه روشنایی %](items/action_brightness.md) (`action_brightness`)
+- [صفحه مهلت](items/action_screen_timeout.md) (`action_screen_timeout`)
+- [قفل‌کردن صفحه](items/action_lock_screen.md) (`action_lock_screen`)
+- [تنظیم والپیپر](items/action_set_wallpaper.md) (`action_set_wallpaper`)
+- [مزاحم نشوید روشن/خاموش](items/action_dnd.md) (`action_dnd`)
+- [خودکار همگام‌سازی](items/action_auto_sync.md) (`action_auto_sync`)
+- [صفحه بیدار](items/action_screen_wake.md) (`action_screen_wake`)
+- [کم‌نور صفحه](items/action_dim_screen.md) (`action_dim_screen`)
+- [بازکردن اعلان‌ها](items/action_expand_notifications.md) (`action_expand_notifications`)
+- [بستن پس‌زمینه](items/action_kill_background.md) (`action_kill_background`)
+- [برنامه اعلان تنظیمات](items/action_app_notification_settings.md) (`action_app_notification_settings`)
+- [تنظیم هشدار](items/action_set_alarm.md) (`action_set_alarm`)
+- [کرنومتر](items/action_stopwatch.md) (`action_stopwatch`)
+- [همگام‌سازی اکنون](items/action_sync_now.md) (`action_sync_now`)
+- [کاشی state](items/action_tile_state.md) (`action_tile_state`)
+- [ویجت تازه‌سازی](items/action_widget_refresh.md) (`action_widget_refresh`)
+- [ساختن میانبر](items/action_create_shortcut.md) (`action_create_shortcut`)
+- [تنظیم حالت پرواز](items/action_set_airplane_mode.md) (`action_set_airplane_mode`)
+- [تنظیم داده موبایل](items/action_set_mobile_data.md) (`action_set_mobile_data`)
+- [تنظیم مکان‌یابی](items/action_set_gps_mode.md) (`action_set_gps_mode`)
+- [تنظیم NFC](items/action_set_nfc.md) (`action_set_nfc`)
+- [تنظیم هات‌اسپات](items/action_set_hotspot.md) (`action_set_hotspot`)
+- [تنظیم اشتراک بلوتوث](items/action_set_bluetooth_tethering.md) (`action_set_bluetooth_tethering`)
+- [تنظیم اشتراک USB](items/action_set_usb_tethering.md) (`action_set_usb_tethering`)
+- [تنظیم نمایش محیطی](items/action_ambient_display_set.md) (`action_ambient_display_set`)
+- [تنظیم تم تیره](items/action_dark_theme_set.md) (`action_dark_theme_set`)
+- [غیرفعال/فعال کردن برنامه](items/action_disable_app.md) (`action_disable_app`)
+- [باز کردن قفل با PIN](items/action_pin_unlock.md) (`action_pin_unlock`)
+- [راه‌اندازی مجدد دستگاه](items/action_reboot_device.md) (`action_reboot_device`)
+- [تنظیم ذخیره باتری](items/action_battery_saver_set.md) (`action_battery_saver_set`)
+- [تنظیم حالت خودرو](items/action_car_mode_set.md) (`action_car_mode_set`)
+- [شروع محافظ صفحه](items/action_daydream_start.md) (`action_daydream_start`)
+- [تنظیم صفحه‌کلید](items/action_set_keyboard.md) (`action_set_keyboard`)
+- [تنظیم زبان](items/action_set_language.md) (`action_set_language`)
+- [تنظیم دستیار دیجیتال](items/action_set_assistant.md) (`action_set_assistant`)
+- [تنظیم تراکم نمایشگر](items/action_display_density_set.md) (`action_display_density_set`)
+- [تنظیم اندازه قلم](items/action_font_scale_set.md) (`action_font_scale_set`)
+- [معکوس کردن رنگ‌ها](items/action_invert_colors_set.md) (`action_invert_colors_set`)
+- [نوشتن تنظیم امن/سیستم](items/action_secure_setting_write.md) (`action_secure_setting_write`)
+- [روشن/خاموش سرویس دسترس‌پذیری](items/action_accessibility_service_toggle.md) (`action_accessibility_service_toggle`)
+- [روتین سامسونگ](items/action_samsung_routine.md) (`action_samsung_routine`)
+- [غیرفعال/فعال دوربین (مدیر)](items/action_disable_camera.md) (`action_disable_camera`)
+- [پاک کردن داده برنامه (ویژه)](items/action_clear_app_data_privileged.md) (`action_clear_app_data_privileged`)
+- [توقف اجباری برنامه](items/action_force_stop_app.md) (`action_force_stop_app`)

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MDAuto original geometric icon (own design, v9). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M7,21 L7,9 C7,5.5 9,3.5 12,3.5 C15,3.5 17,5.5 17,9 L17,21 Z" android:fillColor="#00000000" android:strokeColor="#7B6FD6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M7,21 L17,21" android:fillColor="#00000000" android:strokeColor="#7B6FD6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M9.5,21 L9.5,15 L14.5,15 L14.5,21" android:fillColor="#00000000" android:strokeColor="#7B6FD6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M10,3.5 C10,2 14,2 14,3.5" android:fillColor="#00000000" android:strokeColor="#7B6FD6" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+</vector>

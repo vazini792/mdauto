@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MDAuto original gradient wallpaper (own design, v9: meadow). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#123B12" android:centerColor="#58B368"
+                android:endColor="#E8F7A1" android:angle="45" android:type="linear"/>
+        </shape>
+    </item>
+    <item android:left="190dp" android:top="-65dp" android:right="-120dp" android:bottom="320dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF2E"/></shape>
+    </item>
+    <item android:left="-74dp" android:top="375dp" android:right="180dp" android:bottom="-60dp">
+        <shape android:shape="oval"><solid android:color="#00000020"/></shape>
+    </item>
+</layer-list>

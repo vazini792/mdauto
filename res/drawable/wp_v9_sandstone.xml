@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MDAuto original gradient wallpaper (own design, v9: sandstone). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#4A3319" android:centerColor="#C19A5B"
+                android:endColor="#F5E6C8" android:angle="135" android:type="linear"/>
+        </shape>
+    </item>
+    <item android:left="190dp" android:top="-40dp" android:right="-120dp" android:bottom="320dp">
+        <shape android:shape="oval"><solid android:color="#FFFFFF2E"/></shape>
+    </item>
+    <item android:left="-92dp" android:top="410dp" android:right="180dp" android:bottom="-60dp">
+        <shape android:shape="oval"><solid android:color="#00000020"/></shape>
+    </item>
+</layer-list>

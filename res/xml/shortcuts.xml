@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MDAuto static app-icon long-press shortcuts (own design).
+     Tapping one fires the icon_shortcut_tapped trigger. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="run"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher"
+        android:shortcutShortLabel="@string/tab_macros"
+        android:shortcutLongLabel="@string/tab_macros">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.mdauto"
+            android:targetClass="com.mdauto.V6$ShortcutActivity">
+            <extra android:name="shortcut_id" android:value="run" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="terminal"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_terminal"
+        android:shortcutShortLabel="@string/quick_terminal"
+        android:shortcutLongLabel="@string/quick_terminal">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.mdauto"
+            android:targetClass="com.mdauto.V6$ShortcutActivity">
+            <extra android:name="shortcut_id" android:value="terminal" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="dashboard"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher"
+        android:shortcutShortLabel="@string/tab_home"
+        android:shortcutLongLabel="@string/tab_home">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.mdauto"
+            android:targetClass="com.mdauto.V9Screens$DashboardActivity">
+            <extra android:name="shortcut_id" android:value="dashboard" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="quick_connect"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_terminal"
+        android:shortcutShortLabel="@string/v15_quick_connect"
+        android:shortcutLongLabel="@string/v15_quick_connect">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.mdauto"
+            android:targetClass="com.mdauto.TerminalService$ShortcutActivity">
+            <extra android:name="quick_connect" android:value="true" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+</shortcuts>

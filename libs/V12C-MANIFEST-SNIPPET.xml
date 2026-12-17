@@ -1,0 +1,91 @@
+<!-- MDAuto v12 gap-closure part C: multi-item scenes + widget builder.
+     Integrator: merge the components below inside <application> in
+     AndroidManifest.xml. No new permissions: scene overlays reuse
+     SYSTEM_ALERT_WINDOW and the widget refresh receiver reuses
+     RECEIVE_BOOT_COMPLETED, both already declared.
+     New resource files: res/xml/v12_widget_custom_info.xml,
+     res/xml/v12_widget_custom_small_info.xml,
+     res/xml/v12_widget_custom_large_info.xml (they reuse the existing
+     @layout/widget9_text_layout root and @drawable/ic_launcher preview,
+     so aapt needs no other new resources). -->
+
+<!-- Scenes: canvas editor (list + editor in one activity). -->
+<activity android:name=".V12Scenes$SceneEditorActivity"
+    android:exported="false"
+    android:label="MDAuto scenes"
+    android:configChanges="orientation|screenSize|keyboardHidden" />
+
+<!-- Scenes: activity-mode host (also the overlay fallback when the
+     overlay permission is missing/refused). Translucent so the dim
+     scrim shows through, matching the overlay look. -->
+<activity android:name=".V12Scenes$SceneActivity"
+    android:exported="false"
+    android:label="MDAuto scene"
+    android:theme="@android:style/Theme.Translucent.NoTitleBar"
+    android:configChanges="orientation|screenSize|keyboardHidden"
+    android:excludeFromRecents="true" />
+
+<!-- Widgets: designer (definitions list + row/item editor). -->
+<activity android:name=".V12Widgets$DesignerActivity"
+    android:exported="false"
+    android:label="MDAuto custom widgets"
+    android:configChanges="orientation|screenSize|keyboardHidden" />
+
+<!-- Widgets: per-instance configure activity. Must be exported with
+     the APPWIDGET_CONFIGURE action for the launcher to call it. -->
+<activity android:name=".V12Widgets$ConfigureActivity"
+    android:exported="true"
+    android:label="MDAuto widget setup"
+    android:configChanges="orientation|screenSize|keyboardHidden">
+    <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+    </intent-filter>
+</activity>
+
+<!-- Widgets: custom-widget providers, 2x2 / 1x1 / 4x2 picker entries.
+     Tap intents are explicit-component broadcasts to CustomWidget with
+     action com.mdauto.V12_WIDGET_TAP. -->
+<receiver android:name=".V12Widgets$CustomWidget"
+    android:exported="true"
+    android:label="MDAuto custom widget">
+    <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+        <action android:name="com.mdauto.V12_WIDGET_TAP" />
+        <action android:name="com.mdauto.V12_WIDGET_REFRESH" />
+    </intent-filter>
+    <meta-data android:name="android.appwidget.provider"
+        android:resource="@xml/v12_widget_custom_info" />
+</receiver>
+<receiver android:name=".V12Widgets$CustomWidgetSmall"
+    android:exported="true"
+    android:label="MDAuto custom widget small">
+    <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+    </intent-filter>
+    <meta-data android:name="android.appwidget.provider"
+        android:resource="@xml/v12_widget_custom_small_info" />
+</receiver>
+<receiver android:name=".V12Widgets$CustomWidgetLarge"
+    android:exported="true"
+    android:label="MDAuto custom widget large">
+    <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+    </intent-filter>
+    <meta-data android:name="android.appwidget.provider"
+        android:resource="@xml/v12_widget_custom_large_info" />
+</receiver>
+
+<!-- Widgets: refresh on boot / package replace / time change, plus the
+     periodic-refresh alarm (explicit intent, action
+     com.mdauto.V12_WIDGET_REFRESH). Exported so system broadcasts
+     reach it; a spoofed refresh only redraws widgets. -->
+<receiver android:name=".V12Widgets$RefreshReceiver"
+    android:exported="true">
+    <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+        <action android:name="android.intent.action.TIME_SET" />
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+        <action android:name="com.mdauto.V12_WIDGET_REFRESH" />
+    </intent-filter>
+</receiver>
